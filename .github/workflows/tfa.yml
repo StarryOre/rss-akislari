@@ -1,0 +1,96 @@
+name: Total Football Analysis RSS
+on:
+  push:
+    paths: ['.github/workflows/tfa.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '09,39 * * * *'
+permissions:
+  contents: write
+concurrency: tfa-feed
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Yazıları al ve RSS oluştur
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 40 https://totalfootballanalysis.com/ -o "$RUNNER_TEMP/tfa.html"
+          python3 - "$RUNNER_TEMP/tfa.html" <<'PY'
+          import sys, re, html
+          from datetime import datetime, timezone
+          from email.utils import format_datetime, parsedate_to_datetime
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          base = 'https://totalfootballanalysis.com/'
+          path = Path('tfa.xml')
+          source = Path(sys.argv[1]).read_text(encoding='utf-8')
+          rss = ET.Element('rss', version='2.0')
+          channel = ET.SubElement(rss, 'channel')
+          ET.SubElement(channel, 'title').text = 'Total Football Analysis'
+          ET.SubElement(channel, 'link').text = base
+          ET.SubElement(channel, 'description').text = 'Football news and analysis | Independent feed'
+          ET.SubElement(channel, 'language').text = 'en'
+          items = {}
+          def extract(pattern, body):
+              match = re.search(pattern, body, re.S)
+              if not match:
+                  return ''
+              return ' '.join(html.unescape(re.sub('<[^>]*>', '', match[1])).split())
+
+          for kind, link, body in re.findall(r'<a class="(ed-hero|ed-item|arch-card)" href="([^"]+)"[^>]*>(.*?)</a>', source, re.S):
+              url = html.unescape(link).split('?')[0]
+              if not url.startswith(base):
+                  continue
+              title = extract(r'(?:<h[23]>|<div class="arch-title">)(.*?)</', body)
+              date = extract(r'>([A-Za-z]+ \d{1,2}, \d{4})<', body)
+              if not title or not date:
+                  raise ValueError('Check the article layout: ' + url)
+              try:
+                  day = datetime.strptime(date, '%B %d, %Y')
+              except ValueError:
+                  day = datetime.strptime(date, '%b %d, %Y')
+              item = ET.Element('item')
+              ET.SubElement(item, 'title').text = title
+              ET.SubElement(item, 'link').text = url
+              ET.SubElement(item, 'guid', isPermaLink='true').text = url
+              ET.SubElement(item, 'pubDate').text = format_datetime(day.replace(tzinfo=timezone.utc))
+              category = extract(r'<span class="cat">(.*?)</span>', body)
+              if category:
+                  ET.SubElement(item, 'category').text = category
+              image = extract(r"background-image:url\('([^']+)'\)", body)
+              desc = ''
+              if image.startswith('https://'):
+                  desc = '<img src="' + html.escape(image) + '" alt="">'
+              summary = extract(r'<p>(.*?)</p>', body)
+              if summary:
+                  desc += '<p>' + html.escape(summary) + '</p>'
+              if desc:
+                  ET.SubElement(item, 'description').text = desc
+              items.setdefault(url, item)
+          if not items or 'ed-hero' not in source:
+              raise ValueError('No latest articles found')
+          if path.exists():
+              for old in ET.parse(path).findall('channel/item'):
+                  items.setdefault(old.findtext('guid'), old)
+          ordered = sorted(items.values(), key=lambda i: parsedate_to_datetime(i.findtext('pubDate')), reverse=True)
+          channel.extend(ordered[:100])
+          ET.indent(rss)
+          data = ET.tostring(rss, encoding='utf-8', xml_declaration=True)
+          ET.fromstring(data)
+          path.write_bytes(data)
+          print(len(channel.findall('item')), 'articles')
+          PY
+      - name: Değişiklikleri kaydet
+        run: |
+          git add tfa.xml
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'TFA akışını güncelle'
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
+          fi
+          echo "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_REF_NAME/tfa.xml" >> "$GITHUB_STEP_SUMMARY"
