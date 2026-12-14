@@ -1,0 +1,94 @@
+name: GQ Türkiye RSS
+on:
+  push:
+    paths: ['.github/workflows/gq.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency: gq-feed
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Yazıları al ve RSS oluştur
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 40 https://gq.com.tr/arama-sonuc -o "$RUNNER_TEMP/gq.html"
+          python3 - "$RUNNER_TEMP/gq.html" <<'PY'
+          import html, re, sys
+          from datetime import datetime
+          from email.utils import format_datetime, parsedate_to_datetime
+          from pathlib import Path
+          from urllib.parse import urljoin, urlsplit
+          from xml.etree import ElementTree as ET
+          from zoneinfo import ZoneInfo
+
+          base = 'https://gq.com.tr/'
+          path = Path('gq.xml')
+          source = Path(sys.argv[1]).read_text(encoding='utf-8')
+          months = 'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
+          def clean(s):
+              return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', s)).split())
+
+          rss = ET.Element('rss', version='2.0')
+          channel = ET.SubElement(rss, 'channel')
+          ET.SubElement(channel, 'title').text = 'GQ Türkiye'
+          ET.SubElement(channel, 'link').text = base
+          ET.SubElement(channel, 'description').text = 'GQ Türkiye güncel yazıları | Bağımsız takip akışı'
+          ET.SubElement(channel, 'language').text = 'tr-TR'
+          items = {}
+          for tag, body in re.findall(r'<a\b([^>]*)>(.*?)</a>', source, re.S | re.I):
+              if 'general-search' not in body:
+                  continue
+              href = re.search(r'href="([^"]+)"', tag)
+              title = re.search(r'<h3\b[^>]*>(.*?)</h3>', body, re.S)
+              date = re.search(r'<time[^>]*datetime="([^"]+)"', body)
+              if not (href and title and date):
+                  raise ValueError('GQ yazı biçimi değişti')
+              url = urljoin(base, html.unescape(href[1])).split('?')[0].split('#')[0]
+              if urlsplit(url).hostname != 'gq.com.tr' or not url.startswith('https://'):
+                  continue
+              d, m, y = date[1].split()
+              day = datetime(int(y), months.index(m)+1, int(d), tzinfo=ZoneInfo('Europe/Istanbul'))
+              item = ET.Element('item')
+              ET.SubElement(item, 'title').text = clean(title[1])
+              ET.SubElement(item, 'link').text = url
+              ET.SubElement(item, 'guid', isPermaLink='true').text = url
+              ET.SubElement(item, 'pubDate').text = format_datetime(day)
+              category = re.search(r'<span[^>]*>(.*?)</span>', body, re.S)
+              if category:
+                  ET.SubElement(item, 'category').text = clean(category[1])
+              summary = re.search(r'<div[^>]*>(.*?)</div>', body[title.end():], re.S)
+              image = re.search(r'data-src="(https://iagq\.tmgrup\.com\.tr/[^"?]+)', body)
+              desc = ('<img src="' + html.escape(html.unescape(image[1])) + '" alt="">' if image else '')
+              if summary:
+                  desc += '<p>' + html.escape(clean(summary[1])[:350]) + '</p>'
+              if desc:
+                  ET.SubElement(item, 'description').text = desc
+              items[url] = item
+          if not items:
+              raise ValueError('Yazı bulunamadı. Önceki akış korunuyor.')
+          if path.exists():
+              for old in ET.parse(path).findall('channel/item'):
+                  items.setdefault(old.findtext('guid'), old)
+          ordered = sorted(items.values(), key=lambda i: parsedate_to_datetime(i.findtext('pubDate')), reverse=True)
+          channel.extend(ordered[:100])
+          ET.indent(rss)
+          data = ET.tostring(rss, encoding='utf-8', xml_declaration=True)
+          ET.fromstring(data)
+          path.write_bytes(data)
+          print(len(channel.findall('item')), 'yazı')
+          PY
+      - name: Değişiklikleri kaydet
+        run: |
+          git add gq.xml
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'GQ akışını güncelle'
+            git push
+          fi
+          echo "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_REF_NAME/gq.xml" >> "$GITHUB_STEP_SUMMARY"
