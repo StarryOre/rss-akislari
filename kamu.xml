@@ -1,51 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel>
-    <title>Kamu | Personel Alımları</title>
-    <link>https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/?idId=bursa&amp;il=Bursa</link>
-    <language>tr-TR</language>
-    <description>Kamu | Personel Alımları | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
-    <item>
-      <title>İŞKUR Bursa — Bursa Büyükşehir Belediyesi Zabıta Memuru Alım İlanı 08.01.2027</title>
-      <link>https://www.iskur.gov.tr/medya/m2ndkhrl/bursa-bueyuek%C5%9Fehir-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-08012027.pdf</link>
-      <guid isPermaLink="false">51d35b47ca0a25a9eebd1d39497503c8845489f6c17c813a2e154a6b83acca1d</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>İŞKUR Bursa</category>
-      <description>Son tarih · 08.01.2027 17:00</description>
-    </item>
-    <item>
-      <title>İŞKUR Bursa — Bursa Yenişehir Belediyesi Personel Hizmetleri Ltd.Şti. 17.12.2026</title>
-      <link>https://www.iskur.gov.tr/medya/1c5j3hcj/bursa-yeni%C5%9Fehir-belediyesi-personel-hizmetleri-ltd%C5%9Fti-14122026.pdf</link>
-      <guid isPermaLink="false">a8b76be74372d74a7f97870ad5651b436d2a65e54d4a21a969976774f6794fec</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>İŞKUR Bursa</category>
-      <description>Son tarih · 17.12.2026 17:00</description>
-    </item>
-    <item>
-      <title>Resmî Gazete — İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden</title>
-      <link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-9.pdf</link>
-      <guid isPermaLink="false">a2350cd6d434a769c38495e4b1b2dff05c2d040b41e78fc738599679e9e04128</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Resmî Gazete</category>
-      <description>Personel veya sınav ilanı · 16.12.2026</description>
-    </item>
-    <item>
-      <title>Resmî Gazete — İstanbul Rumeli Üniversitesi Rektörlüğünden</title>
-      <link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-10.pdf</link>
-      <guid isPermaLink="false">bcbf529b5894810feca22cc258e2e5e54b043b0635fe8f88c5e5b36cb585665c</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Resmî Gazete</category>
-      <description>Personel veya sınav ilanı · 16.12.2026</description>
-    </item>
-    <item>
-      <title>Resmî Gazete — Bolu Abant İzzet Baysal Üniversitesi Rektörlüğünden</title>
-      <link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf</link>
-      <guid isPermaLink="false">395ea00795c778bf05e86445478fb9fff98ad06cd84c35a121963dc91bc04443</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Resmî Gazete</category>
-      <description>Personel veya sınav ilanı · 16.12.2026</description>
-    </item>
-  <item>
+  <channel><title>Kamu | Personel Alımları</title><link>https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/?idId=bursa&amp;il=Bursa</link><language>tr-TR</language><description>Kamu | Personel Alımları | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description><item><title>Resmî Gazete — Boğaziçi Üniversitesi Rektörlüğünden</title><link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf</link><guid isPermaLink="false">4b4041f80aa2b4a6413382861d6aef5bec176fed5df36bebd8afa430f6c1a676</guid><pubDate>Wed, 16 Dec 2026 00:58:47 +0300</pubDate><category>Resmî Gazete</category><description>Personel veya sınav ilanı · 16.12.2026</description></item><item><title>Resmî Gazete — Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğünden</title><link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-17.pdf</link><guid isPermaLink="false">013bc6eacbb300380f4c2e5be5d796f7e6abdff6c1653a6964e81ccfef213e17</guid><pubDate>Wed, 16 Dec 2026 00:58:47 +0300</pubDate><category>Resmî Gazete</category><description>Personel veya sınav ilanı · 16.12.2026</description></item><item><title>İŞKUR Bursa — Bursa Büyükşehir Belediyesi Zabıta Memuru Alım İlanı 08.01.2027</title><link>https://www.iskur.gov.tr/medya/m2ndkhrl/bursa-bueyuek%C5%9Fehir-belediyesi-zab%C4%B1ta-memuru-al%C4%B1m-ilan%C4%B1-08012027.pdf</link><guid isPermaLink="false">51d35b47ca0a25a9eebd1d39497503c8845489f6c17c813a2e154a6b83acca1d</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>İŞKUR Bursa</category><description>Son tarih · 08.01.2027 17:00</description></item><item><title>İŞKUR Bursa — Bursa Yenişehir Belediyesi Personel Hizmetleri Ltd.Şti. 17.12.2026</title><link>https://www.iskur.gov.tr/medya/1c5j3hcj/bursa-yeni%C5%9Fehir-belediyesi-personel-hizmetleri-ltd%C5%9Fti-14122026.pdf</link><guid isPermaLink="false">a8b76be74372d74a7f97870ad5651b436d2a65e54d4a21a969976774f6794fec</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>İŞKUR Bursa</category><description>Son tarih · 17.12.2026 17:00</description></item><item><title>Resmî Gazete — İhsan Doğramacı Bilkent Üniversitesi Rektörlüğünden</title><link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-9.pdf</link><guid isPermaLink="false">a2350cd6d434a769c38495e4b1b2dff05c2d040b41e78fc738599679e9e04128</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>Resmî Gazete</category><description>Personel veya sınav ilanı · 16.12.2026</description></item><item><title>Resmî Gazete — İstanbul Rumeli Üniversitesi Rektörlüğünden</title><link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-10.pdf</link><guid isPermaLink="false">bcbf529b5894810feca22cc258e2e5e54b043b0635fe8f88c5e5b36cb585665c</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>Resmî Gazete</category><description>Personel veya sınav ilanı · 16.12.2026</description></item><item><title>Resmî Gazete — Bolu Abant İzzet Baysal Üniversitesi Rektörlüğünden</title><link>https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf</link><guid isPermaLink="false">395ea00795c778bf05e86445478fb9fff98ad06cd84c35a121963dc91bc04443</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>Resmî Gazete</category><description>Personel veya sınav ilanı · 16.12.2026</description></item><item>
       <title>Kamu İlan — TÜRKİYE PETROLLERİ ANONİM ORTAKLIĞI 118 KİŞİLİK LİSANS MEZUNU PERSONEL ALICAK</title>
       <link>https://kamuilan.sbb.gov.tr/ilanDetay.aspx?kod=QKWdJvUn6yGeiTXM8ozKJNah7H09LbnD918kpfegmwEKMC0JhZCM%2fjvmQ5Ld2teAoAnIspW1Q2Kr2%2b992ijH8%2f1lPO7Qm8kCmwHihUiRozZ7bw8nUHLigIraf99%2b81K6</link>
       <guid isPermaLink="false">643b892a934cf6ce89136fd970415784018b446fbe46e10e7c490c24cebe5301</guid>
