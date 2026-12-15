@@ -1,0 +1,126 @@
+name: Lisans P3 ilanları
+on:
+  push:
+    paths: ['.github/workflows/p3.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '56 */3 * * *'
+permissions:
+  contents: write
+concurrency: lisans-p3
+jobs:
+  filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - name: İlanları tara
+        run: |
+          if ! command -v pdftotext; then
+            sudo apt-get update -qq && sudo apt-get install -y poppler-utils
+          fi
+          python3 - <<'PYTHON'
+          """Public P3 bulletin. Keep the unfiltered kamu.xml intact."""
+          import re,subprocess,hashlib,html,unicodedata
+          from pathlib import Path
+          from datetime import datetime,timedelta
+          from zoneinfo import ZoneInfo
+          from email.utils import parsedate_to_datetime,format_datetime
+          from xml.etree import ElementTree as ET
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.parse import urlsplit
+
+          zone=ZoneInfo("Europe/Istanbul")
+          now=datetime.now(zone)
+          path=Path("kamu-p3.xml")
+          def norm(s):
+              return " ".join(unicodedata.normalize("NFKD",s.lower().replace("ı","i")).encode("ascii","ignore").decode().split())
+
+          def evaluate(text):
+              s=norm(text)
+              if re.search(r"beden iscisi|ogretim uyesi|ogretim elemani|arastirma gorevlisi|uzman yardimciligi|mufettis yardimciligi",s[:220]):return
+              if not re.search(r"\bp\s*0?3\b|kpss\s*[-/]?\s*p\s*0?3\b",s):return
+              if "2026" not in s and re.search(r"202[0-5] .{0,26}kpss",s):return
+              edu=r"calisma ekonomisi|\bceko\b|\b4429\b|\b4001\b|herhangi bir lisans|lisans (?:duzeyinde )?(?:egitim veren )?(?:program|bolum|fakulte)\w* (?:herhangi )?birinden|en az (?:dort|4) yillik (?:herhangi bir )?(?:lisans|yuksekogretim) (?:program|kurum)\w* mezun"
+              candidates=[]
+              for m in re.finditer(edu,s):
+                  around=s[max(0,m.start()-340):m.end()+370]
+                  if not re.search(r"\bp\s*0?3\b|kpss\s*[-/]?\s*p\s*0?3\b",around):continue
+                  if re.search(r"\bp\s*0?3\s*[:/-]?\s*(?:[789]\d|100)\b|(?:en az|asgari|taban puan\w*)\s*(?:yetmis|seksen|doksan|[789]\d|100)\b|\b[789]\d\s*(?:\(\w+\)\s*)?puan",around):continue
+                  label="Bölüm" if re.search(r"calisma ekonomisi|ceko|4429",m[0]) else "Genel lisans"
+                  candidates.append(label)
+              if not candidates:return
+              if re.search(r"(?:en az|asgari)\s*(?:yetmis|seksen|doksan|[789]\d)\b",s) and not re.search(r"(?:en az|asgari)\s*(?:altmis|elli|[56]\d)\b",s):return
+              return candidates[0]+" · koşulları kontrol et"
+
+          from threading import Event
+          blocked=Event()
+          def extract(item):
+              link=item.findtext("link","")
+              source=item.findtext("category","")
+              if not link.startswith("https://"):return
+              if urlsplit(link).hostname not in {"www.resmigazete.gov.tr","www.iskur.gov.tr","kamuilan.sbb.gov.tr","yerelyonetimler.csb.gov.tr","kariyerkapisi.gov.tr"}:return
+              if source=="Kamu İlan" and blocked.is_set():return
+              title=item.findtext("title","")
+              if source=="Kamu İlan" and not re.search(r"memur|buro|veri hazirlama|lisans mezunu|sozlesmeli personel|bilgisayar isletmeni",norm(title)):return
+              try:
+                  raw=subprocess.check_output(["curl","--proto","=https","-fsSL","--max-time","14","--max-filesize","15000000","-A","RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)",link],stderr=subprocess.DEVNULL,timeout=17)
+                  if raw.startswith(b"%PDF"):
+                      text=subprocess.run(["pdftotext","-layout","-","-"],input=raw,stdout=subprocess.PIPE,timeout=12,check=True).stdout.decode("utf8","replace")
+                  else:
+                      text=html.unescape(re.sub(r"<[^>]+>"," ",raw.decode("utf8","replace")))
+                  if source=="Kamu İlan" and "aradiginiz sayfa bulunamadi" in norm(text):blocked.set()
+                  label=evaluate(text)
+                  if label:return link,title,label+" · "+item.findtext("description",""),parsedate_to_datetime(item.findtext("pubDate"))
+              except (subprocess.SubprocessError,ValueError):
+                  if source=="Kamu İlan":blocked.set()
+                  return
+
+          def build():
+              rss=ET.Element("rss",version="2.0")
+              ch=ET.SubElement(rss,"channel")
+              ET.SubElement(ch,"title").text="Kamu | Lisans P3"
+              ET.SubElement(ch,"link").text="https://kariyerkapisi.gov.tr/isealim"
+              ET.SubElement(ch,"description").text="Bursa öncelikli ön eleme. Puan, bölüm ve diğer koşulları başvurmadan önce resmî ilandan kontrol edin."
+              ET.SubElement(ch,"language").text="tr-TR"
+              entries={}
+              def add(link,title,info,dt):
+                  i=ET.Element("item")
+                  city="Bursa" if re.search(r"\bbursa\b",norm(title)) else "Diğer iller / genel"
+                  ET.SubElement(i,"title").text=("★ Bursa | " if city=="Bursa" else "")+title
+                  ET.SubElement(i,"category").text=city
+                  ET.SubElement(i,"link").text=link
+                  ET.SubElement(i,"description").text=html.escape(info)
+                  ET.SubElement(i,"guid",isPermaLink="false").text=hashlib.sha256(link.encode()).hexdigest()
+                  ET.SubElement(i,"pubDate").text=format_datetime(dt)
+                  entries[link]=i
+              verified="https://pdb.alanya.edu.tr/duyuru/sozlesmeli-personel-alim-ilani-3/"
+              if now<datetime(2026,12,22,13,tzinfo=zone):
+                  add(verified,"Antalya | ALKÜ — Büro personeli · 5 + 1 kontenjan","2026 KPSS P3 en az 60. Çalışma Ekonomisi ve Endüstri İlişkileri kabul ediliyor. BR01 için 5, Akseki MYO BR02 için 1 kontenjan. Yalnız bir pozisyon seçilebilir. Örgün yükseköğretim kaydı olmamalı. Son başvuru 22 Aralık 2026 saat 13.00, Kariyer Kapısı. Diğer genel şartları inceleyin.",datetime(2026,12,8,9,tzinfo=zone))
+              items=ET.parse("kamu.xml").findall("channel/item")
+              active={x.findtext("link") for x in items}
+              if path.exists():
+                  for i in ET.parse(path).findall("channel/item"):
+                      link=i.findtext("link")
+                      if link in active and link!=verified and now-parsedate_to_datetime(i.findtext("pubDate"))<timedelta(days=15):entries[link]=i
+              with ThreadPoolExecutor(3) as pool:
+                  for row in pool.map(extract,[i for i in items if i.findtext("link") not in entries]):
+                      if row:add(*row)
+              ch.extend(sorted(entries.values(),key=lambda i:(i.findtext("category")=="Bursa",parsedate_to_datetime(i.findtext("pubDate"))),reverse=True))
+              ET.indent(rss)
+              raw=ET.tostring(rss,encoding="utf-8",xml_declaration=True)
+              ET.fromstring(raw)
+              path.write_bytes(raw)
+              print(len(entries),"ilan")
+          if __name__=="__main__":build()
+          PYTHON
+      - name: Akışı güncelle
+        run: |
+          git add kamu-p3.xml
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Lisans P3 ilanlarını güncelle'
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi
