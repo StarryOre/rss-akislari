@@ -821,5 +821,101 @@
       <category>Bursa Kültür</category>
       <description>Kültür duyurusu · Perşembe, 19 Kasım 2026</description>
     </item>
-  </channel>
+  <item>
+      <title>Bubilet — Candles and Echoes - Bursa - Yeni Yıl Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/candles-and-echoes-baob</link>
+      <guid isPermaLink="false">f3920f882f89d98ab0993c979d4da749773145d95d58410042caea3e1053a142</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>18 Aralık Cum 19:00, 21:45 · Bursa BAOB Sahne</description>
+    </item>
+    <item>
+      <title>Bubilet — Gökhan Türkmen</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/gokhan-turkmen-konseri</link>
+      <guid isPermaLink="false">d71f43202a482a52f66f8e30e52b1a26478a319f54fc4660972a39aa92949eeb</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>16 Ocak Cts 20:30 · Merinos AKM Osmangazi Salonu</description>
+    </item>
+    <item>
+      <title>Bubilet — Emre Aydın Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/emre-aydin-konseri</link>
+      <guid isPermaLink="false">c393fe38487c6b161ce06f3ec4493771a98624059e8b35c3d60422214291c2c2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>23 Ocak Cts 20:30 · Merinos AKM Osmangazi Salonu</description>
+    </item>
+    <item>
+      <title>Bubilet — Kıraç Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/kirac-konseri</link>
+      <guid isPermaLink="false">05f9fc5194fedb11cc40312821a784f7bb86c7f371a41c29f2bf96411c3de95f</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>31 Ocak Paz 20:30 · Merinos AKM Osmangazi Salonu</description>
+    </item>
+    <item>
+      <title>Bubilet — Feridun Düzağaç Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/feridun-duzagac-konseri</link>
+      <guid isPermaLink="false">6b8124130e4422dff573184a12180c18b65538a49e3294a51ddc49ce5b536484</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>04 Şubat Per 20:30 · Merinos AKM Osmangazi Salonu</description>
+    </item>
+    <item>
+      <title>Bubilet — Candles and Echoes - Gemlik</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/candles-and-echoes-gemlik</link>
+      <guid isPermaLink="false">50c6940ca343050607cd9c4ff77215f13f2899c7f277a5e30957c0d752fdd0d3</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>17 Aralık Per 20:15 · Gemlik Cemil Meriç Kültür Merkezi</description>
+    </item>
+    <item>
+      <title>Bubilet — Fadıl Aydın Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/fadil-aydin-konseri</link>
+      <guid isPermaLink="false">1279198ac76cdf90f7c8c72c1b6d3ae449316dde59bbf7af5f16820aebd809ed</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>15 Ocak Cum 20:00 · Merinos AKM Osmangazi Salonu</description>
+    </item>
+    <item>
+      <title>Bubilet — Yeni Türkü Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/-yeni-turku-konseri--</link>
+      <guid isPermaLink="false">c4f5f08a461a8ac6d70603a72f010edb3ca4f2d47e6e633705234db0e0900742</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>20 Aralık Paz 20:00 · Bursa BAOB Sahne</description>
+    </item>
+    <item>
+      <title>Bubilet — Taladro</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/taladro</link>
+      <guid isPermaLink="false">15aa4f9bfbb9499de91b3d6472fc2b9bc76f7f49de58177b80898768f52ece65</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>18 Aralık Cum 22:00 · Hayal Kahvesi Bursa</description>
+    </item>
+    <item>
+      <title>Bubilet — Sabahat Akkiraz Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/sabahat-akkiraz-konseri</link>
+      <guid isPermaLink="false">68f7b00c624e819dff6fb38eda8d4e1bf7b909a319c312d34ace6241b81ccf41</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>16 Şubat Sal 20:30 · Bursa BAOB Sahne</description>
+    </item>
+    <item>
+      <title>Bubilet — Hikayeden Adamlar - Mahalle Turnesi</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/hikayeden-adamlar-mahalle</link>
+      <guid isPermaLink="false">a829bcc3b39bf4d7d59ac9b089798821af228a4e11a70ee45308a0d09c0c336b</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>25 Aralık Cum 20:30 · Bursa BAOB Sahne</description>
+    </item>
+    <item>
+      <title>Bubilet — Redd Konseri</title>
+      <link>https://www.bubilet.com.tr/bursa/etkinlik/redd-konseri</link>
+      <guid isPermaLink="false">564c2f4aabc38e500aa07a6254e1b92d39a9555d4c00570efc3db8c6a9cf7dc4</guid>
+      <pubDate>Wed, 16 Dec 2026 00:56:06 +0300</pubDate>
+      <category>Bubilet</category>
+      <description>26 Aralık Cts 21:00 · Hayal Kahvesi Bursa</description>
+    </item>
+    </channel>
 </rss>
