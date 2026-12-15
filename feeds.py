@@ -36,7 +36,7 @@ groups={'bursa-kultur':('Kültür Envanteri | Bursa','env7'),'bursa-etkinlik':('
 def clean(s):return ' '.join(str(s or '').split())
 def parts(a):return [clean(t) for t in a.itertext() if clean(t)]
 def get(url):
- return subprocess.check_output(['curl','--compressed','-fsSL','--proto','=https','--max-time','24','--max-filesize','15000000','-A','RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)',url],timeout=30)
+ return subprocess.check_output(['curl','--compressed','-fsSL','--proto','=https','--max-time','24','--max-filesize','15000000','-H','Accept: application/pdf' if url.endswith('.pdf') else 'Accept: text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8','-A','RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)',url],timeout=30)
 def calendar(s):
  m=re.search(r'(\d{1,2})\s+([A-Za-zÇŞİÖÜĞçşığüö]+)(?:\s+(20\d\d))?',s)
  if not m:return
@@ -130,7 +130,9 @@ def fetch(k):
   for a in d.xpath('//a[contains(@href,"/film/")]'):
    p=parts(a)
    if a.get('class')=='yazi-':put(a.get('href'),' '.join(p[:2]),p[2])
-   elif 'genel-sira' in a.get('class','') and len(p)>=4:put(a.get('href'),' '.join(p[2:4]),p[0])
+   elif 'genel-sira' in a.get('class',''):
+    y=next((i for i,t in enumerate(p) if re.fullmatch(r'\(\d{4}\)',t)),0)
+    if y>=3:put(a.get('href'),' '.join(p[y-1:y+1]),p[y-3])
  elif k in ('yer2','kar','hafta'):
   for a in d.xpath('//a[@href]'):
    title=clean(a.text_content())
@@ -172,6 +174,10 @@ def publish(slug,title,keys,data):
    current[guid]=item
  for guid,item in old.items():
   site=item.findtext('category')
+  if site in ('Kamu İlan','Bubilet'):
+   line=html.unescape(item.findtext('description','')).split(' · ')[0].split('-')[-1]
+   expiry=calendar(line)
+   if expiry and (expiry<today or (expiry-today).days>180):continue
   if slug not in ['bursa-etkinlik','kamu'] or any(data[k] is None and sources[k][0]==site for k in keys) or (site=='Resmî Gazete' and now-parsedate_to_datetime(item.findtext('pubDate'))<timedelta(days=14)):
    current.setdefault(guid,item)
  if not current:raise ValueError(slug)
