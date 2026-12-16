@@ -24,7 +24,7 @@ sources={
 'isk6':('İŞKUR Bursa','https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?idId=bursa&il=Bursa'),
 'isk7':('İŞKUR Bursa','https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/?idId=bursa&il=Bursa'),
 'yer2':('Yerel Yönetimler','https://yerelyonetimler.csb.gov.tr/duyurular'),
-'kar':('Kariyer Kapısı','https://kariyerkapisi.gov.tr/isealim'),
+'kar':('Kariyer Kapısı','https://kariyerkapisi.gov.tr/RSS'),
 'res':('Resmî Gazete','https://www.resmigazete.gov.tr/'),
 'nuka':('Nuka Knights','https://nukaknights.com/en/'),
 'run2':('RunRepeat','https://runrepeat.com/'),
@@ -73,6 +73,18 @@ def fetch(k):
   return rows
  raw=Path(k).read_bytes() if cache else get(base)
  s=raw.decode('utf8','replace')
+ if k=='kar':
+  root=E.fromstring(raw,E.XMLParser(resolve_entities=False,no_network=True))
+  if root.tag!='rss':raise ValueError('Kariyer Kapısı RSS alınamadı')
+  for item in root.findall('channel/item'):
+   url=item.findtext('link','').strip()
+   if not url.startswith('https://kariyerkapisi.gov.tr/IlanDetay?i='):continue
+   desc=clean(item.findtext('category'))
+   try:desc+=' · Yayın '+parsedate_to_datetime(item.findtext('pubDate')).strftime('%d.%m.%Y')
+   except (ValueError,TypeError):pass
+   put(url,item.findtext('title'),desc)
+  if not rows:raise ValueError('Kariyer Kapısı bağlantısı bulunamadı')
+  return rows
  if k=='bile3':
   for r in json.loads(s)['items']:
    if r['cityName']!='Bursa' or not r['seoUrl']:continue
@@ -133,7 +145,7 @@ def fetch(k):
    elif 'genel-sira' in a.get('class',''):
     y=next((i for i,t in enumerate(p) if re.fullmatch(r'\(\d{4}\)',t)),0)
     if y>=3:put(a.get('href'),' '.join(p[y-1:y+1]),p[y-3])
- elif k in ('yer2','kar','hafta'):
+ elif k in ('yer2','hafta'):
   for a in d.xpath('//a[@href]'):
    title=clean(a.text_content())
    if k=='hafta' and '/etkinlik/' in a.get('href') and len(title)>7:put(a.get('href'),title)
@@ -163,7 +175,6 @@ def publish(slug,title,keys,data):
    if guid in current:continue
    prev=old.get(guid)
    stamp=prev.findtext('pubDate') if prev is not None else format_datetime(now)
-   if prev is not None and k=='kam':link=prev.findtext('link')
    item=E.Element('item')
    E.SubElement(item,'title').text=(site+' — ' if len(keys)>1 else '')+name
    E.SubElement(item,'link').text=link
@@ -188,6 +199,15 @@ def publish(slug,title,keys,data):
  print(file,len(ch.findall('item')))
 if __name__=='__main__':
  with ThreadPoolExecutor(6) as pool:data=dict(pool.map(collect,sources))
+ import os
+ if os.getenv("GITHUB_STEP_SUMMARY"):
+  with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf8") as report:
+   print("## Kaynak kontrolü\n\n| Kaynak | Bu taramada okunan kayıt |\n|---|---:|",file=report)
+   for code,result in data.items():
+    label=sources[code][0]
+    if code in ('isk6','isk7'):label+=(' işçi' if code=='isk6' else ' memur')
+    print('|',label,'|',len(result) if result is not None else 'Okunamadı','|',file=report)
+    if result is None: print('::warning::'+label+' bu çalıştırmada okunamadı')
  failed=[]
  for slug,(title,keys) in groups.items():
   try:publish(slug,title,keys.split(),data)
