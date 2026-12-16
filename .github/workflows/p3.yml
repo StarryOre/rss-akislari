@@ -55,6 +55,42 @@ jobs:
 
           from threading import Event
           blocked=Event()
+          import json
+          kar_blocked=Event()
+          def positions(link,title,item):
+              if kar_blocked.is_set() or not item.findtext("description","").startswith(("B Grubu","Sözleşmeli Personel")):return
+              guid=link.split("?i=")[-1]
+              if not re.fullmatch(r"[0-9a-fA-F-]{36}",guid):return
+              def read(endpoint):
+                  return json.loads(subprocess.check_output(["curl","-fsS","--max-time","12","--max-filesize","5000000","-H","Content-Type: application/json","-d",json.dumps({"ilanGuid":guid}),"https://api.kariyerkapisi.gov.tr/api/"+endpoint],stderr=subprocess.DEVNULL,timeout=15))
+              def body(obj):
+                  return re.sub(r"\[[^]]{1,60}\]|<[^>]+>"," ",html.unescape(obj.get("ilanMetni") or ""))
+              try:
+                  rows=read("altilan/GetAltIlanInfoByIlanIdPublic")
+                  if not isinstance(rows,list):return
+                  print("Kariyer kadroları",len(rows))
+                  if not any(re.search(r"calisma ekonomisi|lisans|4429|4001|ceko",norm(body(r))) for r in rows):return
+                  main=read("ilan/GetIlanPreviewPublic")
+                  end=datetime.fromisoformat(main["bitTarih"]).replace(tzinfo=zone)
+                  if end<now:return
+                  general=norm(body(main))
+                  matches=[]
+                  for r in rows:
+                      s=body(r)
+                      if not re.search(r"kpss|kamu personeli secme sinav",norm(s)):continue
+                      if not re.search(r"\bp\s*0?3\b|kpssp3",norm(s)):
+                          if not re.search(r"(?<!on )\blisans\b.{0,85}kpss.{0,18}\bp3\b",general) or re.search(r"p9[34]|on lisans|onlisans|ortaogretim",norm(s)):continue
+                          s="KPSS P3 "+s
+                      label=evaluate(s)
+                      if label:
+                          cities=", ".join(dict.fromkeys(str(c.get("il") or "") for c in r.get("kontenjanList") or []))
+                          matches.append(str(r.get("ilanBaslik") or title)+" "+cities+" · "+label)
+                  if matches and guid!="c77b691f-b201-4bca-885b-a8fc19ce6b6e":
+                      if any(re.search(r"\bbursa\b",norm(m)) for m in matches) and "bursa" not in norm(title):title+=" · Bursa"
+                      return link,title,"Son başvuru "+end.strftime("%d.%m.%Y %H.%M")+" | "+" | ".join(matches),parsedate_to_datetime(item.findtext("pubDate"))
+              except (subprocess.CalledProcessError,subprocess.TimeoutExpired,ValueError,KeyError,TypeError,AttributeError) as exc:
+                  print("::warning::Kariyer kadro bilgileri okunamadı",type(exc).__name__)
+                  if isinstance(exc,subprocess.CalledProcessError) and exc.returncode==22:kar_blocked.set()
           def extract(item):
               link=item.findtext("link","")
               source=item.findtext("category","")
@@ -62,6 +98,7 @@ jobs:
               if urlsplit(link).hostname not in {"www.resmigazete.gov.tr","www.iskur.gov.tr","kamuilan.sbb.gov.tr","yerelyonetimler.csb.gov.tr","kariyerkapisi.gov.tr"}:return
               if source=="Kamu İlan" and blocked.is_set():return
               title=item.findtext("title","")
+              if source=="Kariyer Kapısı":return positions(link,title,item)
               if source=="Kamu İlan" and not re.search(r"memur|buro|veri hazirlama|lisans mezunu|sozlesmeli personel|bilgisayar isletmeni",norm(title)):return
               try:
                   raw=subprocess.check_output(["curl","--proto","=https","-fsSL","--max-time","14","--max-filesize","15000000","-A","RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)",link],stderr=subprocess.DEVNULL,timeout=17)
