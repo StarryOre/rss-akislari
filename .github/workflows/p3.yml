@@ -90,7 +90,7 @@ jobs:
                       return link,title,"Son başvuru "+end.strftime("%d.%m.%Y %H.%M")+" | "+" | ".join(matches),parsedate_to_datetime(item.findtext("pubDate"))
               except (subprocess.CalledProcessError,subprocess.TimeoutExpired,ValueError,KeyError,TypeError,AttributeError) as exc:
                   print("::warning::Kariyer kadro bilgileri okunamadı",type(exc).__name__)
-                  if isinstance(exc,subprocess.CalledProcessError) and exc.returncode==22:kar_blocked.set()
+                  if isinstance(exc,subprocess.SubprocessError):kar_blocked.set()
           def extract(item):
               link=item.findtext("link","")
               source=item.findtext("category","")
