@@ -7,6 +7,7 @@ from email.utils import format_datetime,parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin,quote
 from lxml import html as H, etree as E
+from bursa_dedup import load_sources, merge_bursa, put_source_row, same_listing
 now=datetime.now(ZoneInfo('Europe/Istanbul')).replace(microsecond=0)
 today=now.date()
 months='Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
@@ -66,7 +67,10 @@ def fetch(k):
   link=quote(urljoin(base,url),safe=":/?&=%-._~+")
   if not link.startswith('https://') or not clean(title):return
   guid=hashlib.sha256((site+'|'+(key or link)).encode()).hexdigest()
-  rows.setdefault(guid,(link,clean(title),clean(info),site))
+  row=(link,clean(title),clean(info),site)
+  if k in groups['bursa-etkinlik'][1].split():
+   put_source_row(rows,guid,row)
+  else:rows.setdefault(guid,row)
  if k=='res':
   if cache:return {}
   for a in pdf_jobs(base):put(*a)
@@ -89,7 +93,8 @@ def fetch(k):
   for r in json.loads(s)['items']:
    if r['cityName']!='Bursa' or not r['seoUrl']:continue
    path='/tr-tr/'+r['organizerUrl']+'/'+r['seoUrl']
-   put(path,r['name'],' · '.join(filter(None,[r['dateText'],r['saloonName'],r['categoryName']])))
+   venue=r['saloonName'] or 'Mekân belirtilmedi'
+   put(path,r['name'],' · '.join(filter(None,[r['dateText'],venue,r['categoryName']])))
   return rows
  d=H.fromstring(s)
  if k=='env7':
@@ -119,7 +124,9 @@ def fetch(k):
    if r.get('eventCode') and r.get('firstPerformanceDate'):
     start=datetime.fromtimestamp(r['firstPerformanceDate']/1000,now.tzinfo)
     end=datetime.fromtimestamp((r.get('lastPerformanceDate') or r['firstPerformanceDate'])/1000,now.tzinfo)
-    put('/etkinlik/'+r['eventCode']+'/TURKIYE/tr',r['eventName'],start.strftime('%d.%m.%Y')+' · '+str(r.get('venueName','')),end.date())
+    schedule=start.strftime('%d.%m.%Y %H:%M')
+    if start!=end:schedule+=' – '+end.strftime('%d.%m.%Y %H:%M')
+    put('/etkinlik/'+r['eventCode']+'/TURKIYE/tr',r['eventName'],schedule+' · '+str(r.get('venueName','')),end.date())
  elif k=='kam':
   for a in d.xpath('//a[starts-with(@href,"ilanDetay.aspx")]'):
    p=parts(a)
@@ -163,6 +170,9 @@ def collect(k):
 def publish(slug,title,keys,data):
  file=Path(slug+'.xml')
  old={n.findtext('guid'):n for n in E.parse(str(file)).findall('channel/item')} if file.exists() else {}
+ bursa=slug=='bursa-etkinlik'
+ if bursa:previous,old,history=load_sources(old)
+ else:history=old
  current={}
  rss=E.Element('rss',version='2.0')
  ch=E.SubElement(rss,'channel')
@@ -173,15 +183,17 @@ def publish(slug,title,keys,data):
   if records is None:continue
   for guid,(link,name,info,site) in records.items():
    if guid in current:continue
-   prev=old.get(guid)
-   stamp=prev.findtext('pubDate') if prev is not None else format_datetime(now)
+   prev=history.get(guid)
    item=E.Element('item')
    E.SubElement(item,'title').text=(site+' — ' if len(keys)>1 else '')+name
    E.SubElement(item,'link').text=link
    E.SubElement(item,'guid',isPermaLink='false').text=guid
-   E.SubElement(item,'pubDate').text=stamp
+   E.SubElement(item,'pubDate').text=format_datetime(now)
    E.SubElement(item,'category').text=site
    E.SubElement(item,'description').text=html.escape(info or site)
+   # Resolve year-less dates against this run before restoring first detection.
+   if prev is not None and (not bursa or same_listing(item,prev)):
+    item.find('pubDate').text=prev.findtext('pubDate')
    current[guid]=item
  for guid,item in old.items():
   site=item.findtext('category')
@@ -191,6 +203,7 @@ def publish(slug,title,keys,data):
    if expiry and (expiry<today or (expiry-today).days>180):continue
   if slug not in ['bursa-etkinlik','kamu'] or any(data[k] is None and sources[k][0]==site for k in keys) or (site=='Resmî Gazete' and now-parsedate_to_datetime(item.findtext('pubDate'))<timedelta(days=14)):
    current.setdefault(guid,item)
+ if bursa:current=merge_bursa(current,previous)
  if not current:raise ValueError(slug)
  ch.extend(sorted(current.values(),key=lambda i:parsedate_to_datetime(i.findtext('pubDate')),reverse=True)[:400])
  raw=E.tostring(rss,encoding='UTF-8',xml_declaration=True,pretty_print=True)
