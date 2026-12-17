@@ -1,6 +1,366 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel><title>Bursa | Yerel Haberler</title><link>https://github.com/StarryOre/rss-akislari</link><description>Bursa | Yerel Haberler | Bağımsız RSS</description><language>tr-TR</language><item>
+  <channel><title>Bursa | Yerel Haberler</title><link>https://github.com/StarryOre/rss-akislari</link><description>Bursa | Yerel Haberler | Bağımsız RSS</description><language>tr-TR</language><item><title>Bursada Bugün — İl Millî Eğitim Müdürü Gürhan Çokgezer'den Mustafakemalpaşa ilçesine ziyaret</title><link>https://www.bursadabugun.com/haber/il-mill-icirc-egitim-muduru-gurhan-cokgezer-den-mustafakemalpasa-ilcesine-ziyaret-1972152.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/il-mill-icirc-egitim-muduru-gurhan-cokgezer-den-mustafakemalpasa-ilcesine-ziyaret-1972152.html</guid><pubDate>Thu, 17 Dec 2026 16:24:44 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — İl Millî Eğitim Müdürü Gürhan Çokgezer’den Mustafakemalpaşa ilçesine ziyaret</title><link>https://www.sosyaltv.com.tr/il-milli-egitim-muduru-gurhan-cokgezerden-mustafakemalpasa-ilcesine-ziyaret</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/il-milli-egitim-muduru-gurhan-cokgezerden-mustafakemalpasa-ilcesine-ziyaret</guid><pubDate>Thu, 17 Dec 2026 16:13:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Bursa'nın o ilçesinde yetişiyor! Avrupa sofralarına kadar ulaşıyor</title><link>https://www.bursadabugun.com/haber/bursa-nin-o-ilcesinde-yetisiyor-avrupa-sofralarina-kadar-ulasiyor-1972149.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-o-ilcesinde-yetisiyor-avrupa-sofralarina-kadar-ulasiyor-1972149.html</guid><pubDate>Thu, 17 Dec 2026 16:12:43 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa metrosunda isim değişikliği gündemde! Kente yeni lojistik merkezi...</title><link>https://www.bursadabugun.com/haber/bursa-metrosunda-isim-degisikligi-gundemde-kente-yeni-lojistik-merkezi-1972148.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-metrosunda-isim-degisikligi-gundemde-kente-yeni-lojistik-merkezi-1972148.html</guid><pubDate>Thu, 17 Dec 2026 16:03:47 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'daki dev fabrikaya siber saldırı şoku! Kritik bilgiler ele geçirildi...</title><link>https://www.bursadabugun.com/haber/bursa-daki-dev-fabrikaya-siber-saldiri-soku-kritik-bilgiler-ele-gecirildi-1972147.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-daki-dev-fabrikaya-siber-saldiri-soku-kritik-bilgiler-ele-gecirildi-1972147.html</guid><pubDate>Thu, 17 Dec 2026 16:01:15 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da kentsel dönüşüm müjdesi! Başkan Vekili Biba duyurdu...</title><link>https://www.bursadabugun.com/haber/bursa-da-kentsel-donusum-mujdesi-baskan-vekili-biba-duyurdu-1972146.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kentsel-donusum-mujdesi-baskan-vekili-biba-duyurdu-1972146.html</guid><pubDate>Thu, 17 Dec 2026 15:59:20 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da yangında evlerini kaybeden gazi ve eşine belediyeden destek!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-yanginda-evlerini-kaybeden-gazi-ve-esine-belediyeden-destek-1775987</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-yanginda-evlerini-kaybeden-gazi-ve-esine-belediyeden-destek-1775987</guid>
+      <pubDate>Thu, 17 Dec 2026 15:33:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — Dünyaca ünlü Virtüözden Bursa’da unutulmaz konser</title><link>https://www.sosyaltv.com.tr/dunyaca-unlu-virtuozden-bursada-unutulmaz-konser</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/dunyaca-unlu-virtuozden-bursada-unutulmaz-konser</guid><pubDate>Thu, 17 Dec 2026 15:26:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da fabrika çalışanlarına yönelik yeni hizmet! Üç mahalleye kapalı servis durağı yapıldı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-fabrika-calisanlarina-yonelik-yeni-hizmet-uc-mahalleye-kapali-servis-duragi-yapildi-1775978</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-fabrika-calisanlarina-yonelik-yeni-hizmet-uc-mahalleye-kapali-servis-duragi-yapildi-1775978</guid>
+      <pubDate>Thu, 17 Dec 2026 15:24:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da Mukaddes Emanetler Sergisi kapılarını açtı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-mukaddes-emanetler-sergisi-kapilarini-acti-1775972</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-mukaddes-emanetler-sergisi-kapilarini-acti-1775972</guid>
+      <pubDate>Thu, 17 Dec 2026 15:16:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa esnafından vergi ve emeklilik çağrısı! Gelir vergisi yüzde 10'a düşürülsün</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-esnafindan-vergi-ve-emeklilik-cagrisi-gelir-vergisi-yuzde-10-a-dusurulsun-1775969</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-esnafindan-vergi-ve-emeklilik-cagrisi-gelir-vergisi-yuzde-10-a-dusurulsun-1775969</guid>
+      <pubDate>Thu, 17 Dec 2026 15:16:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da dev savunma sanayii fuarı için hazırlıklar hız kazandı! IDEF 2027'nin yol haritası görüşüldü</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-dev-savunma-sanayii-fuari-icin-hazirliklar-hiz-kazandi-idef-2027-nin-yol-haritasi-gorusuldu-1775960</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-dev-savunma-sanayii-fuari-icin-hazirliklar-hiz-kazandi-idef-2027-nin-yol-haritasi-gorusuldu-1775960</guid>
+      <pubDate>Thu, 17 Dec 2026 15:08:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa İznik'te zeytin hasadında acı olay!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-iznik-te-zeytin-hasadinda-aci-olay-1775957</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-iznik-te-zeytin-hasadinda-aci-olay-1775957</guid>
+      <pubDate>Thu, 17 Dec 2026 15:08:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'daki ceza infaz kurumları için kritik toplantı! Gemlik'te yeni diş ünitesi hizmete açıldı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-daki-ceza-infaz-kurumlari-icin-kritik-toplanti-gemlik-te-yeni-dis-unitesi-hizmete-acildi-1775954</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-daki-ceza-infaz-kurumlari-icin-kritik-toplanti-gemlik-te-yeni-dis-unitesi-hizmete-acildi-1775954</guid>
+      <pubDate>Thu, 17 Dec 2026 15:06:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — İnegöl'de 30 genç uluslararası ticaret alanında sertifikalarını aldı</title><link>https://www.sosyaltv.com.tr/inegolde-30-genc-uluslararasi-ticaret-alaninda-sertifikalarini-aldi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/inegolde-30-genc-uluslararasi-ticaret-alaninda-sertifikalarini-aldi</guid><pubDate>Thu, 17 Dec 2026 14:58:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Bursa Ceza İnfaz Kurumlarının "3 Aylık Mahalli Toplantı...</title><link>https://www.bursadabugun.com/haber/bursa-ceza-infaz-kurumlarinin-3-aylik-mahalli-toplantisi-yapildi-1972124.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-ceza-infaz-kurumlarinin-3-aylik-mahalli-toplantisi-yapildi-1972124.html</guid><pubDate>Thu, 17 Dec 2026 14:51:29 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — 1,5 ay önce göreve başlayan doktor Bursa'da evinde ölü ...</title><link>https://www.bursadabugun.com/haber/1-5-ay-once-goreve-baslayan-doktor-bursa-da-evinde-olu-bulundu-1972121.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/1-5-ay-once-goreve-baslayan-doktor-bursa-da-evinde-olu-bulundu-1972121.html</guid><pubDate>Thu, 17 Dec 2026 14:45:35 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da genç doktor evinde ölü bulundu! 1,5 ay önce göreve başlamıştı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-genc-doktor-evinde-olu-bulundu-1-5-ay-once-goreve-baslamisti-1775936</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-genc-doktor-evinde-olu-bulundu-1-5-ay-once-goreve-baslamisti-1775936</guid>
+      <pubDate>Thu, 17 Dec 2026 14:44:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — İznik Gölü yine TBMM gündeminde</title><link>https://www.bursahaber.com/teknoloji/iznik-golu-yine-tbmm-gundeminde-2808845</link><guid isPermaLink="true">https://www.bursahaber.com/teknoloji/iznik-golu-yine-tbmm-gundeminde-2808845</guid><pubDate>Thu, 17 Dec 2026 11:33:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da hafta sonu nereye gidilir? Mutlaka görülmesi gereken adresler</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-hafta-sonu-nereye-gidilir-mutlaka-gorulmesi-gereken-adresler-1775933</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-hafta-sonu-nereye-gidilir-mutlaka-gorulmesi-gereken-adresler-1775933</guid>
+      <pubDate>Thu, 17 Dec 2026 14:33:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — Nilüfer’de izinsiz afiş ve tabelalar kaldırıldı</title><link>https://www.sosyaltv.com.tr/niluferde-izinsiz-afis-ve-tabelalar-kaldirildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/niluferde-izinsiz-afis-ve-tabelalar-kaldirildi</guid><pubDate>Thu, 17 Dec 2026 14:28:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Bursa'daki otomotiv devlerini etkileyecek karar! Onayla...</title><link>https://www.bursadabugun.com/haber/bursa-daki-otomotiv-devlerini-etkileyecek-karar-onaylandi-1972110.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-daki-otomotiv-devlerini-etkileyecek-karar-onaylandi-1972110.html</guid><pubDate>Thu, 17 Dec 2026 14:25:13 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa otomotiv sanayisini yakından ilgilendiren karar! AB'den Türkiye'ye avantaj yok...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-yakindan-ilgilendiren-karar-ab-den-turkiye-ye-avantaj-yok-1775912</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-yakindan-ilgilendiren-karar-ab-den-turkiye-ye-avantaj-yok-1775912</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa İnegöl'de 30 genç uluslararası ticaret alanında sertifikalarını aldı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-30-genc-uluslararasi-ticaret-alaninda-sertifikalarini-aldi-1775909</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-30-genc-uluslararasi-ticaret-alaninda-sertifikalarini-aldi-1775909</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Nilüfer'de izinsiz afiş ve tabelalar kaldırıldı</title><link>https://www.bursadabugun.com/haber/nilufer-de-izinsiz-afis-ve-tabelalar-kaldirildi-1972108.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/nilufer-de-izinsiz-afis-ve-tabelalar-kaldirildi-1972108.html</guid><pubDate>Thu, 17 Dec 2026 14:16:36 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa Nilüfer’de izinsiz afiş ve tabelalar kaldırıldı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-izinsiz-afis-ve-tabelalar-kaldirildi-1775888</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-izinsiz-afis-ve-tabelalar-kaldirildi-1775888</guid>
+      <pubDate>Thu, 17 Dec 2026 14:11:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Bursa'da zeytin hasadı ölümle bitti!</title><link>https://www.bursadabugun.com/haber/bursa-da-zeytin-hasadi-olumle-bitti-1972103.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-zeytin-hasadi-olumle-bitti-1972103.html</guid><pubDate>Thu, 17 Dec 2026 14:07:06 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — YORUMLAYALIM #54 | Bursaspor'da Iheanacho meselesi nereden çıktı? Enes Çelik'in taraftara jesti ve transfer gündemi</title>
+      <link>https://www.bursahakimiyet.com.tr/bursaspor/yorumlayalim-54-bursaspor-da-iheanacho-meselesi-nereden-cikti-enes-celik-in-taraftara-jesti-ve-transfer-gundemi-1775882</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/yorumlayalim-54-bursaspor-da-iheanacho-meselesi-nereden-cikti-enes-celik-in-taraftara-jesti-ve-transfer-gundemi-1775882</guid>
+      <pubDate>Thu, 17 Dec 2026 14:07:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da ihtiyaç sahibi 284 aileye soba yardımı yapıldı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-ihtiyac-sahibi-284-aileye-soba-yardimi-yapildi-1775879</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-ihtiyac-sahibi-284-aileye-soba-yardimi-yapildi-1775879</guid>
+      <pubDate>Thu, 17 Dec 2026 14:07:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Yeni Parti Bursa Milletvekili Öztürk, "Made in EU" düzenlemesini değerlendirdi</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/yeni-parti-bursa-milletvekili-ozturk-made-in-eu-duzenlemesini-degerlendirdi-1775876</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/yeni-parti-bursa-milletvekili-ozturk-made-in-eu-duzenlemesini-degerlendirdi-1775876</guid>
+      <pubDate>Thu, 17 Dec 2026 14:06:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da İznik Gölü'nün su kaybı TBMM gündeminde! Üç temel neden ve İnegöl önerisi...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-iznik-golu-nun-su-kaybi-tbmm-gundeminde-uc-temel-neden-ve-inegol-onerisi-1775873</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-iznik-golu-nun-su-kaybi-tbmm-gundeminde-uc-temel-neden-ve-inegol-onerisi-1775873</guid>
+      <pubDate>Thu, 17 Dec 2026 14:04:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'nın gıda sektörünün üretim gücü WorldFood İstanbul'da sergilendi! Özer Matlı firmalarla buluştu...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-gida-sektorunun-uretim-gucu-worldfood-istanbul-da-sergilendi-ozer-matli-firmalarla-bulustu-1775870</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-gida-sektorunun-uretim-gucu-worldfood-istanbul-da-sergilendi-ozer-matli-firmalarla-bulustu-1775870</guid>
+      <pubDate>Thu, 17 Dec 2026 13:55:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da Şahin Biba şehit Mevlüt Kahveci'nin ailesiyle bir araya geldi</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-sahin-biba-sehit-mevlut-kahveci-nin-ailesiyle-bir-araya-geldi-1775864</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-sahin-biba-sehit-mevlut-kahveci-nin-ailesiyle-bir-araya-geldi-1775864</guid>
+      <pubDate>Thu, 17 Dec 2026 13:53:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'da konut satışlarında düşüş! Sıfır konutlar geriledi, yabancıların tercihi değişti</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-konut-satislarinda-dusus-sifir-konutlar-geriledi-yabancilarin-tercihi-degisti-1775822</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-konut-satislarinda-dusus-sifir-konutlar-geriledi-yabancilarin-tercihi-degisti-1775822</guid>
+      <pubDate>Thu, 17 Dec 2026 13:28:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Bursa'da dairede yangın paniği! Ekipler seferber oldu</title><link>https://www.bursadabugun.com/haber/bursa-da-dairede-yangin-panigi-ekipler-seferber-oldu-1972086.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-dairede-yangin-panigi-ekipler-seferber-oldu-1972086.html</guid><pubDate>Thu, 17 Dec 2026 13:23:19 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Yıldırım Belediyesinden Aşık Reyhani’ye vefa</title><link>https://www.bursahaber.com/bolge/yildirim-belediyesinden-asik-reyhani-ye-vefa-2808827</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/yildirim-belediyesinden-asik-reyhani-ye-vefa-2808827</guid><pubDate>Thu, 17 Dec 2026 10:22:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'nın en hızlı büyüyen ilçesindeki sorun Meclis'e t...</title><link>https://www.bursadabugun.com/haber/bursa-nin-en-hizli-buyuyen-ilcesindeki-sorun-meclis-e-tasindi-mahalle-mahalle-listelendi-1972085.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-en-hizli-buyuyen-ilcesindeki-sorun-meclis-e-tasindi-mahalle-mahalle-listelendi-1972085.html</guid><pubDate>Thu, 17 Dec 2026 13:15:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da bir günde gezilecek yerler! İşte mutlaka görül...</title><link>https://www.bursadabugun.com/haber/bursa-da-bir-gunde-gezilecek-yerler-iste-mutlaka-gorulmesi-gereken-5-rota-1972082.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-bir-gunde-gezilecek-yerler-iste-mutlaka-gorulmesi-gereken-5-rota-1972082.html</guid><pubDate>Thu, 17 Dec 2026 13:02:11 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da iflas eden gıda şirketiyle ilgili yeni gelişme! Alacaklılar için süre belli oldu</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-iflas-eden-gida-sirketiyle-ilgili-yeni-gelisme-alacaklilar-icin-sure-belli-oldu-1775750</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-iflas-eden-gida-sirketiyle-ilgili-yeni-gelisme-alacaklilar-icin-sure-belli-oldu-1775750</guid>
+      <pubDate>Thu, 17 Dec 2026 12:43:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursaspor maçına FIFA kokartlı hakem</title>
+      <link>https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-macina-fifa-kokartli-hakem-1775741</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-macina-fifa-kokartli-hakem-1775741</guid>
+      <pubDate>Thu, 17 Dec 2026 12:28:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa otomotiv sanayisini de ilgilendiren 4 karşı hamle! Cumhurbaşkanı Erdoğan'dan Avrupa'ya net mesaj...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-de-ilgilendiren-4-karsi-hamle-cumhurbaskani-erdogan-dan-avrupa-ya-net-mesaj-1775738</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-de-ilgilendiren-4-karsi-hamle-cumhurbaskani-erdogan-dan-avrupa-ya-net-mesaj-1775738</guid>
+      <pubDate>Thu, 17 Dec 2026 12:26:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Bursa'da trafikte meydan muharebesi! Sürücüler birbirin...</title><link>https://www.bursadabugun.com/haber/bursa-da-trafikte-meydan-muharebesi-suruculer-birbirine-girdi-1972072.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-trafikte-meydan-muharebesi-suruculer-birbirine-girdi-1972072.html</guid><pubDate>Thu, 17 Dec 2026 12:22:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da ‘yol verme' kavgası meydan muharebesine döndü!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-yol-verme-kavgasi-meydan-muharebesine-dondu-1775726</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-yol-verme-kavgasi-meydan-muharebesine-dondu-1775726</guid>
+      <pubDate>Thu, 17 Dec 2026 12:21:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Bursa'da buzlanan yolda facianın eşiğinden dönüldü! Tır...</title><link>https://www.bursadabugun.com/haber/bursa-da-buzlanan-yolda-facianin-esiginden-donuldu-tir-yolu-tamamen-kapatti-1972070.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-buzlanan-yolda-facianin-esiginden-donuldu-tir-yolu-tamamen-kapatti-1972070.html</guid><pubDate>Thu, 17 Dec 2026 12:16:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'yı da derinden etkileyecek hamleye karşı Türkiye'...</title><link>https://www.bursadabugun.com/haber/bursa-yi-da-derinden-etkileyecek-hamleye-karsi-turkiye-nin-4-maddelik-plani-belli-oldu-1972067.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-yi-da-derinden-etkileyecek-hamleye-karsi-turkiye-nin-4-maddelik-plani-belli-oldu-1972067.html</guid><pubDate>Thu, 17 Dec 2026 12:06:32 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — Yıldırım’da Aşık Reyhani, vefatının 20. yılında anıldı</title><link>https://www.sosyaltv.com.tr/yildirimda-asik-reyhani-vefatinin-20-yilinda-anildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/yildirimda-asik-reyhani-vefatinin-20-yilinda-anildi</guid><pubDate>Thu, 17 Dec 2026 12:05:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Yıldırım Belediyesi'nden Aşık Reyhani'ye vefa!</title><link>https://www.bursadabugun.com/haber/yildirim-belediyesi-nden-asik-reyhani-ye-vefa-1972061.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/yildirim-belediyesi-nden-asik-reyhani-ye-vefa-1972061.html</guid><pubDate>Thu, 17 Dec 2026 12:00:05 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa Yıldırım Belediyesi’nden Aşık Reyhani’ye vefa</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-yildirim-belediyesi-nden-asik-reyhani-ye-vefa-1775699</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-yildirim-belediyesi-nden-asik-reyhani-ye-vefa-1775699</guid>
+      <pubDate>Thu, 17 Dec 2026 11:55:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa'dan Bilecik'e gelen öğrenciler yurt etkinliklerini tanıdı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-dan-bilecik-e-gelen-ogrenciler-yurt-etkinliklerini-tanidi-1775696</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-dan-bilecik-e-gelen-ogrenciler-yurt-etkinliklerini-tanidi-1775696</guid>
+      <pubDate>Thu, 17 Dec 2026 11:54:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — Bursa Uludağ Üniversitesinden Avrupa hamlesi</title><link>https://www.bursahaber.com/egitim/bursa-uludag-universitesinden-avrupa-hamlesi-2808794</link><guid isPermaLink="true">https://www.bursahaber.com/egitim/bursa-uludag-universitesinden-avrupa-hamlesi-2808794</guid><pubDate>Thu, 17 Dec 2026 08:52:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'dan Bilecik'e götürdüğü uyuşturucu haplarla yakalandı!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-dan-bilecik-e-goturdugu-uyusturucu-haplarla-yakalandi-1775693</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-dan-bilecik-e-goturdugu-uyusturucu-haplarla-yakalandi-1775693</guid>
+      <pubDate>Thu, 17 Dec 2026 11:51:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — Osmangazi’de çocukların geleceğine güçlü yatırım</title><link>https://www.bursahaber.com/bolge/osmangazi-de-cocuklarin-gelecegine-guclu-yatirim-2808788</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/osmangazi-de-cocuklarin-gelecegine-guclu-yatirim-2808788</guid><pubDate>Thu, 17 Dec 2026 08:49:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa'da Laptop Satmak: Nilüfer'den İnegöl'e Adresten Satışın Adımları</title><link>https://www.bursahaber.com/genel/bursa-da-laptop-satmak-nilufer-den-inegol-e-adresten-satisin-adimlari-2808791</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-laptop-satmak-nilufer-den-inegol-e-adresten-satisin-adimlari-2808791</guid><pubDate>Thu, 17 Dec 2026 08:45:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa otomotiv sanayisini de ilgilendiren vergi tablosu! ÖTV'de 207 milyar TL'lik açık...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-de-ilgilendiren-vergi-tablosu-otv-de-207-milyar-tl-lik-acik-1775708</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisini-de-ilgilendiren-vergi-tablosu-otv-de-207-milyar-tl-lik-acik-1775708</guid>
+      <pubDate>Thu, 17 Dec 2026 11:39:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — İnegöl'de trafiğin yükünü azaltacak otopark hamlesi</title><link>https://www.sosyaltv.com.tr/inegolde-trafigin-yukunu-azaltacak-otopark-hamlesi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/inegolde-trafigin-yukunu-azaltacak-otopark-hamlesi</guid><pubDate>Thu, 17 Dec 2026 11:20:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa Kapalı Çarşı'nın acı kaybı! Cengiz Baydüz hayatını kaybetti</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-kapali-carsi-nin-aci-kaybi-cengiz-bayduz-hayatini-kaybetti-1775669</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-kapali-carsi-nin-aci-kaybi-cengiz-bayduz-hayatini-kaybetti-1775669</guid>
+      <pubDate>Thu, 17 Dec 2026 11:20:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa Uludağ Üniversitesinin koordinatörlüğündeki AB projesinde çalışmalar başladı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-universitesinin-koordinatorlugundeki-ab-projesinde-calismalar-basladi-1775657</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-universitesinin-koordinatorlugundeki-ab-projesinde-calismalar-basladi-1775657</guid>
+      <pubDate>Thu, 17 Dec 2026 11:16:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursada Bugün — Bursa'da belediyeden kritik uyarı! Başkanın adını kulla...</title><link>https://www.bursadabugun.com/haber/bursa-da-belediyeden-kritik-uyari-baskanin-adini-kullaniyorlar-1972042.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-belediyeden-kritik-uyari-baskanin-adini-kullaniyorlar-1972042.html</guid><pubDate>Thu, 17 Dec 2026 11:15:02 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa OSB’de sanayicilere yeşil dönüşüm semineri!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-osb-de-sanayicilere-yesil-donusum-semineri-1775654</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-osb-de-sanayicilere-yesil-donusum-semineri-1775654</guid>
+      <pubDate>Thu, 17 Dec 2026 11:14:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — BESOB Başkanı Bilgit’ten Bursa esnafı için önemli çağrı</title><link>https://www.sosyaltv.com.tr/besob-baskani-bilgitten-bursa-esnafi-icin-onemli-cagri</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/besob-baskani-bilgitten-bursa-esnafi-icin-onemli-cagri</guid><pubDate>Thu, 17 Dec 2026 11:13:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa Osmangazi’de “Her Şey Çocuklar İçin”</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-her-sey-cocuklar-icin-1775648</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-her-sey-cocuklar-icin-1775648</guid>
+      <pubDate>Thu, 17 Dec 2026 11:12:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa İnegöl Belediyesi'nden trafiğin yükünü azaltacak otopark hamlesi!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-belediyesi-nden-trafigin-yukunu-azaltacak-otopark-hamlesi-1775645</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-belediyesi-nden-trafigin-yukunu-azaltacak-otopark-hamlesi-1775645</guid>
+      <pubDate>Thu, 17 Dec 2026 11:11:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa üretimi Dacia Striker'ın güvenlik karnesi belli oldu! Testte 3 yıldızda kaldı...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-uretimi-dacia-striker-in-guvenlik-karnesi-belli-oldu-testte-3-yildizda-kaldi-1775639</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-uretimi-dacia-striker-in-guvenlik-karnesi-belli-oldu-testte-3-yildizda-kaldi-1775639</guid>
+      <pubDate>Thu, 17 Dec 2026 11:02:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursaspor tribünlerinin acı kaybı!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-tribunlerinin-aci-kaybi-1775633</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-tribunlerinin-aci-kaybi-1775633</guid>
+      <pubDate>Thu, 17 Dec 2026 10:59:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursaspor’da Ümraniyespor maçının bilet fiyatları belli oldu!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-da-umraniyespor-macinin-bilet-fiyatlari-belli-oldu-1775627</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-da-umraniyespor-macinin-bilet-fiyatlari-belli-oldu-1775627</guid>
+      <pubDate>Thu, 17 Dec 2026 10:54:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — Köfteci Yusuf’un kurucusu Bursa’da gençlerle buluştu</title><link>https://www.bursahaber.com/bolge/kofteci-yusuf-un-kurucusu-bursa-da-genclerle-bulustu-2808764</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/kofteci-yusuf-un-kurucusu-bursa-da-genclerle-bulustu-2808764</guid><pubDate>Thu, 17 Dec 2026 07:51:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da eşini öldüren sanığın müebbet hapis cezası bozuldu!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-esini-olduren-sanigin-muebbet-hapis-cezasi-bozuldu-1775624</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-esini-olduren-sanigin-muebbet-hapis-cezasi-bozuldu-1775624</guid>
+      <pubDate>Thu, 17 Dec 2026 10:49:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa otomotiv sanayisinde kritik gün! Avrupa'nın yeni üretim yasasında gözler Brüksel'de...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisinde-kritik-gun-avrupa-nin-yeni-uretim-yasasinda-gozler-bruksel-de-1775609</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-otomotiv-sanayisinde-kritik-gun-avrupa-nin-yeni-uretim-yasasinda-gozler-bruksel-de-1775609</guid>
+      <pubDate>Thu, 17 Dec 2026 10:43:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa Yıldırım'da çocuklara ücretsiz tiyatro! Dede Korkut Masalları sahnelenecek</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-yildirim-da-cocuklara-ucretsiz-tiyatro-dede-korkut-masallari-sahnelenecek-1775597</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-yildirim-da-cocuklara-ucretsiz-tiyatro-dede-korkut-masallari-sahnelenecek-1775597</guid>
+      <pubDate>Thu, 17 Dec 2026 10:34:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa Nilüfer'de hayvanseverlere ücretsiz servis! Haftanın iki günü düzenlenecek</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-hayvanseverlere-ucretsiz-servis-haftanin-iki-gunu-duzenlenecek-1775594</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-hayvanseverlere-ucretsiz-servis-haftanin-iki-gunu-duzenlenecek-1775594</guid>
+      <pubDate>Thu, 17 Dec 2026 10:29:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — Bursa Kestel'de ücretsiz bez çanta dikim atölyesi! Kontenjan 30 kişi</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-kestel-de-ucretsiz-bez-canta-dikim-atolyesi-kontenjan-30-kisi-1775582</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-kestel-de-ucretsiz-bez-canta-dikim-atolyesi-kontenjan-30-kisi-1775582</guid>
+      <pubDate>Thu, 17 Dec 2026 10:23:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — Uludağ'da kar motosikletleriyle safari keyfi</title><link>https://www.bursahaber.com/genel/uludag-da-kar-motosikletleriyle-safari-keyfi-2808713</link><guid isPermaLink="true">https://www.bursahaber.com/genel/uludag-da-kar-motosikletleriyle-safari-keyfi-2808713</guid><pubDate>Thu, 17 Dec 2026 07:14:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'nın zirvesinde 80 dakikalık turun bedeli 20 bin TL!</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-zirvesinde-80-dakikalik-turun-bedeli-20-bin-tl-1775570</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-zirvesinde-80-dakikalik-turun-bedeli-20-bin-tl-1775570</guid>
+      <pubDate>Thu, 17 Dec 2026 10:02:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
+      <title>Bursa Hakimiyet — İznik'te küçük bir dükkânla başladı, Türkiye'ye yayıldı! Köfteci Yusuf'un kurucusu 30 yıllık yolculuğunu anlattı</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/iznik-te-kucuk-bir-dukkanla-basladi-turkiye-ye-yayildi-kofteci-yusuf-un-kurucusu-30-yillik-yolculugunu-anlatti-1775564</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/iznik-te-kucuk-bir-dukkanla-basladi-turkiye-ye-yayildi-kofteci-yusuf-un-kurucusu-30-yillik-yolculugunu-anlatti-1775564</guid>
+      <pubDate>Thu, 17 Dec 2026 09:59:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — İznik’ten Türkiye’ye uzanan başarı hikayesi Osmangazi’de paylaşıldı</title><link>https://www.sosyaltv.com.tr/iznikten-turkiyeye-uzanan-basari-hikayesi-osmangazide-paylasildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/iznikten-turkiyeye-uzanan-basari-hikayesi-osmangazide-paylasildi</guid><pubDate>Thu, 17 Dec 2026 09:55:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da hafta sonu bu kavşağı kullanacaklar dikkat! 35,5 saat trafiğe kapatılacak...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-hafta-sonu-bu-kavsagi-kullanacaklar-dikkat-35-5-saat-trafige-kapatilacak-1775552</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-hafta-sonu-bu-kavsagi-kullanacaklar-dikkat-35-5-saat-trafige-kapatilacak-1775552</guid>
+      <pubDate>Thu, 17 Dec 2026 09:52:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Sosyal TV — Bursa'da Görükle Kavşağı 2 gün trafiğe kapatılacak!</title><link>https://www.sosyaltv.com.tr/bursada-gorukle-kavsagi-2-gun-trafige-kapatilacak</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-gorukle-kavsagi-2-gun-trafige-kapatilacak</guid><pubDate>Thu, 17 Dec 2026 09:31:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursa Haber — Bursa'da araç dereye uçtu, sürücüyü itfaiye kurtardı</title><link>https://www.bursahaber.com/genel/bursa-da-arac-dereye-uctu-surucuyu-itfaiye-kurtardi-2808683</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-arac-dereye-uctu-surucuyu-itfaiye-kurtardi-2808683</guid><pubDate>Thu, 17 Dec 2026 09:29:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'da bu otobüs hattının sefer saatleri değişti! Yeni düzenleme geldi...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-bu-otobus-hattinin-sefer-saatleri-degisti-yeni-duzenleme-geldi-1775543</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-bu-otobus-hattinin-sefer-saatleri-degisti-yeni-duzenleme-geldi-1775543</guid>
+      <pubDate>Thu, 17 Dec 2026 09:29:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item><title>Bursa Haber — Bursa'da bugün hava nasıl olacak ?</title><link>https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808680</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808680</guid><pubDate>Thu, 17 Dec 2026 09:27:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Sosyal TV — Bursa'da hava değişiyor! Sıcaklık 20 dereceye kadar çıkacak (17 Aralık 2026 hava durumu)</title><link>https://www.sosyaltv.com.tr/bursada-hava-degisiyor-sicaklik-20-dereceye-kadar-cikacak-17-aralik-2026-hava-durumu-1</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-hava-degisiyor-sicaklik-20-dereceye-kadar-cikacak-17-aralik-2026-hava-durumu-1</guid><pubDate>Thu, 17 Dec 2026 09:20:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+      <title>Bursa Hakimiyet — Bursa'nın hava kirliliği raporu ortaya çıktı! 25 ölçüm noktasında dikkat çeken sonuçlar...</title>
+      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-hava-kirliligi-raporu-ortaya-cikti-25-olcum-noktasinda-dikkat-ceken-sonuclar-1775531</link>
+      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-hava-kirliligi-raporu-ortaya-cikti-25-olcum-noktasinda-dikkat-ceken-sonuclar-1775531</guid>
+      <pubDate>Thu, 17 Dec 2026 09:02:00 +0300</pubDate>
+      <category>Bursa Hakimiyet</category>
+      <description>Bursa Hakimiyet · Bursa</description>
+    </item>
+    <item>
       <title>Bursa Hakimiyet — Vatan Partisi Genel Başkanı Doğu Perinçek Bursa'ya geliyor! Tarım ve sanayi gündeme alınacak</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/vatan-partisi-genel-baskani-dogu-perincek-bursa-ya-geliyor-tarim-ve-sanayi-gundeme-alinacak-1775519</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/vatan-partisi-genel-baskani-dogu-perincek-bursa-ya-geliyor-tarim-ve-sanayi-gundeme-alinacak-1775519</guid>
@@ -80,7 +440,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursada Bugün — Bursa'nın dev markası Köfteci Yusuf Bursada Bugün'e konuştu! Yeni hedeflerini açıkladı...</title><link>https://www.bursadabugun.com/haber/bursa-nin-dev-markasi-kofteci-yusuf-bursada-bugun-e-konustu-yeni-hedeflerini-acikladi-1971883.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-dev-markasi-kofteci-yusuf-bursada-bugun-e-konustu-yeni-hedeflerini-acikladi-1971883.html</guid><pubDate>Wed, 16 Dec 2026 20:25:24 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da bu gece "dinlenme tesisi soğukları" etkili olacak: Termometreler eksiye düşüyor</title><link>https://www.bursadabugun.com/haber/bursa-da-bu-gece-dinlenme-tesisi-soguklari-etkili-olacak-termometreler-eksiye-dusuyor-1971875.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-bu-gece-dinlenme-tesisi-soguklari-etkili-olacak-termometreler-eksiye-dusuyor-1971875.html</guid><pubDate>Wed, 16 Dec 2026 19:29:00 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da tekstil işçileri, tutuklanan iş arkadaşları için sokakta!</title><link>https://www.bursadabugun.com/haber/bursa-da-tekstil-iscileri-tutuklanan-is-arkadaslari-icin-sokakta-1971874.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-tekstil-iscileri-tutuklanan-is-arkadaslari-icin-sokakta-1971874.html</guid><pubDate>Wed, 16 Dec 2026 19:17:35 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da karoser işletmesinde yangın</title><link>https://www.bursahaber.com/genel/bursa-da-karoser-isletmesinde-yangin-2808665</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-karoser-isletmesinde-yangin-2808665</guid><pubDate>Wed, 16 Dec 2026 16:04:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da oto tamirhanesinde yangın! Bir minibüs kullanı...</title><link>https://www.bursadabugun.com/haber/bursa-da-oto-tamirhanesinde-yangin-bir-minibus-kullanilamaz-hale-geldi-1971871.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-oto-tamirhanesinde-yangin-bir-minibus-kullanilamaz-hale-geldi-1971871.html</guid><pubDate>Wed, 16 Dec 2026 18:47:42 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa sanayisi için kritik bekleyiş! Hesapları altüst e...</title><link>https://www.bursadabugun.com/haber/bursa-sanayisi-icin-kritik-bekleyis-hesaplari-altust-edecek-kararin-zirvesi-ertelendi-1971866.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-sanayisi-icin-kritik-bekleyis-hesaplari-altust-edecek-kararin-zirvesi-ertelendi-1971866.html</guid><pubDate>Wed, 16 Dec 2026 18:20:12 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da toprak yüklü kamyon inşaat çukuruna düştü!</title><link>https://www.bursadabugun.com/haber/bursa-da-toprak-yuklu-kamyon-insaat-cukuruna-dustu-1971865.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-toprak-yuklu-kamyon-insaat-cukuruna-dustu-1971865.html</guid><pubDate>Wed, 16 Dec 2026 18:17:21 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa’da arabesk rüzgârı</title><link>https://www.bursahaber.com/yasam/bursa-da-arabesk-ruzgari-2808659</link><guid isPermaLink="true">https://www.bursahaber.com/yasam/bursa-da-arabesk-ruzgari-2808659</guid><pubDate>Wed, 16 Dec 2026 15:16:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor Basketbol’a salon şoku! Spor aletleri toplandı</title><link>https://www.bursahaber.com/spor/bursaspor-basketbol-a-salon-soku-spor-aletleri-toplandi-2808653</link><guid isPermaLink="true">https://www.bursahaber.com/spor/bursaspor-basketbol-a-salon-soku-spor-aletleri-toplandi-2808653</guid><pubDate>Wed, 16 Dec 2026 15:10:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor Basketbol’a başkan adayı çıktı!</title><link>https://www.bursahaber.com/bursaspor/bursaspor-basketbol-a-baskan-adayi-cikti-2808650</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/bursaspor-basketbol-a-baskan-adayi-cikti-2808650</guid><pubDate>Wed, 16 Dec 2026 15:07:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Sosyal TV — Bursa'da da hissedilen deprem! Merkez üssü belli oldu</title><link>https://www.sosyaltv.com.tr/bursada-da-hissedilen-deprem-merkez-ussu-belli-oldu</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-da-hissedilen-deprem-merkez-ussu-belli-oldu</guid><pubDate>Wed, 16 Dec 2026 17:54:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
+    <item><title>Bursada Bugün — Bursa'nın dev markası Köfteci Yusuf Bursada Bugün'e konuştu! Yeni hedeflerini açıkladı...</title><link>https://www.bursadabugun.com/haber/bursa-nin-dev-markasi-kofteci-yusuf-bursada-bugun-e-konustu-yeni-hedeflerini-acikladi-1971883.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-dev-markasi-kofteci-yusuf-bursada-bugun-e-konustu-yeni-hedeflerini-acikladi-1971883.html</guid><pubDate>Wed, 16 Dec 2026 20:25:24 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da bu gece "dinlenme tesisi soğukları" etkili olacak: Termometreler eksiye düşüyor</title><link>https://www.bursadabugun.com/haber/bursa-da-bu-gece-dinlenme-tesisi-soguklari-etkili-olacak-termometreler-eksiye-dusuyor-1971875.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-bu-gece-dinlenme-tesisi-soguklari-etkili-olacak-termometreler-eksiye-dusuyor-1971875.html</guid><pubDate>Wed, 16 Dec 2026 19:29:00 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da tekstil işçileri, tutuklanan iş arkadaşları için sokakta!</title><link>https://www.bursadabugun.com/haber/bursa-da-tekstil-iscileri-tutuklanan-is-arkadaslari-icin-sokakta-1971874.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-tekstil-iscileri-tutuklanan-is-arkadaslari-icin-sokakta-1971874.html</guid><pubDate>Wed, 16 Dec 2026 19:17:35 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da karoser işletmesinde yangın</title><link>https://www.bursahaber.com/genel/bursa-da-karoser-isletmesinde-yangin-2808665</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-karoser-isletmesinde-yangin-2808665</guid><pubDate>Wed, 16 Dec 2026 19:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da oto tamirhanesinde yangın! Bir minibüs kullanı...</title><link>https://www.bursadabugun.com/haber/bursa-da-oto-tamirhanesinde-yangin-bir-minibus-kullanilamaz-hale-geldi-1971871.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-oto-tamirhanesinde-yangin-bir-minibus-kullanilamaz-hale-geldi-1971871.html</guid><pubDate>Wed, 16 Dec 2026 18:47:42 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa sanayisi için kritik bekleyiş! Hesapları altüst e...</title><link>https://www.bursadabugun.com/haber/bursa-sanayisi-icin-kritik-bekleyis-hesaplari-altust-edecek-kararin-zirvesi-ertelendi-1971866.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-sanayisi-icin-kritik-bekleyis-hesaplari-altust-edecek-kararin-zirvesi-ertelendi-1971866.html</guid><pubDate>Wed, 16 Dec 2026 18:20:12 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da toprak yüklü kamyon inşaat çukuruna düştü!</title><link>https://www.bursadabugun.com/haber/bursa-da-toprak-yuklu-kamyon-insaat-cukuruna-dustu-1971865.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-toprak-yuklu-kamyon-insaat-cukuruna-dustu-1971865.html</guid><pubDate>Wed, 16 Dec 2026 18:17:21 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa’da arabesk rüzgârı</title><link>https://www.bursahaber.com/yasam/bursa-da-arabesk-ruzgari-2808659</link><guid isPermaLink="true">https://www.bursahaber.com/yasam/bursa-da-arabesk-ruzgari-2808659</guid><pubDate>Wed, 16 Dec 2026 18:16:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor Basketbol’a salon şoku! Spor aletleri toplandı</title><link>https://www.bursahaber.com/spor/bursaspor-basketbol-a-salon-soku-spor-aletleri-toplandi-2808653</link><guid isPermaLink="true">https://www.bursahaber.com/spor/bursaspor-basketbol-a-salon-soku-spor-aletleri-toplandi-2808653</guid><pubDate>Wed, 16 Dec 2026 18:10:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor Basketbol’a başkan adayı çıktı!</title><link>https://www.bursahaber.com/bursaspor/bursaspor-basketbol-a-baskan-adayi-cikti-2808650</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/bursaspor-basketbol-a-baskan-adayi-cikti-2808650</guid><pubDate>Wed, 16 Dec 2026 18:07:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Sosyal TV — Bursa'da da hissedilen deprem! Merkez üssü belli oldu</title><link>https://www.sosyaltv.com.tr/bursada-da-hissedilen-deprem-merkez-ussu-belli-oldu</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-da-hissedilen-deprem-merkez-ussu-belli-oldu</guid><pubDate>Wed, 16 Dec 2026 17:54:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa'da arabesk rüzgarı</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-arabesk-ruzgari-1775237</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-arabesk-ruzgari-1775237</guid>
@@ -88,7 +448,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursada Bugün — Bursa Milletvekili Atmaca Meclis'te gündeme getirdi! De...</title><link>https://www.bursadabugun.com/haber/bursa-milletvekili-atmaca-meclis-te-gundeme-getirdi-deprem-davalarinda-dikkat-ceken-iddia-1971860.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-milletvekili-atmaca-meclis-te-gundeme-getirdi-deprem-davalarinda-dikkat-ceken-iddia-1971860.html</guid><pubDate>Wed, 16 Dec 2026 17:47:04 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da arabesk rüzgârı</title><link>https://www.bursadabugun.com/haber/bursa-da-arabesk-ruzgari-1971859.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-arabesk-ruzgari-1971859.html</guid><pubDate>Wed, 16 Dec 2026 17:45:19 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'dan çıkan marka içecek sektöründe dengeleri değiş...</title><link>https://www.bursadabugun.com/haber/bursa-dan-cikan-marka-icecek-sektorunde-dengeleri-degistirdi-fiyati-79-tl-ye-indirdi-1971857.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-cikan-marka-icecek-sektorunde-dengeleri-degistirdi-fiyati-79-tl-ye-indirdi-1971857.html</guid><pubDate>Wed, 16 Dec 2026 17:43:26 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — Sarıkamış Şehitleri 112. yılında Bursa’da anıldı</title><link>https://www.sosyaltv.com.tr/sarikamis-sehitleri-112-yilinda-bursada-anildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/sarikamis-sehitleri-112-yilinda-bursada-anildi</guid><pubDate>Wed, 16 Dec 2026 17:34:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Bursa'da fabrika inşaatında korkutan kaza! 4 metre yüks...</title><link>https://www.bursadabugun.com/haber/bursa-da-fabrika-insaatinda-korkutan-kaza-4-metre-yukseklikten-dustu-1971844.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-fabrika-insaatinda-korkutan-kaza-4-metre-yukseklikten-dustu-1971844.html</guid><pubDate>Wed, 16 Dec 2026 17:01:27 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da inşaat iskelesi çöktü: 1 işçi yaralandı</title><link>https://www.bursahaber.com/genel/bursa-da-insaat-iskelesi-coktu-1-isci-yaralandi-2808620</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-insaat-iskelesi-coktu-1-isci-yaralandi-2808620</guid><pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+    <item><title>Bursada Bugün — Bursa Milletvekili Atmaca Meclis'te gündeme getirdi! De...</title><link>https://www.bursadabugun.com/haber/bursa-milletvekili-atmaca-meclis-te-gundeme-getirdi-deprem-davalarinda-dikkat-ceken-iddia-1971860.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-milletvekili-atmaca-meclis-te-gundeme-getirdi-deprem-davalarinda-dikkat-ceken-iddia-1971860.html</guid><pubDate>Wed, 16 Dec 2026 17:47:04 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da arabesk rüzgârı</title><link>https://www.bursadabugun.com/haber/bursa-da-arabesk-ruzgari-1971859.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-arabesk-ruzgari-1971859.html</guid><pubDate>Wed, 16 Dec 2026 17:45:19 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'dan çıkan marka içecek sektöründe dengeleri değiş...</title><link>https://www.bursadabugun.com/haber/bursa-dan-cikan-marka-icecek-sektorunde-dengeleri-degistirdi-fiyati-79-tl-ye-indirdi-1971857.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-cikan-marka-icecek-sektorunde-dengeleri-degistirdi-fiyati-79-tl-ye-indirdi-1971857.html</guid><pubDate>Wed, 16 Dec 2026 17:43:26 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — Sarıkamış Şehitleri 112. yılında Bursa’da anıldı</title><link>https://www.sosyaltv.com.tr/sarikamis-sehitleri-112-yilinda-bursada-anildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/sarikamis-sehitleri-112-yilinda-bursada-anildi</guid><pubDate>Wed, 16 Dec 2026 17:34:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — Bursa'da fabrika inşaatında korkutan kaza! 4 metre yüks...</title><link>https://www.bursadabugun.com/haber/bursa-da-fabrika-insaatinda-korkutan-kaza-4-metre-yukseklikten-dustu-1971844.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-fabrika-insaatinda-korkutan-kaza-4-metre-yukseklikten-dustu-1971844.html</guid><pubDate>Wed, 16 Dec 2026 17:01:27 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da inşaat iskelesi çöktü: 1 işçi yaralandı</title><link>https://www.bursahaber.com/genel/bursa-da-insaat-iskelesi-coktu-1-isci-yaralandi-2808620</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-insaat-iskelesi-coktu-1-isci-yaralandi-2808620</guid><pubDate>Wed, 16 Dec 2026 17:00:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa'da da hissedilen deprem! Merkez üssü belli ldu</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-da-hissedilen-deprem-merkez-ussu-belli-ldu-1775204</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-da-hissedilen-deprem-merkez-ussu-belli-ldu-1775204</guid>
@@ -96,7 +456,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursada Bugün — Bursa'dan kontağı çevirip en uzak ilimize gitmenin mali...</title><link>https://www.bursadabugun.com/haber/bursa-dan-kontagi-cevirip-en-uzak-ilimize-gitmenin-maliyeti-belli-oldu-iste-benzin-motorin-ve-lpg-hesabi-1971840.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-kontagi-cevirip-en-uzak-ilimize-gitmenin-maliyeti-belli-oldu-iste-benzin-motorin-ve-lpg-hesabi-1971840.html</guid><pubDate>Wed, 16 Dec 2026 16:49:53 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da "Sazan sarmalı" tuzağı</title><link>https://www.bursahaber.com/genel/bursa-da-sazan-sarmali-tuzagi-2808617</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-sazan-sarmali-tuzagi-2808617</guid><pubDate>Wed, 16 Dec 2026 13:44:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da havası en kirli bölge belli oldu! Ölçümler dik...</title><link>https://www.bursadabugun.com/haber/bursa-da-havasi-en-kirli-bolge-belli-oldu-olcumler-dikkat-cekti-1971831.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-havasi-en-kirli-bolge-belli-oldu-olcumler-dikkat-cekti-1971831.html</guid><pubDate>Wed, 16 Dec 2026 16:12:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 7 aylık bebeğe hatalı işlem iddiası! Aile yaşa...</title><link>https://www.bursadabugun.com/haber/bursa-da-7-aylik-bebege-hatali-islem-iddiasi-aile-yasadiklarini-tek-tek-anlatti-1971829.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-7-aylik-bebege-hatali-islem-iddiasi-aile-yasadiklarini-tek-tek-anlatti-1971829.html</guid><pubDate>Wed, 16 Dec 2026 16:08:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — İnegöl Belediyespor filede Play Off'a yürüyor</title><link>https://www.bursahaber.com/bolge/inegol-belediyespor-filede-play-off-a-yuruyor-2808605</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/inegol-belediyespor-filede-play-off-a-yuruyor-2808605</guid><pubDate>Wed, 16 Dec 2026 13:03:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+    <item><title>Bursada Bugün — Bursa'dan kontağı çevirip en uzak ilimize gitmenin mali...</title><link>https://www.bursadabugun.com/haber/bursa-dan-kontagi-cevirip-en-uzak-ilimize-gitmenin-maliyeti-belli-oldu-iste-benzin-motorin-ve-lpg-hesabi-1971840.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-kontagi-cevirip-en-uzak-ilimize-gitmenin-maliyeti-belli-oldu-iste-benzin-motorin-ve-lpg-hesabi-1971840.html</guid><pubDate>Wed, 16 Dec 2026 16:49:53 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da "Sazan sarmalı" tuzağı</title><link>https://www.bursahaber.com/genel/bursa-da-sazan-sarmali-tuzagi-2808617</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-sazan-sarmali-tuzagi-2808617</guid><pubDate>Wed, 16 Dec 2026 16:44:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da havası en kirli bölge belli oldu! Ölçümler dik...</title><link>https://www.bursadabugun.com/haber/bursa-da-havasi-en-kirli-bolge-belli-oldu-olcumler-dikkat-cekti-1971831.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-havasi-en-kirli-bolge-belli-oldu-olcumler-dikkat-cekti-1971831.html</guid><pubDate>Wed, 16 Dec 2026 16:12:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 7 aylık bebeğe hatalı işlem iddiası! Aile yaşa...</title><link>https://www.bursadabugun.com/haber/bursa-da-7-aylik-bebege-hatali-islem-iddiasi-aile-yasadiklarini-tek-tek-anlatti-1971829.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-7-aylik-bebege-hatali-islem-iddiasi-aile-yasadiklarini-tek-tek-anlatti-1971829.html</guid><pubDate>Wed, 16 Dec 2026 16:08:28 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — İnegöl Belediyespor filede Play Off'a yürüyor</title><link>https://www.bursahaber.com/bolge/inegol-belediyespor-filede-play-off-a-yuruyor-2808605</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/inegol-belediyespor-filede-play-off-a-yuruyor-2808605</guid><pubDate>Wed, 16 Dec 2026 16:03:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa Devlet Tiyatrosu'ndan yeni oyun! Nobel ödüllü yazarın 'Kaspar'ı sahneye taşınıyor</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-devlet-tiyatrosu-ndan-yeni-oyun-nobel-odullu-yazarin-kaspar-i-sahneye-tasiniyor-1775138</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-devlet-tiyatrosu-ndan-yeni-oyun-nobel-odullu-yazarin-kaspar-i-sahneye-tasiniyor-1775138</guid>
@@ -104,7 +464,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursa Haber — Bursa'da trafikte başlayan tartışma kavgaya dönüştü</title><link>https://www.bursahaber.com/genel/bursa-da-trafikte-baslayan-tartisma-kavgaya-donustu-2808596</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-trafikte-baslayan-tartisma-kavgaya-donustu-2808596</guid><pubDate>Wed, 16 Dec 2026 12:47:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Uludağ'da 81 santimetrelik karda zorlu yürüyüş</title><link>https://www.bursahaber.com/genel/uludag-da-81-santimetrelik-karda-zorlu-yuruyus-2808590</link><guid isPermaLink="true">https://www.bursahaber.com/genel/uludag-da-81-santimetrelik-karda-zorlu-yuruyus-2808590</guid><pubDate>Wed, 16 Dec 2026 12:43:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — BTSO’dan Bursa ekonomisi için ortak akıl buluşması</title><link>https://www.bursahaber.com/ekonomi/btso-dan-bursa-ekonomisi-icin-ortak-akil-bulusmasi-2808587</link><guid isPermaLink="true">https://www.bursahaber.com/ekonomi/btso-dan-bursa-ekonomisi-icin-ortak-akil-bulusmasi-2808587</guid><pubDate>Wed, 16 Dec 2026 12:37:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+    <item><title>Bursa Haber — Bursa'da trafikte başlayan tartışma kavgaya dönüştü</title><link>https://www.bursahaber.com/genel/bursa-da-trafikte-baslayan-tartisma-kavgaya-donustu-2808596</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-trafikte-baslayan-tartisma-kavgaya-donustu-2808596</guid><pubDate>Wed, 16 Dec 2026 15:47:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Uludağ'da 81 santimetrelik karda zorlu yürüyüş</title><link>https://www.bursahaber.com/genel/uludag-da-81-santimetrelik-karda-zorlu-yuruyus-2808590</link><guid isPermaLink="true">https://www.bursahaber.com/genel/uludag-da-81-santimetrelik-karda-zorlu-yuruyus-2808590</guid><pubDate>Wed, 16 Dec 2026 15:43:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — BTSO’dan Bursa ekonomisi için ortak akıl buluşması</title><link>https://www.bursahaber.com/ekonomi/btso-dan-bursa-ekonomisi-icin-ortak-akil-bulusmasi-2808587</link><guid isPermaLink="true">https://www.bursahaber.com/ekonomi/btso-dan-bursa-ekonomisi-icin-ortak-akil-bulusmasi-2808587</guid><pubDate>Wed, 16 Dec 2026 15:37:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa'da Mehmet Akif Ersoy'un düşünce dünyasına yolculuk! Sergi ve panel düzenlenecek</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-mehmet-akif-ersoy-un-dusunce-dunyasina-yolculuk-sergi-ve-panel-duzenlenecek-1775120</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-mehmet-akif-ersoy-un-dusunce-dunyasina-yolculuk-sergi-ve-panel-duzenlenecek-1775120</guid>
@@ -224,7 +584,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursada Bugün — Bursa sanayisinde yılın satışı direkten döndü! Dev fabr...</title><link>https://www.bursadabugun.com/haber/bursa-sanayisinde-yilin-satisi-direkten-dondu-dev-fabrikanin-devrinde-son-dakika-puruzu-1971785.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-sanayisinde-yilin-satisi-direkten-dondu-dev-fabrikanin-devrinde-son-dakika-puruzu-1971785.html</guid><pubDate>Wed, 16 Dec 2026 14:18:36 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — İznik Meyve Üreticileri Birliği kuruldu</title><link>https://www.bursahaber.com/ekonomi/iznik-meyve-ureticileri-birligi-kuruldu-2808560</link><guid isPermaLink="true">https://www.bursahaber.com/ekonomi/iznik-meyve-ureticileri-birligi-kuruldu-2808560</guid><pubDate>Wed, 16 Dec 2026 11:18:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+    <item><title>Bursada Bugün — Bursa sanayisinde yılın satışı direkten döndü! Dev fabr...</title><link>https://www.bursadabugun.com/haber/bursa-sanayisinde-yilin-satisi-direkten-dondu-dev-fabrikanin-devrinde-son-dakika-puruzu-1971785.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-sanayisinde-yilin-satisi-direkten-dondu-dev-fabrikanin-devrinde-son-dakika-puruzu-1971785.html</guid><pubDate>Wed, 16 Dec 2026 14:18:36 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — İznik Meyve Üreticileri Birliği kuruldu</title><link>https://www.bursahaber.com/ekonomi/iznik-meyve-ureticileri-birligi-kuruldu-2808560</link><guid isPermaLink="true">https://www.bursahaber.com/ekonomi/iznik-meyve-ureticileri-birligi-kuruldu-2808560</guid><pubDate>Wed, 16 Dec 2026 14:18:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa'da meyve üreticileri tek çatı altında birleşiyor! Resmî onay alındı</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-meyve-ureticileri-tek-cati-altinda-birlesiyor-resmi-onay-alindi-1774988</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-meyve-ureticileri-tek-cati-altinda-birlesiyor-resmi-onay-alindi-1774988</guid>
@@ -248,7 +608,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursada Bugün — Bursa'da kamu alanına müdahale! İşgal edilen bölge boşa...</title><link>https://www.bursadabugun.com/haber/bursa-da-kamu-alanina-mudahale-isgal-edilen-bolge-bosaltildi-1971779.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kamu-alanina-mudahale-isgal-edilen-bolge-bosaltildi-1971779.html</guid><pubDate>Wed, 16 Dec 2026 14:06:41 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Gürsu Belediyesi kaçak konteyner prefabrikleri yıktı</title><link>https://www.bursahaber.com/genel/gursu-belediyesi-kacak-konteyner-prefabrikleri-yikti-2808557</link><guid isPermaLink="true">https://www.bursahaber.com/genel/gursu-belediyesi-kacak-konteyner-prefabrikleri-yikti-2808557</guid><pubDate>Wed, 16 Dec 2026 11:06:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Osmangazi'nin milli gururları Başkan Aydın'ı ziyaret etti</title><link>https://www.bursahaber.com/bolge/osmangazi-nin-milli-gururlari-baskan-aydin-i-ziyaret-etti-2808554</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/osmangazi-nin-milli-gururlari-baskan-aydin-i-ziyaret-etti-2808554</guid><pubDate>Wed, 16 Dec 2026 11:04:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa siyasetinde dikkat çeken rakam! AK Parti Yıldırım...</title><link>https://www.bursadabugun.com/haber/bursa-siyasetinde-dikkat-ceken-rakam-ak-parti-yildirim-dan-100-bin-uye-aciklamasi-1971776.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-siyasetinde-dikkat-ceken-rakam-ak-parti-yildirim-dan-100-bin-uye-aciklamasi-1971776.html</guid><pubDate>Wed, 16 Dec 2026 13:58:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
+    <item><title>Bursada Bugün — Bursa'da kamu alanına müdahale! İşgal edilen bölge boşa...</title><link>https://www.bursadabugun.com/haber/bursa-da-kamu-alanina-mudahale-isgal-edilen-bolge-bosaltildi-1971779.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kamu-alanina-mudahale-isgal-edilen-bolge-bosaltildi-1971779.html</guid><pubDate>Wed, 16 Dec 2026 14:06:41 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Gürsu Belediyesi kaçak konteyner prefabrikleri yıktı</title><link>https://www.bursahaber.com/genel/gursu-belediyesi-kacak-konteyner-prefabrikleri-yikti-2808557</link><guid isPermaLink="true">https://www.bursahaber.com/genel/gursu-belediyesi-kacak-konteyner-prefabrikleri-yikti-2808557</guid><pubDate>Wed, 16 Dec 2026 14:06:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Osmangazi'nin milli gururları Başkan Aydın'ı ziyaret etti</title><link>https://www.bursahaber.com/bolge/osmangazi-nin-milli-gururlari-baskan-aydin-i-ziyaret-etti-2808554</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/osmangazi-nin-milli-gururlari-baskan-aydin-i-ziyaret-etti-2808554</guid><pubDate>Wed, 16 Dec 2026 14:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa siyasetinde dikkat çeken rakam! AK Parti Yıldırım...</title><link>https://www.bursadabugun.com/haber/bursa-siyasetinde-dikkat-ceken-rakam-ak-parti-yildirim-dan-100-bin-uye-aciklamasi-1971776.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-siyasetinde-dikkat-ceken-rakam-ak-parti-yildirim-dan-100-bin-uye-aciklamasi-1971776.html</guid><pubDate>Wed, 16 Dec 2026 13:58:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursa'da Afife ödüllü tiyatro oyunu sahnelenecek! Üç gün boyunca izleyiciyle buluşacak</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-afife-odullu-tiyatro-oyunu-sahnelenecek-uc-gun-boyunca-izleyiciyle-bulusacak-1774967</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-afife-odullu-tiyatro-oyunu-sahnelenecek-uc-gun-boyunca-izleyiciyle-bulusacak-1774967</guid>
@@ -376,7 +736,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item><title>Bursa Haber — Mudanya adliye personeline hitabet ve diksiyon eğitimi</title><link>https://www.bursahaber.com/genel/mudanya-adliye-personeline-hitabet-ve-diksiyon-egitimi-2808506</link><guid isPermaLink="true">https://www.bursahaber.com/genel/mudanya-adliye-personeline-hitabet-ve-diksiyon-egitimi-2808506</guid><pubDate>Wed, 16 Dec 2026 08:59:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Kestel Belediyesi'nden 2026'ya hizmet damgası</title><link>https://www.bursahaber.com/genel/kestel-belediyesi-nden-2026-ya-hizmet-damgasi-2808500</link><guid isPermaLink="true">https://www.bursahaber.com/genel/kestel-belediyesi-nden-2026-ya-hizmet-damgasi-2808500</guid><pubDate>Wed, 16 Dec 2026 08:54:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Kadın liderler dönüşüm için Bursa’da bir araya geldi</title><link>https://www.bursahaber.com/genel/kadin-liderler-donusum-icin-bursa-da-bir-araya-geldi-2808497</link><guid isPermaLink="true">https://www.bursahaber.com/genel/kadin-liderler-donusum-icin-bursa-da-bir-araya-geldi-2808497</guid><pubDate>Wed, 16 Dec 2026 08:53:00 +0000</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+    <item><title>Bursa Haber — Mudanya adliye personeline hitabet ve diksiyon eğitimi</title><link>https://www.bursahaber.com/genel/mudanya-adliye-personeline-hitabet-ve-diksiyon-egitimi-2808506</link><guid isPermaLink="true">https://www.bursahaber.com/genel/mudanya-adliye-personeline-hitabet-ve-diksiyon-egitimi-2808506</guid><pubDate>Wed, 16 Dec 2026 11:59:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Kestel Belediyesi'nden 2026'ya hizmet damgası</title><link>https://www.bursahaber.com/genel/kestel-belediyesi-nden-2026-ya-hizmet-damgasi-2808500</link><guid isPermaLink="true">https://www.bursahaber.com/genel/kestel-belediyesi-nden-2026-ya-hizmet-damgasi-2808500</guid><pubDate>Wed, 16 Dec 2026 11:54:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Kadın liderler dönüşüm için Bursa’da bir araya geldi</title><link>https://www.bursahaber.com/genel/kadin-liderler-donusum-icin-bursa-da-bir-araya-geldi-2808497</link><guid isPermaLink="true">https://www.bursahaber.com/genel/kadin-liderler-donusum-icin-bursa-da-bir-araya-geldi-2808497</guid><pubDate>Wed, 16 Dec 2026 11:53:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursa Hakimiyet — Bursaspor yönetiminden yalanlama!</title>
       <link>https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-yonetiminden-yalanlama-1774820</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-yonetiminden-yalanlama-1774820</guid>
@@ -416,263 +776,7 @@
       <category>Bursa Hakimiyet</category>
       <description>Bursa Hakimiyet · Bursa</description>
     </item>
-    <item>
-      <title>Bursa Hakimiyet — BTSO Yönetim Kurulu Başkanı Matlı: Bursa için atılacak her adımı şehrimizle birlikte atacağız</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/btso-yonetim-kurulu-baskani-matli-bursa-icin-atilacak-her-adimi-sehrimizle-birlikte-atacagiz-1774799</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/btso-yonetim-kurulu-baskani-matli-bursa-icin-atilacak-her-adimi-sehrimizle-birlikte-atacagiz-1774799</guid>
-      <pubDate>Wed, 16 Dec 2026 11:28:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Sosyal TV — İMO Bursa Şubesi Başkanı Erdem'den deprem açıklaması: “3 yıldır yeterli çalışma yok”</title><link>https://www.sosyaltv.com.tr/imo-bursa-subesi-baskani-erdemden-deprem-aciklamasi-3-yildir-yeterli-calisma-yok</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/imo-bursa-subesi-baskani-erdemden-deprem-aciklamasi-3-yildir-yeterli-calisma-yok</guid><pubDate>Wed, 16 Dec 2026 11:26:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursa Haber — Osmangazi'de milyonlarca metrekare alanda çim biçme çalışması</title><link>https://www.bursahaber.com/bolge/osmangazi-de-milyonlarca-metrekare-alanda-cim-bicme-calismasi-2808464</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/osmangazi-de-milyonlarca-metrekare-alanda-cim-bicme-calismasi-2808464</guid><pubDate>Wed, 16 Dec 2026 11:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'nın bu mahallesine yeni meydan, düğün salonu ve kitaphane geliyor!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-bu-mahallesine-yeni-meydan-dugun-salonu-ve-kitaphane-geliyor-1774787</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-bu-mahallesine-yeni-meydan-dugun-salonu-ve-kitaphane-geliyor-1774787</guid>
-      <pubDate>Wed, 16 Dec 2026 11:01:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Osmangazi’de yeşil alanları güzelleştiren mesai!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-yesil-alanlari-guzellestiren-mesai-1774784</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-yesil-alanlari-guzellestiren-mesai-1774784</guid>
-      <pubDate>Wed, 16 Dec 2026 10:57:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursa Haber — Bursa’da elektrikli scooter sürücüsünün tehlikeli yolculuğu</title><link>https://www.bursahaber.com/genel/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-2808455</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-2808455</guid><pubDate>Wed, 16 Dec 2026 10:55:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa Kestel’de yollar yenilendi! Hizmet filosu güçlendi</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-kestel-de-yollar-yenilendi-hizmet-filosu-guclendi-1774781</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-kestel-de-yollar-yenilendi-hizmet-filosu-guclendi-1774781</guid>
-      <pubDate>Wed, 16 Dec 2026 10:52:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Gürsu’da hibrit geri dönüşüm modeli başladı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-gursu-da-hibrit-geri-donusum-modeli-basladi-1774778</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-gursu-da-hibrit-geri-donusum-modeli-basladi-1774778</guid>
-      <pubDate>Wed, 16 Dec 2026 10:52:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Yeni yılın simgesi kokina Bursa'da satışta! Fiyatlar 300 TL'den başlıyor</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/yeni-yilin-simgesi-kokina-bursa-da-satista-fiyatlar-300-tl-den-basliyor-1774775</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/yeni-yilin-simgesi-kokina-bursa-da-satista-fiyatlar-300-tl-den-basliyor-1774775</guid>
-      <pubDate>Wed, 16 Dec 2026 10:46:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da dernek kurarak üretime başlayan kadınlar kooperatifleşerek yola devam ediyor</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-dernek-kurarak-uretime-baslayan-kadinlar-kooperatifleserek-yola-devam-ediyor-1774760</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-dernek-kurarak-uretime-baslayan-kadinlar-kooperatifleserek-yola-devam-ediyor-1774760</guid>
-      <pubDate>Wed, 16 Dec 2026 10:36:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'nın 3 ilçesinden geçecek dev otoyol projesine onay! Güzergah belli oldu</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-ilcesinden-gececek-dev-otoyol-projesine-onay-guzergah-belli-oldu-1774763</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-ilcesinden-gececek-dev-otoyol-projesine-onay-guzergah-belli-oldu-1774763</guid>
-      <pubDate>Wed, 16 Dec 2026 10:33:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Sosyal TV — Bursa'da hava değişiyor! Önce soğuk ve sis, sonra 17 derece (16 Aralık 2026 hava durumu)</title><link>https://www.sosyaltv.com.tr/bursada-hava-degisiyor-once-soguk-ve-sis-sonra-17-derece-16-aralik-2026-hava-durumu-1</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-hava-degisiyor-once-soguk-ve-sis-sonra-17-derece-16-aralik-2026-hava-durumu-1</guid><pubDate>Wed, 16 Dec 2026 10:25:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — BURULAŞ duyurdu! 6 otobüs hattının güzergâhı değişecek</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/burulas-duyurdu-6-otobus-hattinin-guzergahi-degisecek-1774757</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/burulas-duyurdu-6-otobus-hattinin-guzergahi-degisecek-1774757</guid>
-      <pubDate>Wed, 16 Dec 2026 10:25:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursa Haber — Bursa'da 8 kaçak göçmen yakalandı</title><link>https://www.bursahaber.com/genel/bursa-da-8-kacak-gocmen-yakalandi-2808428</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-8-kacak-gocmen-yakalandi-2808428</guid><pubDate>Wed, 16 Dec 2026 10:12:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa Yenişehir'de 28 taşınmaz kiraya verilecek! İşte mahalle mahalle fiyatlar</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-yenisehir-de-28-tasinmaz-kiraya-verilecek-iste-mahalle-mahalle-fiyatlar-1774754</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-yenisehir-de-28-tasinmaz-kiraya-verilecek-iste-mahalle-mahalle-fiyatlar-1774754</guid>
-      <pubDate>Wed, 16 Dec 2026 10:12:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da süt üreticilerine sürpriz hediye! Çekilişle buzağı kazandı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-sut-ureticilerine-surpriz-hediye-cekilisle-buzagi-kazandi-1774751</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-sut-ureticilerine-surpriz-hediye-cekilisle-buzagi-kazandi-1774751</guid>
-      <pubDate>Wed, 16 Dec 2026 10:06:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Nilüfer'de 2027'nin asfalt hazırlığı! Günlük 50 ton temin edilecek</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-2027-nin-asfalt-hazirligi-gunluk-50-ton-temin-edilecek-1774748</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-2027-nin-asfalt-hazirligi-gunluk-50-ton-temin-edilecek-1774748</guid>
-      <pubDate>Wed, 16 Dec 2026 10:05:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa’da elektrikli scooter sürücüsünün tehlikeli yolculuğu kamerada!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-kamerada-1774745</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-kamerada-1774745</guid>
-      <pubDate>Wed, 16 Dec 2026 10:05:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'nın asırlık geleneğinde acı kayıp! Usta isim hayatını kaybetti...</title><link>https://www.bursadabugun.com/haber/bursa-nin-asirlik-geleneginde-aci-kayip-usta-isim-hayatini-kaybetti-1971682.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-asirlik-geleneginde-aci-kayip-usta-isim-hayatini-kaybetti-1971682.html</guid><pubDate>Wed, 16 Dec 2026 10:03:11 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 2027 coşkusu meydanlara taşınıyor! Ünlü isimler sahne alacak</title><link>https://www.bursadabugun.com/haber/bursa-da-2027-coskusu-meydanlara-tasiniyor-unlu-isimler-sahne-alacak-1971681.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-2027-coskusu-meydanlara-tasiniyor-unlu-isimler-sahne-alacak-1971681.html</guid><pubDate>Wed, 16 Dec 2026 10:02:51 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da eve polis baskını: İçeriden 8 kişi çıktı</title><link>https://www.bursadabugun.com/haber/bursa-da-eve-polis-baskini-iceriden-8-kisi-cikti-1971677.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-eve-polis-baskini-iceriden-8-kisi-cikti-1971677.html</guid><pubDate>Wed, 16 Dec 2026 09:55:04 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa Nilüfer’de yeni yıl festivali başlıyor</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-yeni-yil-festivali-basliyor-1774739</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nilufer-de-yeni-yil-festivali-basliyor-1774739</guid>
-      <pubDate>Wed, 16 Dec 2026 09:54:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Osmangazi'de kaçak yapılara yönelik yıkım hazırlığı! Tarih açıklandı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-kacak-yapilara-yonelik-yikim-hazirligi-tarih-aciklandi-1774742</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-osmangazi-de-kacak-yapilara-yonelik-yikim-hazirligi-tarih-aciklandi-1774742</guid>
-      <pubDate>Wed, 16 Dec 2026 09:53:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — İşte Bursaspor Teknik Direktörü Mustafa Er’in galibiyet reçetesi…</title>
-      <link>https://www.bursahakimiyet.com.tr/bursaspor/iste-bursaspor-teknik-direktoru-mustafa-er-in-galibiyet-recetesi-1774736</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/iste-bursaspor-teknik-direktoru-mustafa-er-in-galibiyet-recetesi-1774736</guid>
-      <pubDate>Wed, 16 Dec 2026 09:53:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa İnegöl'de 8 kaçak göçmen yakalandı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-8-kacak-gocmen-yakalandi-1774733</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-8-kacak-gocmen-yakalandi-1774733</guid>
-      <pubDate>Wed, 16 Dec 2026 09:53:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'da kokina çiçeği ne kadar? 2026 fiyatları belli oldu! Nereden alınır?</title><link>https://www.bursadabugun.com/haber/bursa-da-kokina-cicegi-ne-kadar-2026-fiyatlari-belli-oldu-nereden-alinir-1971670.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kokina-cicegi-ne-kadar-2026-fiyatlari-belli-oldu-nereden-alinir-1971670.html</guid><pubDate>Wed, 16 Dec 2026 09:45:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da Park Halindeki Kamyonet Bir Anda Alevlere Teslim Oldu!</title><link>https://www.bursadabugun.com/haber/bursa-da-park-halindeki-kamyonet-bir-anda-alevlere-teslim-oldu-1971668.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-park-halindeki-kamyonet-bir-anda-alevlere-teslim-oldu-1971668.html</guid><pubDate>Wed, 16 Dec 2026 09:42:45 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'da park halindeki kamyonet alevlere teslim oldu!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-park-halindeki-kamyonet-alevlere-teslim-oldu-1774727</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-park-halindeki-kamyonet-alevlere-teslim-oldu-1774727</guid>
-      <pubDate>Wed, 16 Dec 2026 09:42:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Yenişehir Belediyespor’un altyapısından İnegölspor’a 3 transfer</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa-da-spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-1774724</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa-da-spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-1774724</guid>
-      <pubDate>Wed, 16 Dec 2026 09:40:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'ya 41,8 milyar TL'lik otoyol! Güzergahı ve geçece...</title><link>https://www.bursadabugun.com/haber/bursa-ya-41-8-milyar-tl-lik-otoyol-guzergahi-ve-gececegi-mahalleler-belli-oldu-1971663.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-ya-41-8-milyar-tl-lik-otoyol-guzergahi-ve-gececegi-mahalleler-belli-oldu-1971663.html</guid><pubDate>Wed, 16 Dec 2026 09:29:54 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da asfaltı unuttu, uçmaya çalıştı! Tehlikeli anla...</title><link>https://www.bursadabugun.com/haber/bursa-da-asfalti-unuttu-ucmaya-calisti-tehlikeli-anlar-saniye-saniye-kamerada-1971662.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-asfalti-unuttu-ucmaya-calisti-tehlikeli-anlar-saniye-saniye-kamerada-1971662.html</guid><pubDate>Wed, 16 Dec 2026 09:29:39 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa trafiğinde pes dedirten görüntü</title><link>https://www.bursahaber.com/genel/bursa-trafiginde-pes-dedirten-goruntu-2808398</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-trafiginde-pes-dedirten-goruntu-2808398</guid><pubDate>Wed, 16 Dec 2026 09:21:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa’da motosiklet sürücüsünden tek tekerle tehlikeli hareketler!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-motosiklet-surucusunden-tek-tekerle-tehlikeli-hareketler-1774721</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-motosiklet-surucusunden-tek-tekerle-tehlikeli-hareketler-1774721</guid>
-      <pubDate>Wed, 16 Dec 2026 09:21:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — BURULAŞ duyurdu! Bursa'da 5 otobüs hattının güzergahı d...</title><link>https://www.bursadabugun.com/haber/burulas-duyurdu-bursa-da-5-otobus-hattinin-guzergahi-degisiyor-1971651.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/burulas-duyurdu-bursa-da-5-otobus-hattinin-guzergahi-degisiyor-1971651.html</guid><pubDate>Wed, 16 Dec 2026 09:13:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da 'Dur' ihtarına uymayıp kaçtı, yakalanınca "Duymadım" dedi</title><link>https://www.bursahaber.com/genel/bursa-da-dur-ihtarina-uymayip-kacti-yakalaninca-duymadim-dedi-2808392</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-dur-ihtarina-uymayip-kacti-yakalaninca-duymadim-dedi-2808392</guid><pubDate>Wed, 16 Dec 2026 09:09:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa’da bugün hava nasıl olacak?</title><link>https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808389</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808389</guid><pubDate>Wed, 16 Dec 2026 09:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor’da Halil Akbunar ameliyat oldu</title><link>https://www.bursahaber.com/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-2808386</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-2808386</guid><pubDate>Wed, 16 Dec 2026 09:02:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa'da kamp keyfi hastanede bitti</title><link>https://www.bursahaber.com/genel/bursa-da-kamp-keyfi-hastanede-bitti-2808383</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-kamp-keyfi-hastanede-bitti-2808383</guid><pubDate>Wed, 16 Dec 2026 09:00:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da B/17 hattının güzergahı değişiyor! Yeni düzenl...</title><link>https://www.bursadabugun.com/haber/bursa-da-b-17-hattinin-guzergahi-degisiyor-yeni-duzenleme-19-aralik-ta-basliyor-1971644.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-b-17-hattinin-guzergahi-degisiyor-yeni-duzenleme-19-aralik-ta-basliyor-1971644.html</guid><pubDate>Wed, 16 Dec 2026 08:57:30 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da dubleks dairede yangın paniği</title><link>https://www.bursahaber.com/genel/bursa-da-dubleks-dairede-yangin-panigi-2808377</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-dubleks-dairede-yangin-panigi-2808377</guid><pubDate>Wed, 16 Dec 2026 08:57:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa 16 Aralık 2026 nöbetçi eczaneler! İşte 17 ilçede açık olacak eczaneler...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-16-aralik-2026-nobetci-eczaneler-iste-17-ilcede-acik-olacak-eczaneler-1774682</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-16-aralik-2026-nobetci-eczaneler-iste-17-ilcede-acik-olacak-eczaneler-1774682</guid>
-      <pubDate>Wed, 16 Dec 2026 08:35:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'da kendini ele veren sürücü! O anları izleyince b...</title><link>https://www.bursadabugun.com/haber/bursa-da-kendini-ele-veren-surucu-o-anlari-izleyince-bakin-ne-dedi-1971636.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kendini-ele-veren-surucu-o-anlari-izleyince-bakin-ne-dedi-1971636.html</guid><pubDate>Wed, 16 Dec 2026 08:31:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'da bugün ezan saatleri belli oldu! 16 Aralık 2026 namaz vakitleri</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-bugun-ezan-saatleri-belli-oldu-16-aralik-2026-namaz-vakitleri-1774679</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-bugun-ezan-saatleri-belli-oldu-16-aralik-2026-namaz-vakitleri-1774679</guid>
-      <pubDate>Wed, 16 Dec 2026 08:31:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa’nın 11 ilçesinde elektrik kesintisi! UEDAŞ 16 Aralık listesini açıkladı: İşte o mahalleler...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-11-ilcesinde-elektrik-kesintisi-uedas-16-aralik-listesini-acikladi-iste-o-mahalleler-1774667</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-11-ilcesinde-elektrik-kesintisi-uedas-16-aralik-listesini-acikladi-iste-o-mahalleler-1774667</guid>
-      <pubDate>Wed, 16 Dec 2026 08:26:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da hava durumu değişti! Yağmur beklentisi kalktı: Sıcaklıklar 10 derece artacak...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-hava-durumu-degisti-yagmur-beklentisi-kalkti-sicakliklar-10-derece-artacak-1774658</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-hava-durumu-degisti-yagmur-beklentisi-kalkti-sicakliklar-10-derece-artacak-1774658</guid>
-      <pubDate>Wed, 16 Dec 2026 08:21:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da ormanlık alandaki kamp hastanede son buldu! Genç kız ekipler tarafından kurtarıldı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-ormanlik-alandaki-kamp-hastanede-son-buldu-genc-kiz-ekipler-tarafindan-kurtarildi-1774655</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-ormanlik-alandaki-kamp-hastanede-son-buldu-genc-kiz-ekipler-tarafindan-kurtarildi-1774655</guid>
-      <pubDate>Wed, 16 Dec 2026 08:16:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Hakimiyet Gazetesi'nin arşivinden tarihte bugün | 16 Aralık...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-hakimiyet-gazetesi-nin-arsivinden-tarihte-bugun-16-aralik-1774652</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-hakimiyet-gazetesi-nin-arsivinden-tarihte-bugun-16-aralik-1774652</guid>
-      <pubDate>Wed, 16 Dec 2026 08:14:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da polisin 'dur' ihtarına uymadı! Alkollü ve ehliyetsiz sürücüye 450 bin TL ceza</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-polisin-dur-ihtarina-uymadi-alkollu-ve-ehliyetsiz-surucuye-450-bin-tl-ceza-1774649</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-polisin-dur-ihtarina-uymadi-alkollu-ve-ehliyetsiz-surucuye-450-bin-tl-ceza-1774649</guid>
-      <pubDate>Wed, 16 Dec 2026 08:14:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da dubleks dairenin üst katında yangın paniği!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-dubleks-dairenin-ust-katinda-yangin-panigi-1774646</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-dubleks-dairenin-ust-katinda-yangin-panigi-1774646</guid>
-      <pubDate>Wed, 16 Dec 2026 08:13:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'da kamp gecesi kabusa döndü! Genç kız ormanda has...</title><link>https://www.bursadabugun.com/haber/bursa-da-kamp-gecesi-kabusa-dondu-genc-kiz-ormanda-hastanelik-oldu-1971621.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kamp-gecesi-kabusa-dondu-genc-kiz-ormanda-hastanelik-oldu-1971621.html</guid><pubDate>Wed, 16 Dec 2026 00:56:00 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da ilkbahar ve kış havası bir arada! Meteoroloji ...</title><link>https://www.bursadabugun.com/haber/bursa-da-ilkbahar-ve-kis-havasi-bir-arada-meteoroloji-raporu-geldi-1971620.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-ilkbahar-ve-kis-havasi-bir-arada-meteoroloji-raporu-geldi-1971620.html</guid><pubDate>Wed, 16 Dec 2026 00:45:38 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da şarjdaki elektronik sigara yangın çıkardı! Eki...</title><link>https://www.bursadabugun.com/haber/bursa-da-sarjdaki-elektronik-sigara-yangin-cikardi-ekiplerden-hizli-mudahale-1971617.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-sarjdaki-elektronik-sigara-yangin-cikardi-ekiplerden-hizli-mudahale-1971617.html</guid><pubDate>Wed, 16 Dec 2026 00:14:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — Deniz ulaşımında hava engeli: BUDO seferleri iptal edildi</title><link>https://www.sosyaltv.com.tr/deniz-ulasiminda-hava-engeli-budo-seferleri-iptal-edildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/deniz-ulasiminda-hava-engeli-budo-seferleri-iptal-edildi</guid><pubDate>Tue, 15 Dec 2026 22:48:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — BUDO seferlerine hava muhalefeti! İptaller var...</title><link>https://www.bursadabugun.com/haber/budo-seferlerine-hava-muhalefeti-iptaller-var-1971607.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/budo-seferlerine-hava-muhalefeti-iptaller-var-1971607.html</guid><pubDate>Tue, 15 Dec 2026 22:45:44 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Karacabey'de drenaj kanalı taştı, tarım arazileri sular altında kaldı</title><link>https://www.bursahaber.com/genel/karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-2808356</link><guid isPermaLink="true">https://www.bursahaber.com/genel/karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-2808356</guid><pubDate>Tue, 15 Dec 2026 22:18:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'da deniz ulaşımına hava engeli! BUDO seferleri iptal edildi</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-deniz-ulasimina-hava-engeli-budo-seferleri-iptal-edildi-1774586</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-deniz-ulasimina-hava-engeli-budo-seferleri-iptal-edildi-1774586</guid>
-      <pubDate>Tue, 15 Dec 2026 22:16:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursa Haber — Mudanya’daki ölümlü kazada otomobil sürücüsü tutuklandı</title><link>https://www.bursahaber.com/genel/mudanya-daki-olumlu-kazada-otomobil-surucusu-tutuklandi-2808353</link><guid isPermaLink="true">https://www.bursahaber.com/genel/mudanya-daki-olumlu-kazada-otomobil-surucusu-tutuklandi-2808353</guid><pubDate>Tue, 15 Dec 2026 22:15:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursaspor'da Halil Akbunar ameliyat oldu! Kulüpten açıklama</title>
-      <link>https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-kulupten-aciklama-1774577</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-kulupten-aciklama-1774577</guid>
-      <pubDate>Tue, 15 Dec 2026 22:01:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'da çiftçilerin bitmeyen su taşkını çilesi! 18 yıl...</title><link>https://www.bursadabugun.com/haber/bursa-da-ciftcilerin-bitmeyen-su-taskini-cilesi-18-yildir-ayni-sorun-yasaniyor-1971602.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-ciftcilerin-bitmeyen-su-taskini-cilesi-18-yildir-ayni-sorun-yasaniyor-1971602.html</guid><pubDate>Tue, 15 Dec 2026 21:51:47 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 9 yıllık devir kapandı! Parkora'nın bilinen me...</title><link>https://www.bursadabugun.com/haber/bursa-da-9-yillik-devir-kapandi-parkora-nin-bilinen-mekani-resmen-veda-etti-1971591.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-9-yillik-devir-kapandi-parkora-nin-bilinen-mekani-resmen-veda-etti-1971591.html</guid><pubDate>Tue, 15 Dec 2026 20:29:41 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa Karacabey'de drenaj kanalı taştı, tarım arazileri sular altında kaldı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-1774505</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-1774505</guid>
-      <pubDate>Tue, 15 Dec 2026 20:00:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'daki zincirleme kaza can almıştı! Sürücülerden bi...</title><link>https://www.bursadabugun.com/haber/bursa-daki-zincirleme-kaza-can-almisti-suruculerden-biri-tutuklandi-1971583.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-daki-zincirleme-kaza-can-almisti-suruculerden-biri-tutuklandi-1971583.html</guid><pubDate>Tue, 15 Dec 2026 19:28:15 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'daki ölümlü zincirleme kazada yeni gelişme! Otomobil sürücüsü tutuklandı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-daki-olumlu-zincirleme-kazada-yeni-gelisme-otomobil-surucusu-tutuklandi-1774478</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-daki-olumlu-zincirleme-kazada-yeni-gelisme-otomobil-surucusu-tutuklandi-1774478</guid>
-      <pubDate>Tue, 15 Dec 2026 19:16:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursada Bugün — Bursa'da bir gencin hayatı değişti! 10 yıldır uyuşturuc...</title><link>https://www.bursadabugun.com/haber/bursa-da-bir-gencin-hayati-degisti-10-yildir-uyusturucu-bagimlisiydi-1971582.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-bir-gencin-hayati-degisti-10-yildir-uyusturucu-bagimlisiydi-1971582.html</guid><pubDate>Tue, 15 Dec 2026 19:15:38 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Uludağ'ın karla kaplı zirvesi 38 bin feetten görüntülendi</title><link>https://www.bursadabugun.com/haber/uludag-in-karla-kapli-zirvesi-38-bin-feetten-goruntulendi-1971580.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-in-karla-kapli-zirvesi-38-bin-feetten-goruntulendi-1971580.html</guid><pubDate>Tue, 15 Dec 2026 18:58:05 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Yenişehir Belediyespor'un altyapısından İnegölspor'a 3 transfer</title><link>https://www.bursahaber.com/spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-2808350</link><guid isPermaLink="true">https://www.bursahaber.com/spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-2808350</guid><pubDate>Tue, 15 Dec 2026 18:47:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Efsane Timsahlar Bursa’da Buluştu!</title><link>https://www.bursahaber.com/bursaspor/efsane-timsahlar-bursa-da-bulustu-2808341</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/efsane-timsahlar-bursa-da-bulustu-2808341</guid><pubDate>Tue, 15 Dec 2026 17:43:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
+  <item><title>Sosyal TV — İMO Bursa Şubesi Başkanı Erdem'den deprem açıklaması: “3 yıldır yeterli çalışma yok”</title><link>https://www.sosyaltv.com.tr/imo-bursa-subesi-baskani-erdemden-deprem-aciklamasi-3-yildir-yeterli-calisma-yok</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/imo-bursa-subesi-baskani-erdemden-deprem-aciklamasi-3-yildir-yeterli-calisma-yok</guid><pubDate>Wed, 16 Dec 2026 11:26:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursa Haber — Osmangazi'de milyonlarca metrekare alanda çim biçme çalışması</title><link>https://www.bursahaber.com/bolge/osmangazi-de-milyonlarca-metrekare-alanda-cim-bicme-calismasi-2808464</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/osmangazi-de-milyonlarca-metrekare-alanda-cim-bicme-calismasi-2808464</guid><pubDate>Wed, 16 Dec 2026 11:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa’da elektrikli scooter sürücüsünün tehlikeli yolculuğu</title><link>https://www.bursahaber.com/genel/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-2808455</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-elektrikli-scooter-surucusunun-tehlikeli-yolculugu-2808455</guid><pubDate>Wed, 16 Dec 2026 10:55:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Sosyal TV — Bursa'da hava değişiyor! Önce soğuk ve sis, sonra 17 derece (16 Aralık 2026 hava durumu)</title><link>https://www.sosyaltv.com.tr/bursada-hava-degisiyor-once-soguk-ve-sis-sonra-17-derece-16-aralik-2026-hava-durumu-1</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bursada-hava-degisiyor-once-soguk-ve-sis-sonra-17-derece-16-aralik-2026-hava-durumu-1</guid><pubDate>Wed, 16 Dec 2026 10:25:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursa Haber — Bursa'da 8 kaçak göçmen yakalandı</title><link>https://www.bursahaber.com/genel/bursa-da-8-kacak-gocmen-yakalandi-2808428</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-8-kacak-gocmen-yakalandi-2808428</guid><pubDate>Wed, 16 Dec 2026 10:12:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'nın asırlık geleneğinde acı kayıp! Usta isim hayatını kaybetti...</title><link>https://www.bursadabugun.com/haber/bursa-nin-asirlik-geleneginde-aci-kayip-usta-isim-hayatini-kaybetti-1971682.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-asirlik-geleneginde-aci-kayip-usta-isim-hayatini-kaybetti-1971682.html</guid><pubDate>Wed, 16 Dec 2026 10:03:11 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 2027 coşkusu meydanlara taşınıyor! Ünlü isimler sahne alacak</title><link>https://www.bursadabugun.com/haber/bursa-da-2027-coskusu-meydanlara-tasiniyor-unlu-isimler-sahne-alacak-1971681.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-2027-coskusu-meydanlara-tasiniyor-unlu-isimler-sahne-alacak-1971681.html</guid><pubDate>Wed, 16 Dec 2026 10:02:51 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da eve polis baskını: İçeriden 8 kişi çıktı</title><link>https://www.bursadabugun.com/haber/bursa-da-eve-polis-baskini-iceriden-8-kisi-cikti-1971677.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-eve-polis-baskini-iceriden-8-kisi-cikti-1971677.html</guid><pubDate>Wed, 16 Dec 2026 09:55:04 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da kokina çiçeği ne kadar? 2026 fiyatları belli oldu! Nereden alınır?</title><link>https://www.bursadabugun.com/haber/bursa-da-kokina-cicegi-ne-kadar-2026-fiyatlari-belli-oldu-nereden-alinir-1971670.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kokina-cicegi-ne-kadar-2026-fiyatlari-belli-oldu-nereden-alinir-1971670.html</guid><pubDate>Wed, 16 Dec 2026 09:45:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da Park Halindeki Kamyonet Bir Anda Alevlere Teslim Oldu!</title><link>https://www.bursadabugun.com/haber/bursa-da-park-halindeki-kamyonet-bir-anda-alevlere-teslim-oldu-1971668.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-park-halindeki-kamyonet-bir-anda-alevlere-teslim-oldu-1971668.html</guid><pubDate>Wed, 16 Dec 2026 09:42:45 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'ya 41,8 milyar TL'lik otoyol! Güzergahı ve geçece...</title><link>https://www.bursadabugun.com/haber/bursa-ya-41-8-milyar-tl-lik-otoyol-guzergahi-ve-gececegi-mahalleler-belli-oldu-1971663.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-ya-41-8-milyar-tl-lik-otoyol-guzergahi-ve-gececegi-mahalleler-belli-oldu-1971663.html</guid><pubDate>Wed, 16 Dec 2026 09:29:54 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da asfaltı unuttu, uçmaya çalıştı! Tehlikeli anla...</title><link>https://www.bursadabugun.com/haber/bursa-da-asfalti-unuttu-ucmaya-calisti-tehlikeli-anlar-saniye-saniye-kamerada-1971662.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-asfalti-unuttu-ucmaya-calisti-tehlikeli-anlar-saniye-saniye-kamerada-1971662.html</guid><pubDate>Wed, 16 Dec 2026 09:29:39 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa trafiğinde pes dedirten görüntü</title><link>https://www.bursahaber.com/genel/bursa-trafiginde-pes-dedirten-goruntu-2808398</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-trafiginde-pes-dedirten-goruntu-2808398</guid><pubDate>Wed, 16 Dec 2026 09:21:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — BURULAŞ duyurdu! Bursa'da 5 otobüs hattının güzergahı d...</title><link>https://www.bursadabugun.com/haber/burulas-duyurdu-bursa-da-5-otobus-hattinin-guzergahi-degisiyor-1971651.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/burulas-duyurdu-bursa-da-5-otobus-hattinin-guzergahi-degisiyor-1971651.html</guid><pubDate>Wed, 16 Dec 2026 09:13:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da 'Dur' ihtarına uymayıp kaçtı, yakalanınca "Duymadım" dedi</title><link>https://www.bursahaber.com/genel/bursa-da-dur-ihtarina-uymayip-kacti-yakalaninca-duymadim-dedi-2808392</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-dur-ihtarina-uymayip-kacti-yakalaninca-duymadim-dedi-2808392</guid><pubDate>Wed, 16 Dec 2026 09:09:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa’da bugün hava nasıl olacak?</title><link>https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808389</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-bugun-hava-nasil-olacak-2808389</guid><pubDate>Wed, 16 Dec 2026 09:04:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursaspor’da Halil Akbunar ameliyat oldu</title><link>https://www.bursahaber.com/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-2808386</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/bursaspor-da-halil-akbunar-ameliyat-oldu-2808386</guid><pubDate>Wed, 16 Dec 2026 09:02:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Bursa'da kamp keyfi hastanede bitti</title><link>https://www.bursahaber.com/genel/bursa-da-kamp-keyfi-hastanede-bitti-2808383</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-kamp-keyfi-hastanede-bitti-2808383</guid><pubDate>Wed, 16 Dec 2026 09:00:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da B/17 hattının güzergahı değişiyor! Yeni düzenl...</title><link>https://www.bursadabugun.com/haber/bursa-da-b-17-hattinin-guzergahi-degisiyor-yeni-duzenleme-19-aralik-ta-basliyor-1971644.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-b-17-hattinin-guzergahi-degisiyor-yeni-duzenleme-19-aralik-ta-basliyor-1971644.html</guid><pubDate>Wed, 16 Dec 2026 08:57:30 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Bursa'da dubleks dairede yangın paniği</title><link>https://www.bursahaber.com/genel/bursa-da-dubleks-dairede-yangin-panigi-2808377</link><guid isPermaLink="true">https://www.bursahaber.com/genel/bursa-da-dubleks-dairede-yangin-panigi-2808377</guid><pubDate>Wed, 16 Dec 2026 08:57:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da kendini ele veren sürücü! O anları izleyince b...</title><link>https://www.bursadabugun.com/haber/bursa-da-kendini-ele-veren-surucu-o-anlari-izleyince-bakin-ne-dedi-1971636.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kendini-ele-veren-surucu-o-anlari-izleyince-bakin-ne-dedi-1971636.html</guid><pubDate>Wed, 16 Dec 2026 08:31:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da kamp gecesi kabusa döndü! Genç kız ormanda has...</title><link>https://www.bursadabugun.com/haber/bursa-da-kamp-gecesi-kabusa-dondu-genc-kiz-ormanda-hastanelik-oldu-1971621.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-kamp-gecesi-kabusa-dondu-genc-kiz-ormanda-hastanelik-oldu-1971621.html</guid><pubDate>Wed, 16 Dec 2026 00:56:00 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da ilkbahar ve kış havası bir arada! Meteoroloji ...</title><link>https://www.bursadabugun.com/haber/bursa-da-ilkbahar-ve-kis-havasi-bir-arada-meteoroloji-raporu-geldi-1971620.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-ilkbahar-ve-kis-havasi-bir-arada-meteoroloji-raporu-geldi-1971620.html</guid><pubDate>Wed, 16 Dec 2026 00:45:38 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da şarjdaki elektronik sigara yangın çıkardı! Eki...</title><link>https://www.bursadabugun.com/haber/bursa-da-sarjdaki-elektronik-sigara-yangin-cikardi-ekiplerden-hizli-mudahale-1971617.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-sarjdaki-elektronik-sigara-yangin-cikardi-ekiplerden-hizli-mudahale-1971617.html</guid><pubDate>Wed, 16 Dec 2026 00:14:01 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Sosyal TV — Deniz ulaşımında hava engeli: BUDO seferleri iptal edildi</title><link>https://www.sosyaltv.com.tr/deniz-ulasiminda-hava-engeli-budo-seferleri-iptal-edildi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/deniz-ulasiminda-hava-engeli-budo-seferleri-iptal-edildi</guid><pubDate>Tue, 15 Dec 2026 22:48:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item><title>Bursada Bugün — BUDO seferlerine hava muhalefeti! İptaller var...</title><link>https://www.bursadabugun.com/haber/budo-seferlerine-hava-muhalefeti-iptaller-var-1971607.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/budo-seferlerine-hava-muhalefeti-iptaller-var-1971607.html</guid><pubDate>Tue, 15 Dec 2026 22:45:44 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Karacabey'de drenaj kanalı taştı, tarım arazileri sular altında kaldı</title><link>https://www.bursahaber.com/genel/karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-2808356</link><guid isPermaLink="true">https://www.bursahaber.com/genel/karacabey-de-drenaj-kanali-tasti-tarim-arazileri-sular-altinda-kaldi-2808356</guid><pubDate>Tue, 15 Dec 2026 22:18:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Mudanya’daki ölümlü kazada otomobil sürücüsü tutuklandı</title><link>https://www.bursahaber.com/genel/mudanya-daki-olumlu-kazada-otomobil-surucusu-tutuklandi-2808353</link><guid isPermaLink="true">https://www.bursahaber.com/genel/mudanya-daki-olumlu-kazada-otomobil-surucusu-tutuklandi-2808353</guid><pubDate>Tue, 15 Dec 2026 22:15:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursada Bugün — Bursa'da çiftçilerin bitmeyen su taşkını çilesi! 18 yıl...</title><link>https://www.bursadabugun.com/haber/bursa-da-ciftcilerin-bitmeyen-su-taskini-cilesi-18-yildir-ayni-sorun-yasaniyor-1971602.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-ciftcilerin-bitmeyen-su-taskini-cilesi-18-yildir-ayni-sorun-yasaniyor-1971602.html</guid><pubDate>Tue, 15 Dec 2026 21:51:47 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da 9 yıllık devir kapandı! Parkora'nın bilinen me...</title><link>https://www.bursadabugun.com/haber/bursa-da-9-yillik-devir-kapandi-parkora-nin-bilinen-mekani-resmen-veda-etti-1971591.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-9-yillik-devir-kapandi-parkora-nin-bilinen-mekani-resmen-veda-etti-1971591.html</guid><pubDate>Tue, 15 Dec 2026 20:29:41 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'daki zincirleme kaza can almıştı! Sürücülerden bi...</title><link>https://www.bursadabugun.com/haber/bursa-daki-zincirleme-kaza-can-almisti-suruculerden-biri-tutuklandi-1971583.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-daki-zincirleme-kaza-can-almisti-suruculerden-biri-tutuklandi-1971583.html</guid><pubDate>Tue, 15 Dec 2026 19:28:15 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da bir gencin hayatı değişti! 10 yıldır uyuşturuc...</title><link>https://www.bursadabugun.com/haber/bursa-da-bir-gencin-hayati-degisti-10-yildir-uyusturucu-bagimlisiydi-1971582.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-bir-gencin-hayati-degisti-10-yildir-uyusturucu-bagimlisiydi-1971582.html</guid><pubDate>Tue, 15 Dec 2026 19:15:38 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Uludağ'ın karla kaplı zirvesi 38 bin feetten görüntülendi</title><link>https://www.bursadabugun.com/haber/uludag-in-karla-kapli-zirvesi-38-bin-feetten-goruntulendi-1971580.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-in-karla-kapli-zirvesi-38-bin-feetten-goruntulendi-1971580.html</guid><pubDate>Tue, 15 Dec 2026 18:58:05 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursa Haber — Yenişehir Belediyespor'un altyapısından İnegölspor'a 3 transfer</title><link>https://www.bursahaber.com/spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-2808350</link><guid isPermaLink="true">https://www.bursahaber.com/spor/yenisehir-belediyespor-un-altyapisindan-inegolspor-a-3-transfer-2808350</guid><pubDate>Tue, 15 Dec 2026 18:47:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Efsane Timsahlar Bursa’da Buluştu!</title><link>https://www.bursahaber.com/bursaspor/efsane-timsahlar-bursa-da-bulustu-2808341</link><guid isPermaLink="true">https://www.bursahaber.com/bursaspor/efsane-timsahlar-bursa-da-bulustu-2808341</guid><pubDate>Tue, 15 Dec 2026 17:43:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursada Bugün — Bursa'dan İnegölspor'a üç yıldız! Yenişehir'den büyük gurur</title>
       <link>https://www.bursadabugun.com/haber/bursa-dan-inegolspor-a-uc-yildiz-yenisehir-den-buyuk-gurur-1971563.html</link>
       <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-inegolspor-a-uc-yildiz-yenisehir-den-buyuk-gurur-1971563.html</guid>
@@ -687,14 +791,6 @@
       <pubDate>Tue, 15 Dec 2026 17:09:01 +0300</pubDate>
       <category>Bursada Bugün</category>
       <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da 'Cep Herkülü'nü Türkiye'ye getiren Rasim Arda son yolculuğuna uğurlandı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-cep-herkulu-nu-turkiye-ye-getiren-rasim-arda-son-yolculuguna-ugurlandi-1774388</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-cep-herkulu-nu-turkiye-ye-getiren-rasim-arda-son-yolculuguna-ugurlandi-1774388</guid>
-      <pubDate>Tue, 15 Dec 2026 16:54:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
     </item>
     <item>
       <title>Bursada Bugün — "Cep Herkülü"nün gizli kahramanıydı! Bursa'da son yolculuğuna uğurlandı</title>
@@ -720,55 +816,7 @@
       <category>Bursada Bugün</category>
       <description>Bursada Bugün · Bursa</description>
     </item>
-    <item><title>Bursa Haber — İnegöl Belediyesi zabıta ekiplerinden market ve bakkallara denetim</title><link>https://www.bursahaber.com/bolge/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-2808311</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-2808311</guid><pubDate>Tue, 15 Dec 2026 16:09:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'da lise öğrencilerinden sokak hayvanları için anlamlı proje!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-lise-ogrencilerinden-sokak-hayvanlari-icin-anlamli-proje-1774349</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-lise-ogrencilerinden-sokak-hayvanlari-icin-anlamli-proje-1774349</guid>
-      <pubDate>Tue, 15 Dec 2026 15:55:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item><title>Bursa Haber — Dünyaca ünlü keman sanatçısı Bursa’da sahne alacak</title><link>https://www.bursahaber.com/yasam/dunyaca-unlu-keman-sanatcisi-bursa-da-sahne-alacak-2808305</link><guid isPermaLink="true">https://www.bursahaber.com/yasam/dunyaca-unlu-keman-sanatcisi-bursa-da-sahne-alacak-2808305</guid><pubDate>Tue, 15 Dec 2026 15:45:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'nın 3 mahallesinde binalar için yıkım uyarısı! Belediye adresleri tek tek açıkladı...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-mahallesinde-binalar-icin-yikim-uyarisi-belediye-adresleri-tek-tek-acikladi-1774259</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-mahallesinde-binalar-icin-yikim-uyarisi-belediye-adresleri-tek-tek-acikladi-1774259</guid>
-      <pubDate>Tue, 15 Dec 2026 14:33:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa İnegöl Belediyesi zabıta ekiplerinden market ve bakkallara denetim!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-1774256</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-1774256</guid>
-      <pubDate>Tue, 15 Dec 2026 14:33:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Orhaneli Belediye Başkanı Tayır, muhtarlarla bir araya geldi</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-orhaneli-belediye-baskani-tayir-muhtarlarla-bir-araya-geldi-1774238</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-orhaneli-belediye-baskani-tayir-muhtarlarla-bir-araya-geldi-1774238</guid>
-      <pubDate>Tue, 15 Dec 2026 14:16:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Mudanya’da yeni yılın adresi Mütareke Meydanı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-mudanya-da-yeni-yilin-adresi-mutareke-meydani-1774229</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-mudanya-da-yeni-yilin-adresi-mutareke-meydani-1774229</guid>
-      <pubDate>Tue, 15 Dec 2026 14:07:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'nın 3 ilçesinde çok sayıda taşınmaz satışa çıkarıldı! Zeytinlik, tarla, arsa ve konutlar listede</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-ilcesinde-cok-sayida-tasinmaz-satisa-cikarildi-zeytinlik-tarla-arsa-ve-konutlar-listede-1774241</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-nin-3-ilcesinde-cok-sayida-tasinmaz-satisa-cikarildi-zeytinlik-tarla-arsa-ve-konutlar-listede-1774241</guid>
-      <pubDate>Tue, 15 Dec 2026 14:04:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
+    <item><title>Bursa Haber — İnegöl Belediyesi zabıta ekiplerinden market ve bakkallara denetim</title><link>https://www.bursahaber.com/bolge/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-2808311</link><guid isPermaLink="true">https://www.bursahaber.com/bolge/inegol-belediyesi-zabita-ekiplerinden-market-ve-bakkallara-denetim-2808311</guid><pubDate>Tue, 15 Dec 2026 16:09:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item><title>Bursa Haber — Dünyaca ünlü keman sanatçısı Bursa’da sahne alacak</title><link>https://www.bursahaber.com/yasam/dunyaca-unlu-keman-sanatcisi-bursa-da-sahne-alacak-2808305</link><guid isPermaLink="true">https://www.bursahaber.com/yasam/dunyaca-unlu-keman-sanatcisi-bursa-da-sahne-alacak-2808305</guid><pubDate>Tue, 15 Dec 2026 15:45:00 +0300</pubDate><category>Bursa Haber</category><description>Bursa Haber · Bursa</description></item><item>
       <title>Bursada Bugün — Bursa'da 17 gün boyunca sürecek! İçinde yok yok</title>
       <link>https://www.bursadabugun.com/haber/bursa-da-17-gun-boyunca-surecek-icinde-yok-yok-1971498.html</link>
       <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-17-gun-boyunca-surecek-icinde-yok-yok-1971498.html</guid>
@@ -777,54 +825,6 @@
       <description>Bursada Bugün · Bursa</description>
     </item>
     <item><title>Sosyal TV — Yıldırım’da çocukların dünyası tiyatroyla renkleniyor</title><link>https://www.sosyaltv.com.tr/yildirimda-cocuklarin-dunyasi-tiyatroyla-renkleniyor</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/yildirimda-cocuklarin-dunyasi-tiyatroyla-renkleniyor</guid><pubDate>Tue, 15 Dec 2026 13:46:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Bursa</description></item><item>
-      <title>Bursa Hakimiyet — Bursa'da bağımlılıkla mücadele için önemli buluşma!</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-bagimlilikla-mucadele-icin-onemli-bulusma-1774199</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-bagimlilikla-mucadele-icin-onemli-bulusma-1774199</guid>
-      <pubDate>Tue, 15 Dec 2026 13:43:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da Şahin Biba ile Mehmet Metiner bir araya geldi</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-sahin-biba-ile-mehmet-metiner-bir-araya-geldi-1774196</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-sahin-biba-ile-mehmet-metiner-bir-araya-geldi-1774196</guid>
-      <pubDate>Tue, 15 Dec 2026 13:43:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da Gemlik için önemli buluşma! İlçenin ihtiyaçları masaya yatırıldı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-gemlik-icin-onemli-bulusma-ilcenin-ihtiyaclari-masaya-yatirildi-1774193</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-gemlik-icin-onemli-bulusma-ilcenin-ihtiyaclari-masaya-yatirildi-1774193</guid>
-      <pubDate>Tue, 15 Dec 2026 13:42:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa'da tarım ve ihracat zirvesi! Üreticilerin ihtiyaçları masaya yatırıldı</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-da-tarim-ve-ihracat-zirvesi-ureticilerin-ihtiyaclari-masaya-yatirildi-1774190</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-da-tarim-ve-ihracat-zirvesi-ureticilerin-ihtiyaclari-masaya-yatirildi-1774190</guid>
-      <pubDate>Tue, 15 Dec 2026 13:41:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Bursa Uludağ OSB 166 milyon TL'lik kredi borcunu kapattı! 300 milyon TL'yi aşan yatırım...</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-osb-166-milyon-tl-lik-kredi-borcunu-kapatti-300-milyon-tl-yi-asan-yatirim-1774184</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-uludag-osb-166-milyon-tl-lik-kredi-borcunu-kapatti-300-milyon-tl-yi-asan-yatirim-1774184</guid>
-      <pubDate>Tue, 15 Dec 2026 13:38:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-    <item>
-      <title>Bursa Hakimiyet — Adli Tıp Kurumu personel alımı sonuçları açıklandı! Bursa'da KPSS taban puanları belli oldu</title>
-      <link>https://www.bursahakimiyet.com.tr/bursa/adli-tip-kurumu-personel-alimi-sonuclari-aciklandi-bursa-da-kpss-taban-puanlari-belli-oldu-1774160</link>
-      <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/adli-tip-kurumu-personel-alimi-sonuclari-aciklandi-bursa-da-kpss-taban-puanlari-belli-oldu-1774160</guid>
-      <pubDate>Tue, 15 Dec 2026 13:20:00 +0300</pubDate>
-      <category>Bursa Hakimiyet</category>
-      <description>Bursa Hakimiyet · Bursa</description>
-    </item>
-  <item>
       <title>Bursada Bugün — Bursa'da çocuklara ücretsiz tiyatro sürprizi! Salonlar ...</title>
       <link>https://www.bursadabugun.com/haber/bursa-da-cocuklara-ucretsiz-tiyatro-surprizi-salonlar-doldu-1971485.html</link>
       <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-cocuklara-ucretsiz-tiyatro-surprizi-salonlar-doldu-1971485.html</guid>
