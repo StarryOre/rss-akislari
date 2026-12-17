@@ -172,8 +172,8 @@ def _save(parent, tag, item):
     E.SubElement(parent, tag, attrs).text = item.findtext("description", "")
 
 
-def _compatible(a, b):
-    if a[:2] != b[:2]:
+def _compatible_sessions(a, b):
+    if a.day != b.day:
         return False
     if a.venue != b.venue:
         venues = (a.venue, b.venue)
@@ -182,19 +182,24 @@ def _compatible(a, b):
     return a.times == b.times or len(a.times) + len(b.times) == 1
 
 
-def same_event(a, b):
-    """Check a single provider's existing URL before reusing its first-seen date."""
+def same_listing(a, b):
+    """A provider may edit a headline without creating a new performance."""
+    if any(a.findtext(k) != b.findtext(k) for k in ("category", "link")):
+        return False
     sa, sb = signature(a), signature(b)
     if sa and sb:
-        return _compatible(sa, sb)
-    # Lists and ranges can shrink as performances pass. Keep the original
-    # provider identity for the same listing, without matching across providers.
-    return (a.findtext("title"), a.findtext("link")) == (b.findtext("title"), b.findtext("link"))
+        return _compatible_sessions(sa, sb) and (sa.name == sb.name or sa[1:] == sb[1:])
+    # A multi-date card can shrink as dates pass, or be renamed without any
+    # change to its schedule. This exception never joins different providers.
+    details = a.findtext("description", "")
+    unchanged_schedule = (" · " in details and any(c.isdigit() for c in details)
+                          and details == b.findtext("description"))
+    return a.findtext("title") == b.findtext("title") or unchanged_schedule
 
 
 def _key(group):
     events = [signature(i) for i in group]
-    if not events[0]:
+    if not events or any(e is None for e in events):
         return None
     venue = next((e.venue for e in events if e.venue != MERINOS), MERINOS)
     times = next((e.times for e in events if e.times), ())
@@ -219,14 +224,15 @@ def _match_previous(groups, keys, previous):
         for m in group:
             if guid(m) in owners:
                 old_id, old_member, old_key = owners[guid(m)]
-                if same_event(m, old_member) and (not key or not old_key or _compatible(key, old_key)):
+                if same_listing(m, old_member) and (not key or not old_key or _compatible_sessions(key, old_key)):
                     overlaps[old_id] += 1
         for old_id, count in overlaps.items():
             owns_primary = any(guid(m) == old_id for m in group)
             claims.append((stamp(previous[old_id]), not owns_primary, -count, old_id, index))
         if key and key.venue != MERINOS:
+            # Provider changes always require the same name, day and venue.
             for old_id, other in by_venue[key[:3]]:
-                if _compatible(key, other):
+                if _compatible_sessions(key, other):
                     candidates[index].append(old_id)
                     counts[old_id] += 1
 

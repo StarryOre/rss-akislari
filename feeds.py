@@ -7,7 +7,7 @@ from email.utils import format_datetime,parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin,quote
 from lxml import html as H, etree as E
-from bursa_dedup import load_sources, merge_bursa, put_source_row, same_event
+from bursa_dedup import load_sources, merge_bursa, put_source_row, same_listing
 now=datetime.now(ZoneInfo('Europe/Istanbul')).replace(microsecond=0)
 today=now.date()
 months='Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
@@ -192,7 +192,7 @@ def publish(slug,title,keys,data):
    E.SubElement(item,'category').text=site
    E.SubElement(item,'description').text=html.escape(info or site)
    # Resolve year-less dates against this run before restoring first detection.
-   if prev is not None and (not bursa or same_event(item,prev)):
+   if prev is not None and (not bursa or same_listing(item,prev)):
     item.find('pubDate').text=prev.findtext('pubDate')
    current[guid]=item
  for guid,item in old.items():

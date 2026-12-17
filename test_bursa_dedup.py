@@ -16,7 +16,7 @@ from lxml import etree as E, html as H
 import feeds
 from bursa_dedup import (
     expand_old, grouped, guid, load_sources, members, merge_bursa,
-    put_source_row, same_event, signature, stamp,
+    put_source_row, same_listing, signature, stamp,
 )
 
 STAMP = "Wed, 16 Dec 2026 00:56:56 +0300"
@@ -165,7 +165,7 @@ class DedupTests(unittest.TestCase):
     def test_same_url_new_day_new_guid(self):
         a = item("Bubilet", "20 Aralık 20:00 · Salon", seen=EARLY)
         b = item("Bubilet", "21 Aralık 20:00 · Salon", seen=LATE)
-        self.assertFalse(same_event(a, b))
+        self.assertFalse(same_listing(a, b))
         new = merge_bursa(mapping([b]), mapping([a]))
         self.assertNotIn(guid(a), new)
         self.assertEqual(next(iter(new.values())).findtext("pubDate"), LATE)
@@ -274,6 +274,25 @@ class PublisherTests(unittest.TestCase):
         self.assertNotIn(guid(old), current)
         self.assertEqual(stamp(next(iter(current.values()))), NOW)
         self.assertEqual(set(self.publish([later])), set(current))
+
+    def test_title_correction_preserves_multiple_date_listing(self):
+        url = BIL + "tiyatro/fazli-polat-saka-saka-stand-up"
+        schedule = "27 Aralık, 27 Ocak 2027 · Podyum Sanat Mahal · Tiyatro"
+        name = "Fazlı Polat - Şaka Şaka"
+        old = item("Biletinial", schedule, name + " Stand-Up", url)
+        rss = E.parse(str(FILE))
+        rss.find("channel").append(old)
+        rss.write(str(FILE))
+        current = self.publish([item("Biletinial", schedule, name, url)])
+        self.assertEqual(set(current), {guid(old)})
+        self.assertEqual(current[guid(old)].findtext("pubDate"), STAMP)
+        self.assertEqual(current[guid(old)].findtext("title"), "Biletinial — " + name)
+
+    def test_same_schedule_different_providers_need_matching_title(self):
+        a = item("Bubilet", "20 Aralık 20:00 · Salon", "Birinci")
+        b = item("Biletinial", "20 Aralık 20:00 · Salon", "İkinci")
+        self.assertFalse(same_listing(a, b))
+        self.assertNotIn(guid(a), merge_bursa(mapping([b]), mapping([a])))
 
     def test_same_url_two_sessions_survive_collection(self):
         body = "".join(
