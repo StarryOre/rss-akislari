@@ -1,6 +1,35 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel><title>Sosyal TV | Köşe Yazıları</title><link>https://www.sosyaltv.com.tr/</link><description>Sosyal TV | Köşe Yazıları | Bağımsız RSS</description><language>tr-TR</language><item><title>Hayrettin Çakmak — Dil kaybolursa hafıza da kaybolur</title><link>https://www.sosyaltv.com.tr/dil-kaybolursa-hafiza-da-kaybolur</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/dil-kaybolursa-hafiza-da-kaybolur</guid><pubDate>Tue, 15 Dec 2026 09:28:03 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Hayrettin Çakmak</description></item><item><title>Dr. Mete Ekşioğlu — D vitamini mikropların düşmanıdır</title><link>https://www.sosyaltv.com.tr/d-vitamini-mikroplarin-dusmanidir</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/d-vitamini-mikroplarin-dusmanidir</guid><pubDate>Mon, 14 Dec 2026 09:56:20 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Dr. Mete Ekşioğlu</description></item><item><title>Gizem Çıracı — Özgür zihin</title><link>https://www.sosyaltv.com.tr/ozgur-zihin</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/ozgur-zihin</guid><pubDate>Fri, 04 Dec 2026 16:58:07 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Gizem Çıracı</description></item><item>
+  <channel>
+    <title>Sosyal TV | Köşe Yazıları</title>
+    <link>https://www.sosyaltv.com.tr/</link>
+    <description>Sosyal TV | Köşe Yazıları | Bağımsız RSS</description>
+    <language>tr-TR</language>
+    <item>
+      <title>Hayrettin Çakmak — Dil kaybolursa hafıza da kaybolur</title>
+      <link>https://www.sosyaltv.com.tr/dil-kaybolursa-hafiza-da-kaybolur</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/dil-kaybolursa-hafiza-da-kaybolur</guid>
+      <pubDate>Tue, 15 Dec 2026 09:28:03 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Hayrettin Çakmak</description>
+    </item>
+    <item>
+      <title>Dr. Mete Ekşioğlu — D vitamini mikropların düşmanıdır</title>
+      <link>https://www.sosyaltv.com.tr/d-vitamini-mikroplarin-dusmanidir</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/d-vitamini-mikroplarin-dusmanidir</guid>
+      <pubDate>Mon, 14 Dec 2026 09:56:20 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Dr. Mete Ekşioğlu</description>
+    </item>
+    <item>
+      <title>Gizem Çıracı — Özgür zihin</title>
+      <link>https://www.sosyaltv.com.tr/ozgur-zihin</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/ozgur-zihin</guid>
+      <pubDate>Fri, 04 Dec 2026 16:58:07 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Gizem Çıracı</description>
+    </item>
+    <item>
       <title>Enhar Güneş — Umarım istinaftan geri döner</title>
       <link>https://www.sosyaltv.com.tr/umarim-istinaftan-geri-doner</link>
       <guid isPermaLink="true">https://www.sosyaltv.com.tr/umarim-istinaftan-geri-doner</guid>
@@ -8,5 +37,45 @@
       <category>Sosyal TV</category>
       <description>Sosyal TV · Enhar Güneş</description>
     </item>
-    <item><title>Enhar Güneş — Bence il başkanlığı Nihat Yeşiltaş’ın hakkı</title><link>https://www.sosyaltv.com.tr/bence-nihat-yesiltasin-hakki</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/bence-nihat-yesiltasin-hakki</guid><pubDate>Thu, 08 Oct 2026 23:08:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Enhar Güneş</description></item><item><title>Gülin Özdemir Kaya — Zekâ düşerken yükselen burçlar…</title><link>https://www.sosyaltv.com.tr/zeka-duserken-yukselen-burclar</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/zeka-duserken-yukselen-burclar</guid><pubDate>Thu, 08 Oct 2026 09:36:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Gülin Özdemir Kaya</description></item><item><title>Erhancem Öztürk — Yeni Parti; Türkiye’nin ve Bursa’nın birinci partisi</title><link>https://www.sosyaltv.com.tr/yeni-parti-turkiyenin-ve-bursanin-birinci-partisi</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/yeni-parti-turkiyenin-ve-bursanin-birinci-partisi</guid><pubDate>Wed, 09 Sep 2026 22:28:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Erhancem Öztürk</description></item><item><title>Mehmed Akif Aslan — Emperyalizm İllüzyonu</title><link>https://www.sosyaltv.com.tr/emperyalizm-illuzyonu</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/emperyalizm-illuzyonu</guid><pubDate>Sun, 04 Jan 2026 01:22:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Mehmed Akif Aslan</description></item><item><title>Sosyal TV — Özlüce Aziz Sancar Ortaokulu’nda tuhaf olay! Bir öğretmen öğrencisini takıntı haline getirirse!!!</title><link>https://www.sosyaltv.com.tr/ozluce-aziz-sancar-ortaokulunda-tuhaf-olay-bir-ogretmen-ogrencisini-takinti-haline-getirirse</link><guid isPermaLink="true">https://www.sosyaltv.com.tr/ozluce-aziz-sancar-ortaokulunda-tuhaf-olay-bir-ogretmen-ogrencisini-takinti-haline-getirirse</guid><pubDate>Sat, 12 Apr 2025 00:19:00 +0300</pubDate><category>Sosyal TV</category><description>Sosyal TV · Sosyal TV</description></item></channel>
+    <item>
+      <title>Enhar Güneş — Bence il başkanlığı Nihat Yeşiltaş’ın hakkı</title>
+      <link>https://www.sosyaltv.com.tr/bence-nihat-yesiltasin-hakki</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/bence-nihat-yesiltasin-hakki</guid>
+      <pubDate>Thu, 08 Oct 2026 23:08:00 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Enhar Güneş</description>
+    </item>
+    <item>
+      <title>Gülin Özdemir Kaya — Zekâ düşerken yükselen burçlar…</title>
+      <link>https://www.sosyaltv.com.tr/zeka-duserken-yukselen-burclar</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/zeka-duserken-yukselen-burclar</guid>
+      <pubDate>Thu, 08 Oct 2026 09:36:00 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Gülin Özdemir Kaya</description>
+    </item>
+    <item>
+      <title>Erhancem Öztürk — Yeni Parti; Türkiye’nin ve Bursa’nın birinci partisi</title>
+      <link>https://www.sosyaltv.com.tr/yeni-parti-turkiyenin-ve-bursanin-birinci-partisi</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/yeni-parti-turkiyenin-ve-bursanin-birinci-partisi</guid>
+      <pubDate>Wed, 09 Sep 2026 22:28:00 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Erhancem Öztürk</description>
+    </item>
+    <item>
+      <title>Mehmed Akif Aslan — Emperyalizm İllüzyonu</title>
+      <link>https://www.sosyaltv.com.tr/emperyalizm-illuzyonu</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/emperyalizm-illuzyonu</guid>
+      <pubDate>Sun, 04 Jan 2026 01:22:00 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Mehmed Akif Aslan</description>
+    </item>
+    <item>
+      <title>Sosyal TV — Özlüce Aziz Sancar Ortaokulu’nda tuhaf olay! Bir öğretmen öğrencisini takıntı haline getirirse!!!</title>
+      <link>https://www.sosyaltv.com.tr/ozluce-aziz-sancar-ortaokulunda-tuhaf-olay-bir-ogretmen-ogrencisini-takinti-haline-getirirse</link>
+      <guid isPermaLink="true">https://www.sosyaltv.com.tr/ozluce-aziz-sancar-ortaokulunda-tuhaf-olay-bir-ogretmen-ogrencisini-takinti-haline-getirirse</guid>
+      <pubDate>Sat, 12 Apr 2025 00:19:00 +0300</pubDate>
+      <category>Sosyal TV</category>
+      <description>Sosyal TV · Sosyal TV</description>
+    </item>
+  </channel>
 </rss>
