@@ -210,6 +210,39 @@ def publish(slug,title,keys,data):
  E.fromstring(raw)
  file.write_bytes(raw)
  print(file,len(ch.findall('item')))
+
+def check_calendar_sources():
+ candidates={
+  'bbb':'https://www.bursa.bel.tr/etkinlik/takvim.ics',
+  'city':'https://www.bursa.bel.tr/etkinlik',
+  'nil':'https://www.nilufer.bel.tr/etkinlikler',
+  'yil':'https://www.yildirim.bel.tr/etkinlikler.html',
+  'osm':'https://www.osmangazi.bel.tr/etkinlikler',
+  'biletino':'https://biletino.com/tr/city/bursa/',
+  'takvim':'https://bilettakvimi.com/takvim/bursa/ay/'+months[today.month-1].lower().replace('ı','i')+'-'+str(today.year),
+  'visit':sources['visit'][1],
+  'bile':sources['bile3'][1].replace('page=1','page=2'),
+ }
+ def sample(pair):
+  key,url=pair
+  try:
+   raw=subprocess.check_output(['curl','--compressed','--proto','=https','-fsSL','--max-time','9','--max-filesize','4000000','-A','RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)',url],timeout=11).decode('utf8','replace')
+   if key=='bbb':
+    return (key,len(raw),raw.count('BEGIN:VEVENT'),[x[:160] for x in raw.splitlines() if x.startswith(('SUMMARY','DTSTART','DTEND','URL','LOCATION','UID'))][:24])
+   if key=='bile':
+    obj=json.loads(raw)
+    return (key,list(obj),len(obj['items']),[r['name'] for r in obj['items'][:4]],list(obj['items'][0]) if obj['items'] else [])
+   doc=H.fromstring(raw)
+   links=[a for a in doc.xpath('//a[@href]') if re.search(r'/etkinlik/|/tr/e-|/konser/|/event/|/bilet/|/tiyatro/',a.get('href')) and parts(a)]
+   sample_links=[]
+   for a in sorted(links,key=lambda a:-len(parts(a)))[:3]:
+    sample_links.append((a.get('href')[:140],a.get('class','')[:80],parts(a)[:14],parts(a.getparent())[:12]))
+   return (key,len(raw),len(links),sample_links,[a.get('href')[:110] for a in doc.xpath('//a[@href]') if len(clean(a.text_content()))>30][:10], [clean(s.text)[:470] for s in doc.xpath('//script[@type="application/ld+json"]')][:2])
+  except Exception as e:return (key,type(e).__name__,getattr(e,'returncode',''))
+ with ThreadPoolExecutor(4) as pool:
+  for result in pool.map(sample,candidates.items()):
+   print('Calendar check',json.dumps(result,ensure_ascii=False)[:3200],flush=True)
+
 if __name__=='__main__':
  with ThreadPoolExecutor(6) as pool:data=dict(pool.map(collect,sources))
  import os
@@ -226,3 +259,8 @@ if __name__=='__main__':
   try:publish(slug,title,keys.split(),data)
   except Exception as e:failed.append((slug,str(e)))
  if failed:sys.exit(str(failed))
+
+ # Optional, read-only comparison after normal production publishing.
+ if os.environ.get('GITHUB_EVENT_NAME')=='push':
+  try:check_calendar_sources()
+  except Exception as exc:print('Calendar check unavailable',type(exc).__name__)
