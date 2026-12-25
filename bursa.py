@@ -8,6 +8,11 @@ from email.utils import format_datetime, parsedate_to_datetime
 from urllib.parse import urljoin, urlsplit
 from concurrent.futures import ThreadPoolExecutor
 from lxml import html, etree as E
+from bursa_filter import select
+
+# Store consecutive failures in an optional RSS extension in each combined feed.
+STATUS = 'https://github.com/StarryOre/rss-akislari/ns/status'
+E.register_namespace('status', STATUS)
 
 TZ = ZoneInfo('Europe/Istanbul')
 now = datetime.now(TZ)
@@ -32,11 +37,13 @@ def clean(text):
 def date(s):
     return datetime.fromisoformat(s).astimezone(TZ)
 
-def save(file,title,home,items,limit):
+def save(file,title,home,items,limit,failures=None):
     rss=E.Element('rss',version='2.0')
     ch=E.SubElement(rss,'channel')
     for k,v in [('title',title),('link',home),('description',title+' | Bağımsız RSS'),('language','tr-TR')]:
         E.SubElement(ch,k).text=v
+    for domain, count in sorted((failures or {}).items()):
+        E.SubElement(ch, '{'+STATUS+'}failure', domain=domain, count=str(count))
     ordered=sorted(items.values(),key=lambda x:parsedate_to_datetime(x.findtext('pubDate')),reverse=True)
     ch.extend(ordered[:limit])
     data=E.tostring(rss,encoding='UTF-8',xml_declaration=True,pretty_print=True)
@@ -55,6 +62,7 @@ def process(job):
     file=Path(slug+'-'+kind+'.xml')
     items=read(file)
     count=len(items)
+    partial=False
     def add(url,title,dt,author=''):
         if not url.startswith(base) or not title or dt>now+timedelta(minutes=10): return
         el=E.Element('item')
@@ -94,10 +102,17 @@ def process(job):
                     news(r.findtext('link'),r.findtext('title'),parsedate_to_datetime(r.findtext('pubDate')),False)
     elif slug=='sosyaltv':
         rows=xml(base+'rss/makaleler').findall('channel/item')
-        names={urljoin(base,a.get('href')):a.xpath('string(../../div//img/@alt)') for a in page(base+'yazarlar').xpath('//a[contains(@class,"title-3-line")]')}
+        try:
+            names={urljoin(base,a.get('href')):a.xpath('string(../../div//img/@alt)') for a in page(base+'yazarlar').xpath('//a[contains(@class,"title-3-line")]')}
+        except subprocess.SubprocessError:
+            # The RSS itself is still usable when only the author directory is offline.
+            names={}
+            partial=True
         for r in rows:
             url=r.findtext('link')
-            add(url,r.findtext('title'),parsedate_to_datetime(r.findtext('pubDate')),names.get(url,''))
+            if not names.get(url) and url in items:
+                continue
+            add(url,r.findtext('title'),parsedate_to_datetime(r.findtext('pubDate')),names.get(url) or r.findtext('{*}creator',''))
     else:
         links={}
         if slug=='bursadabugun':
@@ -125,28 +140,86 @@ def process(job):
                 if not title or not name:raise ValueError('Missing headline or author')
                 add(url,title,dt,name)
             except Exception as e:
+                partial=True
                 print('Article unavailable',url,str(e)[:90])
-    if not rows or not items:raise ValueError('No matching entries')
+    if not rows or not items:raise SourceUnavailable('No matching entries')
     save(file,source+(' | Köşe Yazıları' if kind=='yazarlar' else ' | Bursa Haberleri'),base,items,100)
     print(file,len(items)-count,'new',flush=True)
 
+    return 'partial' if partial else 'ok'
+
+
+class SourceUnavailable(Exception):
+    pass
+
+
 def run(job):
-    try:process(job)
-    except Exception as e:
-        print(job,str(e)[:220],flush=True)
-        return job
-if __name__=='__main__':
-    jobs=[(d,k) for k in ['yazarlar','haber'] for d in sites]
+    try:
+        return process(job)
+    except (subprocess.SubprocessError, SourceUnavailable, E.XMLSyntaxError,
+            E.ParserError, UnicodeDecodeError, gzip.BadGzipFile) as exc:
+        print(job, str(exc)[:320], flush=True)
+        return 'offline'
+    except Exception:
+        import traceback
+        traceback.print_exc()
+        return 'error'
+
+
+def old_failures(path):
+    if not path.exists():
+        return {}
+    return {e.get('domain'): int(e.get('count')) for e in
+            E.parse(str(path)).findall('channel/{'+STATUS+'}failure')}
+
+
+def publish(kind, label, results, known):
+    path = Path('bursa-'+kind+'.xml')
+    previous = read(path)
+    counts = old_failures(path)
+    failed = {}
+    current = {}
+    available = 0
+    fatal = False
+    for domain, source in sites.items():
+        file = Path(domain.split('.')[0]+'-'+kind+'.xml')
+        data = read(file)
+        current.update(data)
+        state = results[domain, kind]
+        if state in ('ok', 'partial'):
+            available += 1
+        if state != 'ok':
+            n = counts.get(domain, 0) + 1
+            failed[domain] = n
+            severe = state == 'error' or not data or n >= 3
+            fatal |= severe
+            level = 'error' if severe else 'warning'
+            reason = 'eksik okundu' if state == 'partial' else 'okunamadı'
+            print(f'::{level}::{source} / {label} {reason} ({n} tarama). Önceki kayıtlar korundu.')
+    if not available or not current:
+        print(f'::error::{label} için kullanılabilir kaynak yok. Son akış korundu.')
+        return True
+    if kind == 'haber':
+        # Do not reintroduce old links from a newspaper's archive on migration.
+        fresh = {url: item for url, item in current.items() if url not in known}
+        current = select(previous, fresh)
+        print('Yerel haberler:', len(fresh), 'aday,', len(current.keys() - previous.keys()), 'yeni')
+    if not current:
+        print(f'::error::{label} boş kaldı. Son akış korundu.')
+        return True
+    save(path, 'Bursa | '+label, 'https://github.com/StarryOre/rss-akislari', current, 300, failed)
+    return fatal
+
+
+def main():
+    kinds = [('yazarlar','Köşe Yazıları'), ('haber','Yerel Haberler')]
+    jobs = [(d, k) for k, _ in kinds for d in sites]
+    known = {url for domain in sites for url in read(Path(domain.split('.')[0]+'-haber.xml'))}
     with ThreadPoolExecutor(4) as pool:
-        failures=list(filter(None,pool.map(run,jobs)))
-    for k,label in [('yazarlar','Köşe Yazıları'),('haber','Yerel Haberler')]:
-        allitems={}
-        for d in sites:
-            allitems.update(read(Path(d.split('.')[0]+'-'+k+'.xml')))
-        seen=set()
-        for url,item in list(allitems.items()):
-            key=item.findtext('title').split(' — ',1)[-1].lower().strip(' .!?')
-            if k=='haber' and key in seen: del allitems[url]
-            seen.add(key)
-        if allitems:save(Path('bursa-'+k+'.xml'),'Bursa | '+label,'https://github.com/StarryOre/rss-akislari',allitems,300)
-    if failures:sys.exit(1)
+        results = dict(zip(jobs, pool.map(run, jobs)))
+    errors = [publish(k, label, results, known) for k, label in kinds]
+    return int(any(errors))
+
+
+if __name__ == '__main__':
+    sys.exit(main())
