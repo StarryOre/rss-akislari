@@ -192,6 +192,21 @@ class DedupTests(unittest.TestCase):
         for data in [[b], [a, b], [b, a]]:
             self.assertEqual(set(merge_bursa(mapping(data), {})), key)
 
+    def test_local_ticket_labels(self):
+        for title, hall, alt, other in [
+            ("Emre Aydın Konseri", OSMAN, "Emre Aydın", OSMAN),
+            ("Demir Demirkan", "Hayal Kahvesi Bursa", "Demir Demirkan", "BURSA HAYAL KAHVESİ"),
+            ("Jam Session Yılbaşı Özel", "Studyou Cafe", "Jam Session Yılbaşı Özel", "Bursa Studyou Sahne"),
+            ("Samia - Tayyare Pazar Sineması", "Bursa Tayyare Kültür Merkezi",
+             "Tayyare Pazar Sineması'nda bu hafta 'SAMIA'", "Tayyare Kültür Merkezi"),
+        ]:
+            with self.subTest(name=title):
+                a = item("Biletinial", f"20 Aralık 20:00 · {hall}", title)
+                b = item("Bilet Takvimi", f"20.12.2026 20:00 · {other}", alt)
+                c = item("Bilet Takvimi", f"20.12.2026 22:00 · {other}", alt)
+                self.assertEqual(len(grouped([a,b])), 1)
+                self.assertEqual(len(grouped([a,c])), 2)
+
     def test_similar_titles_and_missing_venue(self):
         a = item("Bubilet", "20 Aralık · Salon", "Baba")
         b = item("Biletinial", "20 Aralık · Salon", "Kaç Baba Kaç")

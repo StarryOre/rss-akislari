@@ -80,17 +80,30 @@ def signature(item):
         raw_date, venue = fields[-1], MERINOS
         if name == "baba haluk bilginer":
             name = "baba"  # Observed alias. Preserve other subtitles and artist names.
+    elif site == "Biletino" and item.findtext("link") == "https://biletino.com/tr/e-1erf/reckol-bursa-konseri-yas-sinirsiz-konser/":
+        # Verified on this event's detail page. Other cards list only a district.
+        raw_date, venue, name = fields[0], "hayal kahvesi", "reckol"
     elif site in {"Bubilet", "Biletinial", "Biletix", "Visit Bursa", "Bursa Büyükşehir", "Yıldırım Belediyesi", "Bilet Takvimi"}:
         raw_date = fields[0]
         venue = re.sub(r"^merinos (?:akk?m|ataturk kongre ve kultur merkezi)\b", MERINOS, norm(fields[1]))
         if venue in {"bursa studyou sahne", "bursa tayyare kultur merkezi", "bursa hayal kahvesi"}:
             venue = venue.removeprefix("bursa ")
+        if venue == "hayal kahvesi bursa":
+            venue = "hayal kahvesi"
+        if venue == "studyou cafe" and name == "jam session yilbasi ozel":
+            venue = "studyou sahne"
+        if venue == "tayyare kultur merkezi":
+            film = re.fullmatch(r"tayyare pazar sinemasi ?nda bu hafta (.+)", name)
+            if film:
+                name = film[1] + " tayyare pazar sinemasi"
         if venue == "swissotel uludag bursa":
             venue = "swissotel uludag"
         if venue in {"", "bursa", "merinos", "none", "mekan belirtilmedi", "tiyatro", "muzik", "sinema", "etkinlik"}:
             return None
     else:
         return None
+    if name.endswith(" konseri") and len(name.split()) >= 3:
+        name = name.removesuffix(" konseri")
     parsed = parse_date(raw_date, stamp(item).date())
     if parsed:
         return Event(name, parsed[0], venue, parsed[1])
