@@ -7,20 +7,20 @@ from email.utils import format_datetime,parsedate_to_datetime
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin,quote
 from lxml import html as H, etree as E
+from bursa_calendars import CALENDARS, events
 from bursa_dedup import load_sources, merge_bursa, put_source_row, same_listing
 now=datetime.now(ZoneInfo('Europe/Istanbul')).replace(microsecond=0)
 today=now.date()
 months='Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
 cache='--local' in sys.argv
 sources={
+**CALENDARS,
 'env7':('Kültür Envanteri','https://kulturenvanteri.com/region/bursa'),
 'mer':('Merinos AKKM','https://www.merinosakkm.com/etkinlikler'),
 'visit':('Visit Bursa','https://visitbursa.org.tr/tr'),
 'kul':('Bursa Kültür','https://bursakultur.com/'),
-'bub':('Bubilet','https://www.bubilet.com.tr/bursa'),
 'bile3':('Biletinial','https://biletinial.com/tr-tr/List/GetMoreItems?cityId=11&page=1&region=tr-tr&pageSize=80'),
 'bix2':('Biletix','https://www.biletix.com/anasayfa/BURSA/tr'),
-'hafta':("Bursa’da Bu Hafta",'https://www.bursadabuhafta.com/'),
 'kam':('Kamu İlan','https://kamuilan.sbb.gov.tr/'),
 'isk6':('İŞKUR Bursa','https://www.iskur.gov.tr/ilanlar/kurumdisi-kamu-isci-alim-ilanlari/?idId=bursa&il=Bursa'),
 'isk7':('İŞKUR Bursa','https://www.iskur.gov.tr/ilanlar/kamu-memur-alim-ilanlari/?idId=bursa&il=Bursa'),
@@ -30,7 +30,7 @@ sources={
 'nuka':('Nuka Knights','https://nukaknights.com/en/'),
 'run2':('RunRepeat','https://runrepeat.com/'),
 'kaan':("Kaan’ın Tavsiyesi",'https://www.kaanintavsiyesi.com/')}
-groups={'bursa-kultur':('Kültür Envanteri | Bursa','env7'),'bursa-etkinlik':('Bursa | Etkinlikler','mer visit bub bile3 bix2 kul hafta'),
+groups={'bursa-kultur':('Kültür Envanteri | Bursa','env7'),'bursa-etkinlik':('Bursa | Etkinlikler','mer visit bile3 bix2 kul bbb nil yil osm bino bt'),
 'kamu':('Kamu | Personel Alımları','isk7 isk6 kam res yer2 kar'),
 'nuka':('Nuka Knights | Fallout 76','nuka'),'runrepeat':('RunRepeat | Shoe Reviews','run2'),
 'kaan':("Kaan’ın Tavsiyesi | Filmler",'kaan')}
@@ -66,11 +66,17 @@ def fetch(k):
   if end and end<today:return
   link=quote(urljoin(base,url),safe=":/?&=%-._~+")
   if not link.startswith('https://') or not clean(title):return
-  guid=hashlib.sha256((site+'|'+(key or link)).encode()).hexdigest()
+  # Both city calendars link to the very same detail pages.
+  identity='Visit Bursa' if k=='bbb' else site
+  guid=hashlib.sha256((identity+'|'+(key or link)).encode()).hexdigest()
   row=(link,clean(title),clean(info),site)
   if k in groups['bursa-etkinlik'][1].split():
    put_source_row(rows,guid,row)
   else:rows.setdefault(guid,row)
+ if k in CALENDARS:
+  for link,title,info in events(k,get,today):put(link,title,info)
+  if not rows and k in ('bbb','bt'):raise ValueError('No calendar records')
+  return rows
  if k=='res':
   if cache:return {}
   for a in pdf_jobs(base):put(*a)
@@ -108,16 +114,17 @@ def fetch(k):
  elif k=='visit':
   for a in d.xpath('//a[contains(@href,"bursa.bel.tr/etkinlik/")]'):
    p=parts(a)
-   if len(p)>=5:put(a.get('href'),p[-3],p[-2]+' · '+p[-1],calendar(p[-2].split('–')[-1]))
+   if len(p)<3:continue
+   # A missing venue shifts the title/date pair one position to the right.
+   idx=-1 if calendar(p[-1].split('–')[-1]) else -2
+   when=p[idx]
+   end=calendar(when.split('–')[-1])
+   if end:put(a.get('href'),p[idx-1],when+(' · '+p[-1] if idx==-2 else ''),end)
  elif k=='kul':
   for a in d.xpath('//a[contains(@href,"/haber-detay/") and contains(@class,"card-title")]'):
    p=parts(a.getparent())
    if calendar(p[-1]) and calendar(p[-1])>=today-timedelta(days=31) and re.search('festival|konser|sergi|tiyatro|kültür sanat|etkinlik|atölye|söyleşi',p[0],re.I):
     put(a.get('href'),p[0],'Kültür duyurusu · '+p[-1])
- elif k=='bub':
-  for a in d.xpath('//a[starts-with(@href,"/bursa/etkinlik/") and @title]'):
-   p=parts(a)
-   if len(p)>=3 and calendar(p[2]):put(a.get('href'),p[0],p[2]+' · '+p[1],calendar(p[2]))
  elif k=='bix2':
   for match in re.finditer(r'"event":(\{[^{}]*"venueCity":"Bursa"[^{}]*\})',s):
    r=json.loads(match[1])
@@ -152,11 +159,10 @@ def fetch(k):
    elif 'genel-sira' in a.get('class',''):
     y=next((i for i,t in enumerate(p) if re.fullmatch(r'\(\d{4}\)',t)),0)
     if y>=3:put(a.get('href'),' '.join(p[y-1:y+1]),p[y-3])
- elif k in ('yer2','hafta'):
+ elif k=='yer2':
   for a in d.xpath('//a[@href]'):
    title=clean(a.text_content())
-   if k=='hafta' and '/etkinlik/' in a.get('href') and len(title)>7:put(a.get('href'),title)
-   elif k!='hafta' and re.search('personel al|memur al|zabıta memuru al|itfaiye eri al|sözleşmeli personel',title,re.I) and len(title)>30 and a.get('href')!='#':put(a.get('href'),title)
+   if re.search('personel al|memur al|zabıta memuru al|itfaiye eri al|sözleşmeli personel',title,re.I) and len(title)>30 and a.get('href')!='#':put(a.get('href'),title)
  if not rows and k not in ('isk6','isk7','bix2','kul'):raise ValueError('No matching entries')
  return rows
 def collect(k):
@@ -182,7 +188,10 @@ def publish(slug,title,keys,data):
   records=data[k]
   if records is None:continue
   for guid,(link,name,info,site) in records.items():
-   if guid in current:continue
+   if guid in current:
+    if k=='bbb' and current[guid].findtext('link')==link:
+     current[guid].find('description').text=html.escape(info)
+    continue
    prev=history.get(guid)
    item=E.Element('item')
    E.SubElement(item,'title').text=(site+' — ' if len(keys)>1 else '')+name
@@ -197,10 +206,17 @@ def publish(slug,title,keys,data):
    current[guid]=item
  for guid,item in old.items():
   site=item.findtext('category')
+  if bursa and site in ('Nilüfer Belediyesi','Osmangazi Belediyesi','Yıldırım Belediyesi','Biletino','Bilet Takvimi'):
+   first=item.findtext('description','')[:10]
+   if re.fullmatch(r'\d\d\.\d\d\.20\d\d',first) and numeric(first)<today:continue
   if site in ('Kamu İlan','Bubilet'):
    line=html.unescape(item.findtext('description','')).split(' · ')[0].split('-')[-1]
    expiry=calendar(line)
    if expiry and (expiry<today or (expiry-today).days>180):continue
+  # An offline ticket source can still have future shows in the existing feed.
+  if bursa and site=='Bubilet' and 'bub' not in keys:
+   if expiry:current.setdefault(guid,item)
+   continue
   if slug not in ['bursa-etkinlik','kamu'] or any(data[k] is None and sources[k][0]==site for k in keys) or (site=='Resmî Gazete' and now-parsedate_to_datetime(item.findtext('pubDate'))<timedelta(days=14)):
    current.setdefault(guid,item)
  if bursa:current=merge_bursa(current,previous)
@@ -210,39 +226,6 @@ def publish(slug,title,keys,data):
  E.fromstring(raw)
  file.write_bytes(raw)
  print(file,len(ch.findall('item')))
-
-def check_calendar_sources():
- candidates={
-  'bbb':'https://www.bursa.bel.tr/etkinlik/takvim.ics',
-  'city':'https://www.bursa.bel.tr/etkinlik',
-  'nil':'https://www.nilufer.bel.tr/etkinlikler',
-  'yil':'https://www.yildirim.bel.tr/etkinlikler.html',
-  'osm':'https://www.osmangazi.bel.tr/etkinlikler',
-  'biletino':'https://biletino.com/tr/city/bursa/',
-  'takvim':'https://bilettakvimi.com/takvim/bursa/ay/'+months[today.month-1].lower().replace('ı','i')+'-'+str(today.year),
-  'visit':sources['visit'][1],
-  'bile':sources['bile3'][1].replace('page=1','page=2'),
- }
- def sample(pair):
-  key,url=pair
-  try:
-   raw=subprocess.check_output(['curl','--compressed','--proto','=https','-fsSL','--max-time','9','--max-filesize','4000000','-A','RSS-Reader/1.0 (+https://github.com/StarryOre/rss-akislari)',url],timeout=11).decode('utf8','replace')
-   if key=='bbb':
-    return (key,len(raw),raw.count('BEGIN:VEVENT'),[x[:160] for x in raw.splitlines() if x.startswith(('SUMMARY','DTSTART','DTEND','URL','LOCATION','UID'))][:24])
-   if key=='bile':
-    obj=json.loads(raw)
-    return (key,list(obj),len(obj['items']),[r['name'] for r in obj['items'][:4]],list(obj['items'][0]) if obj['items'] else [])
-   doc=H.fromstring(raw)
-   links=[a for a in doc.xpath('//a[@href]') if re.search(r'/etkinlik/|/tr/e-|/konser/|/event/|/bilet/|/tiyatro/',a.get('href')) and parts(a)]
-   sample_links=[]
-   for a in sorted(links,key=lambda a:-len(parts(a)))[:3]:
-    sample_links.append((a.get('href')[:140],a.get('class','')[:80],parts(a)[:14],parts(a.getparent())[:12]))
-   return (key,len(raw),len(links),sample_links,[a.get('href')[:110] for a in doc.xpath('//a[@href]') if len(clean(a.text_content()))>30][:10], [clean(s.text)[:470] for s in doc.xpath('//script[@type="application/ld+json"]')][:2])
-  except Exception as e:return (key,type(e).__name__,getattr(e,'returncode',''))
- with ThreadPoolExecutor(4) as pool:
-  for result in pool.map(sample,candidates.items()):
-   print('Calendar check',json.dumps(result,ensure_ascii=False)[:3200],flush=True)
-
 if __name__=='__main__':
  with ThreadPoolExecutor(6) as pool:data=dict(pool.map(collect,sources))
  import os
@@ -259,8 +242,3 @@ if __name__=='__main__':
   try:publish(slug,title,keys.split(),data)
   except Exception as e:failed.append((slug,str(e)))
  if failed:sys.exit(str(failed))
-
- # Optional, read-only comparison after normal production publishing.
- if os.environ.get('GITHUB_EVENT_NAME')=='push':
-  try:check_calendar_sources()
-  except Exception as exc:print('Calendar check unavailable',type(exc).__name__)

@@ -27,7 +27,9 @@ BAOB = "Bursa BAOB Sahne"
 ORHAN = "Merinos AKKM Orhangazi Salonu"
 OSMAN = "Merinos AKKM Osmangazi Salonu"
 SLUG = "bursa-etkinlik"
-TITLE, KEYS = feeds.groups[SLUG]
+TITLE, ACTIVE = feeds.groups[SLUG]
+# Replay the original source set for the migration fixtures.
+KEYS = ACTIVE + ' bub'
 FILE = Path(SLUG + ".xml")
 
 
@@ -215,6 +217,7 @@ class DedupTests(unittest.TestCase):
 
 class PublisherTests(unittest.TestCase):
     def setUp(self):
+        self.enterContext(patch.dict(feeds.sources, {'bub': ('Bubilet', 'https://www.bubilet.com.tr/bursa')}))
         directory = TemporaryDirectory()
         self.addCleanup(directory.cleanup)
         self.addCleanup(os.chdir, os.getcwd())
@@ -295,14 +298,13 @@ class PublisherTests(unittest.TestCase):
         self.assertNotIn(guid(a), merge_bursa(mapping([b]), mapping([a])))
 
     def test_same_url_two_sessions_survive_collection(self):
-        body = "".join(
-            f'<a href="/bursa/etkinlik/test" title="x"><b>Konser</b><b>Salon</b>'
-            f'<b>20 Aralık Paz {clock}</b></a>' for clock in ("19:00", "21:45", "19:00")
-        )
-        with patch.object(feeds, "get", return_value=body.encode()):
-            rows = feeds.fetch("bub")
+        entries = [dict(cityName="Bursa", organizerUrl="muzik", seoUrl="test", name="Konser",
+                        saloonName="Salon", categoryName="Konser", dateText="20 Aralık Paz " + t)
+                   for t in ("19:00", "21:45", "19:00")]
+        with patch.object(feeds, "get", return_value=json.dumps({"items": entries}).encode()):
+            rows = feeds.fetch("bile3")
         data = {k: {} for k in KEYS.split()}
-        data["bub"] = rows
+        data["bile3"] = rows
         with redirect_stdout(io.StringIO()):
             feeds.publish(SLUG, TITLE, KEYS.split(), data)
         events = E.parse(str(FILE)).findall("channel/item")
@@ -329,6 +331,71 @@ class PublisherTests(unittest.TestCase):
     def test_active_feed_limit_after_merge(self):
         many = [item("Bubilet", "20 Aralık · Salon", str(i), f"https://example.org/{i}") for i in range(401)]
         self.assertEqual(len(self.publish(many)), 400)
+
+    def test_paused_provider_expires_after_show(self):
+        self.assertNotIn('bub', ACTIVE.split())
+        self.assertNotIn('hafta', ACTIVE.split())
+        data = {k: {} for k in ACTIVE.split()}
+        for day in (17, 20, 21):
+            with patch.object(feeds, 'today', NOW.replace(day=day).date()), redirect_stdout(io.StringIO()):
+                if day == 21:
+                    data['mer'] = {guid(REAL[0]): (REAL[0].findtext("link"), "Baba", "TİYATRO · 12.01.2027", "Merinos AKKM")}
+                feeds.publish(SLUG, TITLE, ACTIVE.split(), data)
+            events = mapping(E.parse(str(FILE)).findall("channel/item"))
+            self.assertEqual(guid(PAIRS[-1][0]) in events, day <= 20)
+
+    def test_visit_without_venue(self):
+        raw = '<a href="https://www.bursa.bel.tr/etkinlik/test"><i>Etkinlik</i><b>Aralık Takvimi</b><b>15 Kas 2026 – 1 Oca 2027</b></a>'
+        with patch.object(feeds, 'get', return_value=('<div>'+raw+'</div>').encode()):
+            row, = feeds.fetch('visit').values()
+        self.assertEqual(row[1:3], ('Aralık Takvimi', '15 Kas 2026 – 1 Oca 2027'))
+
+    def test_city_calendar_dates_and_shared_link(self):
+        url = 'https://www.bursa.bel.tr/etkinlik/abcdef'
+        raw = ('BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nURL:' + url[:-2] +
+               '\r\n ef\r\nSUMMARY:Konser\\, Bursa\r\nLOCATION:Salon\r\n'
+               'DTSTART:20261220T170000Z\r\nDTEND:20261220T190000Z\r\nEND:VEVENT\r\n'
+               'BEGIN:VEVENT\r\nURL:' + url + '2\r\nSUMMARY:Sergi\r\n'
+               'DTSTART;VALUE=DATE:20261216\r\nDTEND;VALUE=DATE:20261221\r\n'
+               'END:VEVENT\r\nEND:VCALENDAR')
+        with patch.object(feeds, 'get', return_value=raw.encode()):
+            city = feeds.fetch('bbb')
+        self.assertEqual(len(city), 2)
+        visitor = item('Visit Bursa', '20 Aralık · Salon', 'Konser, Bursa', url)
+        self.assertEqual(city[guid(visitor)][1:3], ('Konser, Bursa', '20.12.2026 20:00 · Salon'))
+        self.assertIn('16.12.2026 – 20.12.2026', list(city.values())[1][2])
+        data = {k:{} for k in ACTIVE.split()}
+        data['bbb'] = city
+        data['visit'] = {guid(visitor): (url, 'Konser, Bursa', '20 Aralık · Salon', 'Visit Bursa')}
+        with redirect_stdout(io.StringIO()):
+            feeds.publish(SLUG, TITLE, ACTIVE.split(), data)
+        seen = [i for i in E.parse(str(FILE)).findall("channel/item") if i.findtext('link') == url]
+        self.assertEqual(len(seen), 1)
+        self.assertIn('20:00', seen[0].findtext('description'))
+
+    def test_bilet_takvimi(self):
+        url = 'https://bilettakvimi.com/bursa/konser'
+        data = json.dumps({'@type':'ItemList','itemListElement':[{'name':'Konser','url':url}]})
+        card = '<a href="/bursa/konser"><b>Konser</b><i>20.12.2026 20:00</i><span>MERİNOS AKM - ORHANGAZİ SALONU</span><b>500 ₺</b></a>'
+        raw = ('<script type="application/ld+json">' + data + '</script>' + card * 2).encode()
+        with patch.object(feeds, 'get', return_value=raw) as get:
+            row, = feeds.fetch('bt').values()
+        self.assertTrue(get.call_args.args[0].endswith('ocak-2027'))
+        self.assertEqual(row[2], '20.12.2026 20:00 · MERİNOS AKM - ORHANGAZİ SALONU')
+        archived = item('Bubilet', '20 Aralık 20:00 · Merinos AKM Orhangazi Salonu')
+        self.assertEqual(len(grouped([archived, item(row[3], row[2])])), 1)
+
+    def test_district_cards(self):
+        cards = {
+            'nil': '<div>25.12.2026 | 19:00<h3><a href="/etkinlik/test">Festival</a></h3></div>',
+            'yil': '<a href="/etkinlik/test" class="event-calendar__row"><b>27</b><b>Ara</b><b>2026</b><b>Tiyatro</b><b>Pazar · 14:00</b><b>Oyun</b><b>Salon</b></a>',
+            'osm': '<a href="/etkinlik/yeni-yil-konseri-2026-12-24-1"><b>Konser</b><b>26 - 26 Aralık 2026</b></a>',
+            'bino': '<a class="event-url" href="/tr/e-123/konser/"><b>Konser</b><b>17 Ocak Pazar</b><b>Osmangazi, Bursa</b></a>',
+        }
+        for key, card in cards.items():
+            with self.subTest(key=key), patch.object(feeds,'get',return_value=('<div>'+card+'</div>').encode()):
+                row, = feeds.fetch(key).values()
+                self.assertIn('2027' if key=='bino' else '2026', row[2])
 
     def test_other_feeds_keep_original_identity(self):
         data = {"nuka": {"unchanged": ("https://example.org/test", "Konser", "20 Aralık · Salon", "Nuka Knights")}}

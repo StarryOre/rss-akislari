@@ -80,9 +80,13 @@ def signature(item):
         raw_date, venue = fields[-1], MERINOS
         if name == "baba haluk bilginer":
             name = "baba"  # Observed alias. Preserve other subtitles and artist names.
-    elif site in {"Bubilet", "Biletinial", "Biletix", "Visit Bursa"}:
+    elif site in {"Bubilet", "Biletinial", "Biletix", "Visit Bursa", "Bursa Büyükşehir", "Yıldırım Belediyesi", "Bilet Takvimi"}:
         raw_date = fields[0]
         venue = re.sub(r"^merinos (?:akk?m|ataturk kongre ve kultur merkezi)\b", MERINOS, norm(fields[1]))
+        if venue in {"bursa studyou sahne", "bursa tayyare kultur merkezi", "bursa hayal kahvesi"}:
+            venue = venue.removeprefix("bursa ")
+        if venue == "swissotel uludag bursa":
+            venue = "swissotel uludag"
         if venue in {"", "bursa", "merinos", "none", "mekan belirtilmedi", "tiyatro", "muzik", "sinema", "etkinlik"}:
             return None
     else:
@@ -184,6 +188,10 @@ def _compatible_sessions(a, b):
 
 def same_listing(a, b):
     """A provider may edit a headline without creating a new performance."""
+    if (a.findtext("link") == b.findtext("link")
+            and a.findtext("link", "").startswith("https://www.bursa.bel.tr/etkinlik/")
+            and {a.findtext("category"), b.findtext("category")} <= {"Visit Bursa", "Bursa Büyükşehir"}):
+        return True
     if any(a.findtext(k) != b.findtext(k) for k in ("category", "link")):
         return False
     sa, sb = signature(a), signature(b)
