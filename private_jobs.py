@@ -12,11 +12,14 @@ OFFICE = 'https://bursaisofisi.bursa.bel.tr/Home/ilanarama'
 MIRROR = 'https://kamumemuralimi.net/il/bursa/'
 KARIYER = 'https://www.kariyer.net/is-ilanlari/bursa-'
 LISTS = {
+    **{'https://www.islerburada.org/' + key + '-is-ilanlari/bursa': ('İşler Burada', r'/ilan/iskur/\d+/')
+       for key in ('muhasebe', 'buro-ofis')},
     OFFICE: ('Bursa İş Ofisi', r'/Home/ilangoruntule\?pOId=\d+'),
     **{MIRROR + key + '/': ('İŞKUR ilan özeti', r'/iskur-is-ilanlari/[^/]+-\d+/')
        for key in ('insan-kaynaklari-yonetim', 'buro-idari-isler', 'muhasebe-finans')},
     **{KARIYER + key: ('Kariyer.net', r'/is-ilani/[^/]+-\d+')
-       for key in ('insan+kaynaklari', 'ofis+elemani', 'operasyon', 'on+muhasebe', 'satin+alma')},
+       for key in ('insan+kaynaklari', 'ofis+elemani', 'operasyon', 'on+muhasebe', 'satin+alma', 'yeni+mezun', 'lojistik', 'veri+giris',
+                   'idari+isler', 'dis+ticaret', 'satis+destek', 'e+ticaret')},
 }
 REMOTE = {
     'TSMG': 'https://api.lever.co/v0/postings/tsmg?mode=json&location=Remote%20in%20Turkey',
@@ -34,6 +37,10 @@ def listings(page, spec):
             continue
         seen = True
         labels = [s for s in parts(a) if fold(s) not in ('sponsorlu ilan', 'yeni', 'acil', 'one cikan ilan')]
+        if source == 'Kariyer.net' and 'accessible' in labels:
+            continue
+        if source == 'İşler Burada' and re.search(r'ehliyet|vardiyali|engelli', fold(' '.join(labels))):
+            continue
         if not labels or not good_title(labels[0]):
             continue
         if OTHER.search(fold(labels[0])) and not CENTRE.search(fold(labels[0])):
@@ -84,6 +91,41 @@ def career_detail(doc, labels):
     return labels[0], labels[1], ' '.join(labels[2:4]), text, None
 
 
+def district_listing(doc, rows, raw, labels):
+    if 'basvuru kapandi' in fold(raw) or 'ilan yayindan' in fold(raw):
+        return
+    title = ' '.join(parts(doc.xpath('//h1')[0]))
+    info = raw.split('İlan koşulları ve avantajları', 1)[1].split('Puan nasıl oluştu')[0]
+    match = re.search(r'İşyeri\s*:\s*(\w+)', info)
+    if not match:
+        raise ValueError('Location missing')
+    city = match[1]
+    if not CENTRE.search(fold(city)):
+        return
+    areas = re.search(r'Alım yapılan ilçeler\s*:\s*((?:\w+,\s*)*\w+)', info)
+    if areas and 'yildirim' not in fold(areas[1]) and 'bursa' not in fold(areas[1]):
+        return
+    if re.search(r'ehliyet sart|surucu belgesi [a-e]\b|gece calismasi|vardiyali|engelli (?:kadrosu|aday)', fold(info)):
+        return
+    # Include employer restrictions as stated. Never copy contacts or street addresses.
+    flags = []
+    if re.search(r'yalniz (?:kadin|erkek)', fold(info)):
+        flags.append('Özel başvuru koşuluna bak')
+    age = re.search(r'Yaş\s*(\d{2})\s*[–-]\s*(\d{2})', info)
+    if age:
+        flags.append('Yaş aralığı ' + age[1] + '–' + age[2])
+    hours = re.search(r'(\d\d:\d\d\s*[–-]\s*\d\d:\d\d)\s+Çalışma saatleri', info)
+    if hours:
+        flags.append(hours[1])
+    if areas:
+        flags.append('İkamet kapsamı ' + areas[1])
+    # Only show corporate names, not the names of individual employers.
+    firm = ''
+    if len(labels) > 1 and re.search(r'\b(?:anonim|limited|ltd|sanayi|a\.?s\b|ticaret|tekstil)', fold(labels[1])):
+        firm = labels[1]
+    return title, firm, city, info.split('İlan bilgileri')[0], flags
+
+
 def detail(url, source, labels):
     doc = document(get(url))
     rows = parts(doc)
@@ -91,7 +133,13 @@ def detail(url, source, labels):
     if re.search(r'ilan(in)? (?:yayindan kaldirildi|suresi doldu|kapandi)|basvuru suresi dolmustur', fold(raw)):
         return
     extra = []
-    if source == 'Bursa İş Ofisi':
+    if source == 'İşler Burada':
+        record = district_listing(doc, rows, raw, labels)
+        if not record:
+            return
+        title, firm, city, work, extra = record
+        end = None
+    elif source == 'Bursa İş Ofisi':
         title = ' '.join(parts(doc.xpath('//h1')[0]))
         at = rows.index(title)
         firm, city = rows[at + 1], rows[at + 3]
@@ -111,8 +159,10 @@ def detail(url, source, labels):
         title, firm, city, work, end = career_detail(doc, labels)
         if not re.search(r'\bbursa\b', fold(city)) and not CENTRE.search(fold(city)):
             return
+        if re.search(r'engelli (?:kadrosu|aday|rapor)|engellilik|% ?40 (?:ve uzeri|oraninda)', fold(work)):
+            return
         city = re.split(r'İş Yerinde|Hibrit|Uzaktan|Tam zamanlı|Ort\.', city)[0].strip() or 'Bursa'
-    if (not end and source != 'Kariyer.net') or len(work) < 45:
+    if (not end and source not in ('Kariyer.net', 'İşler Burada')) or len(work) < 45:
         raise ValueError('Missing detail fields')
     if end and end < NOW:
         return
@@ -121,10 +171,14 @@ def detail(url, source, labels):
         return
     if not CENTRE.search(fold(city)):
         flags.append('İlçeyi kontrol et')
+    if source == 'İşler Burada':
+        flags.append('Son tarihi İŞKUR’dan doğrula')
     if end:
         extra.insert(0, 'Son başvuru ' + end.strftime('%d.%m.%Y'))
     info = ' · '.join(extra + flags + [source])
     caption = city[:48] + ' | ' + title
+    if 'zirve' in fold(work):
+        info = info.replace('Program bilgisi istenebilir', 'Zirve programı şartına bak')
     if firm:
         caption += ' — ' + firm[:85]
     rank = 2 if 'Başlangıç düzeyine açık' in flags else 1

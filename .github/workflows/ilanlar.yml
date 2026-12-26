@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/ilanlar.yml', 'private_jobs.py', 'job_common.py', 'job_rules.py', 'test_job_feeds.py']
+    paths: ['.github/workflows/ilanlar.yml', 'private_jobs.py', 'test_private_jobs.py', 'job_common.py', 'job_rules.py', 'test_job_feeds.py']
   schedule:
     - cron: '26 */6 * * *'
 permissions:
@@ -22,7 +22,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/jobs"
           "$RUNNER_TEMP/jobs/bin/pip" install 'lxml>=5.3,<7'
       - name: Filtreleri test et
-        run: '"$RUNNER_TEMP/jobs/bin/python" -m unittest -v test_job_feeds'
+        run: '"$RUNNER_TEMP/jobs/bin/python" -m unittest -v test_job_feeds test_private_jobs'
       - name: Kaynakları tara
         run: '"$RUNNER_TEMP/jobs/bin/python" private_jobs.py'
       - name: Akışları yayımla
