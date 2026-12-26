@@ -1,0 +1,15 @@
+name: İş ilanı kaynaklarını denetle
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/ilanlar.yml', 'check_job_sources.py']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 -m venv "$RUNNER_TEMP/check" && "$RUNNER_TEMP/check/bin/pip" install 'lxml>=5.3,<7'
+      - run: "$RUNNER_TEMP/check/bin/python check_job_sources.py"
