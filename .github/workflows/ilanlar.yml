@@ -1,15 +1,40 @@
-name: İş ilanı kaynaklarını denetle
+name: Bursa ve uzaktan çalışma ilanları
 on:
   workflow_dispatch:
   push:
-    paths: ['.github/workflows/ilanlar.yml', 'check_job_sources.py']
+    branches: [main]
+    paths: ['.github/workflows/ilanlar.yml', 'private_jobs.py', 'job_common.py', 'job_rules.py', 'test_job_feeds.py']
+  schedule:
+    - cron: '26 */6 * * *'
 permissions:
-  contents: read
+  contents: write
+concurrency: bursa-is-ilanlari
 jobs:
-  check:
+  filter:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
+    env:
+      OMP_THREAD_LIMIT: '1'
     steps:
       - uses: actions/checkout@v5
-      - run: python3 -m venv "$RUNNER_TEMP/check" && "$RUNNER_TEMP/check/bin/pip" install 'lxml>=5.3,<7'
-      - run: "$RUNNER_TEMP/check/bin/python check_job_sources.py"
+      - name: Bağımlılıklar
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jobs"
+          "$RUNNER_TEMP/jobs/bin/pip" install 'lxml>=5.3,<7'
+      - name: Filtreleri test et
+        run: '"$RUNNER_TEMP/jobs/bin/python" -m unittest -v test_job_feeds'
+      - name: Kaynakları tara
+        run: '"$RUNNER_TEMP/jobs/bin/python" private_jobs.py'
+      - name: Akışları yayımla
+        run: |
+          git add ozel-sektor.xml
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Bursa ve uzaktan iş akışını güncelle'
+          for attempt in 1 2 3; do
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            if git push; then exit 0; fi
+            sleep 4
+          done
+          exit 1
