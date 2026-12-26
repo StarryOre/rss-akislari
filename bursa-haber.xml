@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel><title>Bursa | Yerel Haberler</title><link>https://github.com/StarryOre/rss-akislari</link><description>Bursa | Yerel Haberler | Bağımsız RSS</description><language>tr-TR</language><item>
+  <channel><title>Bursa | Yerel Haberler</title><link>https://github.com/StarryOre/rss-akislari</link><description>Bursa | Yerel Haberler | Bağımsız RSS</description><language>tr-TR</language><status:failure xmlns:status="https://github.com/StarryOre/rss-akislari/ns/status" domain="bursadabugun.com" count="1"/><item>
       <title>Bursa Hakimiyet — Bursa İnegöl'de 3 mahalleye acil uyarı! Barajdan su salımı başladı</title>
       <link>https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-3-mahalleye-acil-uyari-barajdan-su-salimi-basladi-1781969</link>
       <guid isPermaLink="true">https://www.bursahakimiyet.com.tr/bursa/bursa-inegol-de-3-mahalleye-acil-uyari-barajdan-su-salimi-basladi-1781969</guid>
