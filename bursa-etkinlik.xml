@@ -6,6 +6,14 @@
     <language>tr-TR</language>
     <description>Bursa | Etkinlikler | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
     <item>
+      <title>Biletinial — DORIAN GRAY'İN PORTRESİ</title>
+      <link>https://biletinial.com/tr-tr/tiyatro/dorian-grayin-portresi-bursa-dt</link>
+      <guid isPermaLink="false">354225073b2eb86f180c83033fc1996c60ba31d12ea52769534e7420db065059</guid>
+      <pubDate>Sun, 27 Dec 2026 01:21:05 +0300</pubDate>
+      <category>Biletinial</category>
+      <description>5 – 9 Ocak 2027 arası · Ahmet Vefik Paşa Bursa Devlet Tiyatrosu · Tiyatro</description>
+    </item>
+    <item>
       <title>Biletinial — Nilüfer Belediyespor EKER Sezonluk Bilet Satışı 2026-2027</title>
       <link>https://biletinial.com/tr-tr/spor/nilufer-belediyespor-eker-sezonluk-bilet-satisi-2026-2027-sezonu</link>
       <guid isPermaLink="false">0cdb64b3f71222cf045b3350070f79d63d2109ef604e7fb1bf1b4216164166f3</guid>
@@ -151,17 +159,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Visit Bursa — “Sosyoloji Konuşmaları” devam ediyor!</title>
-      <link>https://www.bursa.bel.tr/etkinlik/sosyoloji-konusmalari-devam-ediyor</link>
-      <guid isPermaLink="false">16770def4b571b5e16f9de7916af45494e35497d79fb3138ba359257884c0b20</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>26.12.2026 16:00 · Tayyare Kültür Merkezi</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Visit Bursa — “Sosyoloji Konuşmaları” devam ediyor!" link="https://www.bursa.bel.tr/etkinlik/sosyoloji-konusmalari-devam-ediyor" guid="0f6a480458fc3c9cfc6bb24eca83b5c5ff021ebca17dcdda2c952b6084d31cf3" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Visit Bursa">26.12.2026 16:00 · Tayyare Kültür Merkezi</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Nilüfer Belediyesi — Nilüfer Yeni Yıl Festivali</title>
       <link>https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliPEJKM</link>
       <guid isPermaLink="false">19ceb156de4791249365f41b30b1434d6a7278d581274cad1713f523bd2657de</guid>
@@ -187,14 +184,6 @@
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Biletino</category>
       <description>23.01.2027 · Nilüfer, Bursa</description>
-    </item>
-    <item>
-      <title>Osmangazi Belediyesi — Osmangazi belediyesi turk halk muzigi toplulugu yeni yila merhaba konseri</title>
-      <link>https://www.osmangazi.bel.tr/etkinlik/osmangazi-belediyesi-turk-halk-muzigi-toplulugu-yeni-yila-merhaba-konseri-2026-12-24-1</link>
-      <guid isPermaLink="false">369704232d7488767f106ff14509d15c25fee6f14c72fcd4259c0a71fa612ded</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Osmangazi Belediyesi</category>
-      <description>26.12.2026</description>
     </item>
     <item>
       <title>Yıldırım Belediyesi — Bizim Sirk – Çocuk Tiyatrosu</title>
@@ -257,17 +246,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Yıldırım Belediyesi — Bursa’nın Fethi</title>
-      <link>https://www.yildirim.bel.tr/etkinlik/bursanin-fethi.html</link>
-      <guid isPermaLink="false">6014f4d4a5d47f14767a1c41630fb5c521f1a931ef2bffc5edecdf2c9c6ea1ae</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Yıldırım Belediyesi</category>
-      <description>26.12.2026 19:00 · Barış Manço Kültür Merkezi</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Yıldırım Belediyesi — Bursa’nın Fethi" link="https://www.yildirim.bel.tr/etkinlik/bursanin-fethi.html" guid="d5b6bf8b8d11093823d59e76c52639272366eda1a6c0234beda7d8af14871206" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Yıldırım Belediyesi">26.12.2026 19:00 · Barış Manço Kültür Merkezi</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Bilet Takvimi — Onur Özdemir - Sakin Tribute</title>
       <link>https://bilettakvimi.com/bursa/onur-ozdemir-sakin-tribute-29-ocak-2027</link>
       <guid isPermaLink="false">619479b58355b664627258c941d4402fc4f5372b9e856ccbb2cb8a89d01a4f60</guid>
@@ -276,17 +254,6 @@
       <description>29.01.2027 22:00 · HOLLY STONE PERFORMANCE HALL BURSA</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Onur Özdemir - Sakin Tribute" link="https://bilettakvimi.com/bursa/onur-ozdemir-sakin-tribute-29-ocak-2027" guid="e3e60d9fee8c3a75dae9f2b0ff996515aac52fa23018ad50d5995d2dfca2c131" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">29.01.2027 22:00 · HOLLY STONE PERFORMANCE HALL BURSA</event:listing>
-      </event:sources>
-    </item>
-    <item>
-      <title>Bilet Takvimi — Glitter Party</title>
-      <link>https://bilettakvimi.com/bursa/glitter-party-26-aralik-2026</link>
-      <guid isPermaLink="false">6ab2bc5e2cb222dcca542456a38f400b78d3e98df3ce0a54bda4459026d99ed7</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>26.12.2026 23:30 · DELİ SAHNE BURSA</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Glitter Party" link="https://bilettakvimi.com/bursa/glitter-party-26-aralik-2026" guid="c86af3bc955ab22d6391abb7375f48e86aa0b1b77131eff9bc2023271b5897c2" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">26.12.2026 23:30 · DELİ SAHNE BURSA</event:listing>
       </event:sources>
     </item>
     <item>
@@ -331,17 +298,6 @@
       <description>24.01.2027 21:30 · HOLLY STONE PERFORMANCE HALL BURSA</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Şehinşah" link="https://bilettakvimi.com/bursa/sehinsah-24-ocak-2027-bursa" guid="2e766e110bb8bf9f4d899d28a02ceb963f5842b3d9333e53347f897a42d66c8b" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">24.01.2027 21:30 · HOLLY STONE PERFORMANCE HALL BURSA</event:listing>
-      </event:sources>
-    </item>
-    <item>
-      <title>Bilet Takvimi — ANAF XMAS TOUR</title>
-      <link>https://bilettakvimi.com/bursa/anaf-xmas-tour-26-aralik-2026</link>
-      <guid isPermaLink="false">7260bc7a849d04e64e839b1d2b60025bfa60bd0d467aaa80aac0918799c61495</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>26.12.2026 19:00 · HOLLY STONE PERFORMANCE HALL BURSA</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — ANAF XMAS TOUR" link="https://bilettakvimi.com/bursa/anaf-xmas-tour-26-aralik-2026" guid="731d2f51919057a2b4f020884cd852205f5e2e2322b3486cc3b813e65042653f" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">26.12.2026 19:00 · HOLLY STONE PERFORMANCE HALL BURSA</event:listing>
       </event:sources>
     </item>
     <item>
@@ -461,17 +417,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Bilet Takvimi — Redd</title>
-      <link>https://bilettakvimi.com/bursa/redd-26-aralik-2026</link>
-      <guid isPermaLink="false">c4dad499ad6e73e5cdade12f88b6d45df27367a77b132cb5692b461ff2dc120a</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>26.12.2026 21:00 · BURSA HAYAL KAHVESİ</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Redd" link="https://bilettakvimi.com/bursa/redd-26-aralik-2026" guid="898112b01079a3aa1b1ed7d77b3de17710bb5bf79bc30303061729dcb258768f" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">26.12.2026 21:00 · BURSA HAYAL KAHVESİ</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Bilet Takvimi — Doksanlar Diskosu</title>
       <link>https://bilettakvimi.com/bursa/doksanlar-diskosu-09-ocak-2027</link>
       <guid isPermaLink="false">d81761ce46d582ebaad572bbaf13f3c0b95885c9661894ee5ceb371621ac35e9</guid>
@@ -499,14 +444,6 @@
       <description>29.12.2026 19:00</description>
     </item>
     <item>
-      <title>Nilüfer Belediyesi — Nilüfer Yeni Yıl Festivali</title>
-      <link>https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliOUS3V</link>
-      <guid isPermaLink="false">eb3c738b7b45ac3ad32e2b653c0142d04c8f625216d17154ea25ae869ba38e28</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Nilüfer Belediyesi</category>
-      <description>26.12.2026 14:00</description>
-    </item>
-    <item>
       <title>Bursa Büyükşehir — “Hayat, Edebiyat ve Düşünce Buluşmaları: İnsana Dair”</title>
       <link>https://www.bursa.bel.tr/etkinlik/hayat-edebiyat-ve-dusunce-bulusmalari-insana-dair</link>
       <guid isPermaLink="false">f4a16b2965f0443b622eeca814de157b30402d335e93c5cb941b450e1133c3d3</guid>
@@ -526,17 +463,6 @@
       <description>29.01.2027 20:30 · BURSA PODYUM SANAT MAHAL</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Özge Arslan Trio" link="https://bilettakvimi.com/bursa/ozge-arslan-trio-29-ocak-2027" guid="f06166a6ddece71a6bab91203f3bacf34a0e6178feee9a1b8f0dddf90544d5e2" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">29.01.2027 20:30 · BURSA PODYUM SANAT MAHAL</event:listing>
-      </event:sources>
-    </item>
-    <item>
-      <title>Yıldırım Belediyesi — Bursa Surlarında Bir Cevelan</title>
-      <link>https://www.yildirim.bel.tr/etkinlik/bursa-surlarinda-bir-cevelan.html</link>
-      <guid isPermaLink="false">fd70831e187daf63b5538c76c89463dd610ff50bafd67f79cce1a4deed134621</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Yıldırım Belediyesi</category>
-      <description>26.12.2026 17:00 · Alev Alatlı Şehir Düşünce ve Sanat Merkezi</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Yıldırım Belediyesi — Bursa Surlarında Bir Cevelan" link="https://www.yildirim.bel.tr/etkinlik/bursa-surlarinda-bir-cevelan.html" guid="728431b77d7142fca224c46279254cb60fc88dfb3569904cbf73899f5d91eae5" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Yıldırım Belediyesi">26.12.2026 17:00 · Alev Alatlı Şehir Düşünce ve Sanat Merkezi</event:listing>
       </event:sources>
     </item>
     <item>
@@ -898,17 +824,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Biletinial — Hastalık Hastası</title>
-      <link>https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-aspera</link>
-      <guid isPermaLink="false">7bf98b36a534decd9b6c1e76100e743f2c5d64dc1ae9b2d5bda49c9b78b8a5bb</guid>
-      <pubDate>Tue, 22 Dec 2026 00:16:48 +0300</pubDate>
-      <category>Biletinial</category>
-      <description>26 Aralık · Bursa Aspera Sahne · Tiyatro</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Hastalık Hastası" link="https://biletinial.com/tr-tr/tiyatro/hastalik-hastasi-aspera" guid="21d15f4ed252fdfed5b5a7cf3f27bb3ffb2e274e22ded5366aab3f91632ee899" pubDate="Tue, 22 Dec 2026 00:16:48 +0300" category="Biletinial">26 Aralık · Bursa Aspera Sahne · Tiyatro</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Visit Bursa — Ulu Bozkırın Ruhu: Kazakistan Güzel Sanatlarının Şaheserleri</title>
       <link>https://www.bursa.bel.tr/etkinlik/ulu-bozkirin-ruhu-kazakistan-guzel-sanatlarinin-saheserleri</link>
       <guid isPermaLink="false">a4884547cc0dfcc435cb0b4a33659c1816407a5db3615ff35439e79fa8cd9d9d</guid>
@@ -1000,7 +915,7 @@
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:06 +0300</pubDate>
       <category>Biletinial</category>
-      <description>26 – 31 Aralık arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>27 – 31 Aralık arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Bubilet — Fazıl Say: 2027 Beethoven Yılı Konserleri</title>
@@ -1188,14 +1103,6 @@
       <description>10.12.2026 – 30.12.2026 · Muradiye El Yazmaları Müzesi</description>
     </item>
     <item>
-      <title>Bursa Büyükşehir — Ebeveyn &amp; Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?</title>
-      <link>https://www.bursa.bel.tr/etkinlik/ebeveyn-cocuk-etkinligi-bir-kitaba-nasil-varilir</link>
-      <guid isPermaLink="false">c22013cf9dfe74ee391e960d32c82daf19bf201b2347a65ce5cea54572c2ab72</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Bursa Büyükşehir</category>
-      <description>26.12.2026 10:30 · Bursa Şehir Kütüphanesi</description>
-    </item>
-    <item>
       <title>Visit Bursa — Fatma Özbey Güven ile “P4C: Çocuklar İçin Felsefe” Atölyesi!</title>
       <link>https://www.bursa.bel.tr/etkinlik/fatma-ozbey-guven-ile-p4c-cocuklar-icin-felsefe-atolyesi</link>
       <guid isPermaLink="false">aa5c452c62ce1cdca2fb56037ece4c39cdb27762a73367c8bfabbf0dfb5c6df2</guid>
@@ -1217,7 +1124,7 @@
       <guid isPermaLink="false">6ae3b0130c5d0ebd2c803b98d6e25dba7d0e46e4eca0aff974032e15d99fb845</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>26 – 31 Aralık arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>27 – 31 Aralık arası · Cinetech Zafer Plaza · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Açlık Oyunları: Hasatta Gündoğumu</title>
@@ -1225,7 +1132,7 @@
       <guid isPermaLink="false">2f6fb7c495320ddeee22b9d7e32c69623860272810da6c23024ab8186f6d265b</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>26 – 31 Aralık arası · Cinetech Korupark Sinema · Sinema</description>
+      <description>27 – 31 Aralık arası · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Dune: Çöl Gezegeni Bölüm Üç</title>
@@ -1233,7 +1140,7 @@
       <guid isPermaLink="false">ecf1857d966c7a973988fa4e8a5c02724cb0c6b0ca06da61ab25ad6e461db1e8</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>26 – 31 Aralık arası · Cinetech Korupark Sinema · Sinema</description>
+      <description>27 – 31 Aralık arası · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Ali Congun - Adliye Çayı Stand Up</title>
@@ -1409,7 +1316,7 @@
       <guid isPermaLink="false">0de372d993bbbcce3978fd0c700b0e5b45c4f05eeba80f5c983e2abf4224adec</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>26 – 31 Aralık arası · Bursa Kent Meydanı Avşar · Sinema</description>
+      <description>27 – 31 Aralık arası · Karacabey Cinekaraca · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Timecraft Çocuk Tiyatro Oyunu</title>
