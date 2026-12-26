@@ -37,7 +37,7 @@ def listings(page, spec):
             continue
         seen = True
         labels = [s for s in parts(a) if fold(s) not in ('sponsorlu ilan', 'yeni', 'acil', 'one cikan ilan')]
-        if source == 'Kariyer.net' and 'accessible' in labels:
+        if source == 'Kariyer.net' and any('accessible' == fold(s) for s in labels):
             continue
         if source == 'İşler Burada' and re.search(r'ehliyet|vardiyali|engelli', fold(' '.join(labels))):
             continue
@@ -109,8 +109,8 @@ def district_listing(doc, rows, raw, labels):
         return
     # Include employer restrictions as stated. Never copy contacts or street addresses.
     flags = []
-    if re.search(r'yalniz (?:kadin|erkek)', fold(info)):
-        flags.append('Özel başvuru koşuluna bak')
+    if re.search(r'cinsiyet\s*:?\s*yalniz (?:kadin|erkek)', fold(info)):
+        return
     age = re.search(r'Yaş\s*(\d{2})\s*[–-]\s*(\d{2})', info)
     if age:
         flags.append('Yaş aralığı ' + age[1] + '–' + age[2])
@@ -169,6 +169,12 @@ def detail(url, source, labels):
     flags = private_flags(title, city, work)
     if flags is None:
         return
+    if re.search(r'\b(?:almanca|fransizca|italyanca|rusca|farsca|ispanyolca|arapca|hollandaca|flemenkce|bulgarca|lehce|yunanca)\b', fold(title)):
+        return
+    if re.search(r'(?:en az|minimum) (?:1|bir) yil.{0,20}(?:deneyim|tecrube)', fold(work)) and 'tercihen' not in fold(work):
+        return
+    if re.search(r'az da olsa deneyim|tecrubeli olmasi|deneyimli olmasi|deneyimi olan|deneyim sarttir', fold(work)):
+        flags = ['Alan deneyimi isteniyor'] + [f for f in flags if not f.startswith('Deneyim koşulunu')]
     if not CENTRE.search(fold(city)):
         flags.append('İlçeyi kontrol et')
     if source == 'İşler Burada':

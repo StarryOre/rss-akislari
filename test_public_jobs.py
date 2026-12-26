@@ -17,6 +17,7 @@ class PublicTests(unittest.TestCase):
         self.assertTrue(alternative('Büro işçisi', local=True))
         self.assertFalse(alternative('Büro personeli KPSS P3 75', local=True))
         self.assertFalse(alternative('KPSS’siz büro personeli vardiyalı'))
+        self.assertFalse(alternative('KPSS’siz insan kaynakları müdürü alacak'))
         self.assertFalse(alternative('Temizlik görevlisi', local=True))
         self.assertFalse(alternative('KPSS’siz büro personeli B sınıfı ehliyet'))
 

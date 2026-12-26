@@ -18,7 +18,8 @@ class PrivateListingTests(unittest.TestCase):
         p = parse(page)
         self.assertIn('08:30', p.info)
         self.assertIn('Başlangıç düzeyine açık', p.info)
-        for bad in [page.replace(', Yıldırım', ''), page + ' Başvuru kapandı', page + ' Ehliyet şartı']:
+        for bad in [page.replace(', Yıldırım', ''), page + ' Başvuru kapandı', page + ' Ehliyet şartı', page + ' Cinsiyet Yalnız kadın',
+                    page.replace('Ön Muhasebeci', 'Almanca Bilen Müşteri Hizmetleri Temsilcisi')]:
             self.assertIsNone(parse(bad))
 
     def test_icon(self):

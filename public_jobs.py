@@ -47,6 +47,8 @@ def pdf_text(raw, local):
     text = subprocess.run(['pdftotext', '-layout', '-', '-'], input=raw, capture_output=True,
                           timeout=13, check=True).stdout.decode('utf8', 'replace')
     short = len(fold(text)) < 380
+    if not local and re.search(r'(?:ogretim (?:elemani|uyesi)|akademik personel|arastirma gorevlisi)', fold(text[:360])):
+        return text
     if not short and not (local and len(fold(text)) < 650):
         return text
     with TemporaryDirectory() as folder:
@@ -68,6 +70,8 @@ def parse_end(s):
 
 def alternative(s, local=False):
     t = fold(s)
+    if re.search(r'\b(?:insan kaynaklari|idari isler|buro|ofis|muhasebe)\s+(?:mudur|yonetici|sef|direktor|amir)', t):
+        return False
     if not OFFICE.search(t) or (not local and not FREE.search(t)):
         return False
     if not FREE.search(t) and re.search(r'kpss|kamu personeli secme|p\s*9[34]\b', t):
@@ -146,7 +150,13 @@ def extract(item):
         return
     if local and re.search(r'itfaiye|zabita|sofor|temizlik', fold(title)):
         return
-    raw = get(link)
+    try:
+        raw = get(link)
+    except subprocess.CalledProcessError as error:
+        # Do not retry HTTP access denials. Retry only a transient transport failure.
+        if error.returncode not in (6, 7, 18, 28, 52, 56):
+            raise
+        raw = get(link)
     if raw.startswith(b'%PDF'):
         text = pdf_text(raw, local)
     else:
@@ -182,7 +192,7 @@ def extra_jobs():
             txt = ' '.join(rows)
             m = re.search(r'son basvuru\s*:?\s*(\d\d\.\d\d\.20\d\d)', fold(txt))
             end = deadline(m[1]) if m else None
-            if not end or end.date() <= NOW.date():
+            if not end or end.date() < NOW.date():
                 continue
             body = txt.split('İlan Özeti')[-1].split('Benzer İlanlar')[0]
             if not alternative(caption + ' ' + body):
@@ -191,8 +201,13 @@ def extra_jobs():
                      a.get('href').startswith('https://www.iskur.gov.tr/medya/')]
             if not links:
                 continue
+            if end.date() == NOW.date():
+                cutoff = parse_end(body)
+                if not cutoff or cutoff < NOW or (cutoff.hour, cutoff.minute) == (23, 59):
+                    continue
+                end = cutoff
             results.append(Post(links[0], caption,
-                                'Son başvuru ' + end.strftime('%d.%m.%Y') +
+                                'Son başvuru ' + end.strftime('%d.%m.%Y' if end.hour == 23 and end.minute == 59 else '%d.%m.%Y %H.%M') +
                                 ' · Kamukuşu özetine göre KPSS şartı yok. İl, ikamet ve başvuru saatini İŞKUR belgesinden doğrula.',
                                 'İŞKUR / diğer iller'))
         except READ_ERRORS:
@@ -210,7 +225,10 @@ def build():
         try:
             return extract(item)
         except READ_ERRORS as exc:
-            return 'error', (item.findtext('link'), item.findtext('category'), type(exc).__name__)
+            reason = type(exc).__name__
+            if isinstance(exc, subprocess.CalledProcessError):
+                reason = f'{exc.cmd[0]} {exc.returncode}'
+            return 'error', (item.findtext('link'), item.findtext('category'), reason)
 
     with ThreadPoolExecutor(4) as pool:
         for result in pool.map(safe, items):
