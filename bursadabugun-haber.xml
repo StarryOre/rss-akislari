@@ -1,19 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel>
-    <title>Bursada Bugün | Bursa Haberleri</title>
-    <link>https://www.bursadabugun.com/</link>
-    <description>Bursada Bugün | Bursa Haberleri | Bağımsız RSS</description>
-    <language>tr-TR</language>
-    <item>
-      <title>Bursada Bugün — Bulgaristan İçişleri Bakanı Bursa'da açıkladı: "Türk kökenli polisleri göreve aldım!"</title>
-      <link>https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-acikladi-turk-kokenli-polisleri-goreve-aldim-1974975.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-acikladi-turk-kokenli-polisleri-goreve-aldim-1974975.html</guid>
-      <pubDate>Sat, 26 Dec 2026 21:29:42 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
+  <channel><title>Bursada Bugün | Bursa Haberleri</title><link>https://www.bursadabugun.com/</link><description>Bursada Bugün | Bursa Haberleri | Bağımsız RSS</description><language>tr-TR</language><item><title>Bursada Bugün — Bursa'da hava ters köşe yapıyor: Yılın son gününe dikkat!</title><link>https://www.bursadabugun.com/haber/bursa-da-hava-ters-kose-yapiyor-yilin-son-gunune-dikkat-1975005.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-hava-ters-kose-yapiyor-yilin-son-gunune-dikkat-1975005.html</guid><pubDate>Sun, 27 Dec 2026 01:25:35 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da gece yarısı dehşeti yaşadı! Aracıyla dereye uçtu</title><link>https://www.bursadabugun.com/haber/bursa-da-gece-yarisi-dehseti-yasadi-araciyla-dereye-uctu-1975001.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-gece-yarisi-dehseti-yasadi-araciyla-dereye-uctu-1975001.html</guid><pubDate>Sun, 27 Dec 2026 01:02:04 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bulgaristan Parlamentosu'ndan Bursa'ya özel mesaj! "İki ülke arasında doğal bir köprü"</title><link>https://www.bursadabugun.com/haber/bulgaristan-parlamentosu-ndan-bursa-ya-ozel-mesaj-iki-ulke-arasinda-dogal-bir-kopru-1974999.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bulgaristan-parlamentosu-ndan-bursa-ya-ozel-mesaj-iki-ulke-arasinda-dogal-bir-kopru-1974999.html</guid><pubDate>Sun, 27 Dec 2026 00:26:43 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bulgaristan İçişleri Bakanı Bursada Bugün'e konuştu! Oturum müjdesini verdi...</title><link>https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursada-bugun-e-konustu-oturum-mujdesini-verdi-1974997.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursada-bugun-e-konustu-oturum-mujdesini-verdi-1974997.html</guid><pubDate>Sun, 27 Dec 2026 00:00:18 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bulgaristan İçişleri Bakanı Bursa'da açıkladı: "Türk kökenli polisleri göreve aldım!"</title><link>https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-acikladi-turk-kokenli-polisleri-goreve-aldim-1974975.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-acikladi-turk-kokenli-polisleri-goreve-aldim-1974975.html</guid><pubDate>Sat, 26 Dec 2026 21:29:42 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
       <title>Bursada Bugün — Bulgaristan İçişleri Bakanı Bursa'da!</title>
       <link>https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-1974969.html</link>
       <guid isPermaLink="true">https://www.bursadabugun.com/haber/bulgaristan-icisleri-bakani-bursa-da-1974969.html</guid>
@@ -21,119 +8,7 @@
       <category>Bursada Bugün</category>
       <description>Bursada Bugün · Bursa</description>
     </item>
-    <item>
-      <title>Bursada Bugün — Gemlik'te Semerciler Yokuşu ışıl ışıl oldu</title>
-      <link>https://www.bursadabugun.com/haber/gemlik-te-semerciler-yokusu-isil-isil-oldu-1974966.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/gemlik-te-semerciler-yokusu-isil-isil-oldu-1974966.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:57:26 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Dedesi bina bıraktı, torunu umut! Bursa'da örnek hareket</title>
-      <link>https://www.bursadabugun.com/haber/dedesi-bina-birakti-torunu-umut-bursa-da-ornek-hareket-1974962.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/dedesi-bina-birakti-torunu-umut-bursa-da-ornek-hareket-1974962.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:29:56 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Orhangazi'de iptal edilen mahalle seçimi için yeni tari...</title>
-      <link>https://www.bursadabugun.com/haber/orhangazi-de-iptal-edilen-mahalle-secimi-icin-yeni-tarih-belli-oldu-1974959.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/orhangazi-de-iptal-edilen-mahalle-secimi-icin-yeni-tarih-belli-oldu-1974959.html</guid>
-      <pubDate>Sat, 26 Dec 2026 19:21:34 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da araç alev aldı!</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-arac-alev-aldi-1974949.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-arac-alev-aldi-1974949.html</guid>
-      <pubDate>Sat, 26 Dec 2026 18:09:12 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da yıkılan Carrefour'dan arta kalan malzemeler sa...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-yikilan-carrefour-dan-arta-kalan-malzemeler-satista-1974948.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-yikilan-carrefour-dan-arta-kalan-malzemeler-satista-1974948.html</guid>
-      <pubDate>Sat, 26 Dec 2026 18:04:09 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'dan Çinli otomobiller için kocaman soru işareti! ...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-dan-cinli-otomobiller-icin-kocaman-soru-isareti-kapsam-disi-kaldi-1974945.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-cinli-otomobiller-icin-kocaman-soru-isareti-kapsam-disi-kaldi-1974945.html</guid>
-      <pubDate>Sat, 26 Dec 2026 17:28:37 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da minibüs şoförüne dehşeti yaşattı! Kapıyı açıp ...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-minibus-soforune-dehseti-yasatti-kapiyi-acip-zorla-indirmek-istedi-1974937.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-minibus-soforune-dehseti-yasatti-kapiyi-acip-zorla-indirmek-istedi-1974937.html</guid>
-      <pubDate>Sat, 26 Dec 2026 16:56:16 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'dan Fransa'ya tepki! "Yazılım sorununa çözüm bula...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-dan-fransa-ya-tepki-yazilim-sorununa-cozum-bulamadilar-1974934.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-fransa-ya-tepki-yazilim-sorununa-cozum-bulamadilar-1974934.html</guid>
-      <pubDate>Sat, 26 Dec 2026 16:42:00 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Uludağ'daki Kurtarma Çalışmalarına Osmangazi'den Hızlı ...</title>
-      <link>https://www.bursadabugun.com/haber/uludag-daki-kurtarma-calismalarina-osmangazi-den-hizli-destek-1974933.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-daki-kurtarma-calismalarina-osmangazi-den-hizli-destek-1974933.html</guid>
-      <pubDate>Sat, 26 Dec 2026 16:39:23 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da pes dedirten kargo skandalı! Evde olduğu halde...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-pes-dedirten-kargo-skandali-evde-oldugu-halde-siparisi-iade-edildi-1974932.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-pes-dedirten-kargo-skandali-evde-oldugu-halde-siparisi-iade-edildi-1974932.html</guid>
-      <pubDate>Sat, 26 Dec 2026 16:38:48 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Uludağ'da İlginç Manzara: Kurtarma Çalışması Sürerken K...</title>
-      <link>https://www.bursadabugun.com/haber/uludag-da-ilginc-manzara-kurtarma-calismasi-surerken-kayak-yaptilar-1974927.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-da-ilginc-manzara-kurtarma-calismasi-surerken-kayak-yaptilar-1974927.html</guid>
-      <pubDate>Sat, 26 Dec 2026 15:52:39 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Avrupa'ya "Made with Europe" çağrısı: Bursa'sız sanayi ...</title>
-      <link>https://www.bursadabugun.com/haber/avrupa-ya-made-with-europe-cagrisi-bursa-siz-sanayi-olmaz-1974926.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/avrupa-ya-made-with-europe-cagrisi-bursa-siz-sanayi-olmaz-1974926.html</guid>
-      <pubDate>Sat, 26 Dec 2026 15:43:30 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — AK Parti Bursa'da 68. İl Danışma Meclisi ve Kadın Kolla...</title>
-      <link>https://www.bursadabugun.com/haber/ak-parti-bursa-da-68-il-danisma-meclisi-ve-kadin-kollari-bulusmasi-gerceklestirildi-1974921.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/ak-parti-bursa-da-68-il-danisma-meclisi-ve-kadin-kollari-bulusmasi-gerceklestirildi-1974921.html</guid>
-      <pubDate>Sat, 26 Dec 2026 15:35:27 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — 2026 Bursa'da Levrek Fiyatı: Levrek Pazarda Ne Kadar, K...</title>
-      <link>https://www.bursadabugun.com/haber/2026-bursa-da-levrek-fiyati-levrek-pazarda-ne-kadar-kilosu-kac-tl-1974913.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/2026-bursa-da-levrek-fiyati-levrek-pazarda-ne-kadar-kilosu-kac-tl-1974913.html</guid>
-      <pubDate>Sat, 26 Dec 2026 15:12:33 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
+    <item><title>Bursada Bugün — Gemlik'te Semerciler Yokuşu ışıl ışıl oldu</title><link>https://www.bursadabugun.com/haber/gemlik-te-semerciler-yokusu-isil-isil-oldu-1974966.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/gemlik-te-semerciler-yokusu-isil-isil-oldu-1974966.html</guid><pubDate>Sat, 26 Dec 2026 19:57:26 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Dedesi bina bıraktı, torunu umut! Bursa'da örnek hareket</title><link>https://www.bursadabugun.com/haber/dedesi-bina-birakti-torunu-umut-bursa-da-ornek-hareket-1974962.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/dedesi-bina-birakti-torunu-umut-bursa-da-ornek-hareket-1974962.html</guid><pubDate>Sat, 26 Dec 2026 19:29:56 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa tarımında yeni dönem! Sektör temsilcileri bir ara...</title><link>https://www.bursadabugun.com/haber/bursa-tariminda-yeni-donem-sektor-temsilcileri-bir-araya-geldi-1974960.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-tariminda-yeni-donem-sektor-temsilcileri-bir-araya-geldi-1974960.html</guid><pubDate>Sat, 26 Dec 2026 19:23:07 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Orhangazi'de iptal edilen mahalle seçimi için yeni tari...</title><link>https://www.bursadabugun.com/haber/orhangazi-de-iptal-edilen-mahalle-secimi-icin-yeni-tarih-belli-oldu-1974959.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/orhangazi-de-iptal-edilen-mahalle-secimi-icin-yeni-tarih-belli-oldu-1974959.html</guid><pubDate>Sat, 26 Dec 2026 19:21:34 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da araç alev aldı!</title><link>https://www.bursadabugun.com/haber/bursa-da-arac-alev-aldi-1974949.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-arac-alev-aldi-1974949.html</guid><pubDate>Sat, 26 Dec 2026 18:09:12 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da yıkılan Carrefour'dan arta kalan malzemeler sa...</title><link>https://www.bursadabugun.com/haber/bursa-da-yikilan-carrefour-dan-arta-kalan-malzemeler-satista-1974948.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-yikilan-carrefour-dan-arta-kalan-malzemeler-satista-1974948.html</guid><pubDate>Sat, 26 Dec 2026 18:04:09 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'dan Çinli otomobiller için kocaman soru işareti! ...</title><link>https://www.bursadabugun.com/haber/bursa-dan-cinli-otomobiller-icin-kocaman-soru-isareti-kapsam-disi-kaldi-1974945.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-cinli-otomobiller-icin-kocaman-soru-isareti-kapsam-disi-kaldi-1974945.html</guid><pubDate>Sat, 26 Dec 2026 17:28:37 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da minibüs şoförüne dehşeti yaşattı! Kapıyı açıp ...</title><link>https://www.bursadabugun.com/haber/bursa-da-minibus-soforune-dehseti-yasatti-kapiyi-acip-zorla-indirmek-istedi-1974937.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-minibus-soforune-dehseti-yasatti-kapiyi-acip-zorla-indirmek-istedi-1974937.html</guid><pubDate>Sat, 26 Dec 2026 16:56:16 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'dan Fransa'ya tepki! "Yazılım sorununa çözüm bula...</title><link>https://www.bursadabugun.com/haber/bursa-dan-fransa-ya-tepki-yazilim-sorununa-cozum-bulamadilar-1974934.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-dan-fransa-ya-tepki-yazilim-sorununa-cozum-bulamadilar-1974934.html</guid><pubDate>Sat, 26 Dec 2026 16:42:00 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Uludağ'daki Kurtarma Çalışmalarına Osmangazi'den Hızlı ...</title><link>https://www.bursadabugun.com/haber/uludag-daki-kurtarma-calismalarina-osmangazi-den-hizli-destek-1974933.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-daki-kurtarma-calismalarina-osmangazi-den-hizli-destek-1974933.html</guid><pubDate>Sat, 26 Dec 2026 16:39:23 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Bursa'da pes dedirten kargo skandalı! Evde olduğu halde...</title><link>https://www.bursadabugun.com/haber/bursa-da-pes-dedirten-kargo-skandali-evde-oldugu-halde-siparisi-iade-edildi-1974932.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-pes-dedirten-kargo-skandali-evde-oldugu-halde-siparisi-iade-edildi-1974932.html</guid><pubDate>Sat, 26 Dec 2026 16:38:48 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Uludağ'da İlginç Manzara: Kurtarma Çalışması Sürerken K...</title><link>https://www.bursadabugun.com/haber/uludag-da-ilginc-manzara-kurtarma-calismasi-surerken-kayak-yaptilar-1974927.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/uludag-da-ilginc-manzara-kurtarma-calismasi-surerken-kayak-yaptilar-1974927.html</guid><pubDate>Sat, 26 Dec 2026 15:52:39 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — Avrupa'ya "Made with Europe" çağrısı: Bursa'sız sanayi ...</title><link>https://www.bursadabugun.com/haber/avrupa-ya-made-with-europe-cagrisi-bursa-siz-sanayi-olmaz-1974926.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/avrupa-ya-made-with-europe-cagrisi-bursa-siz-sanayi-olmaz-1974926.html</guid><pubDate>Sat, 26 Dec 2026 15:43:30 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — AK Parti Bursa'da 68. İl Danışma Meclisi ve Kadın Kolla...</title><link>https://www.bursadabugun.com/haber/ak-parti-bursa-da-68-il-danisma-meclisi-ve-kadin-kollari-bulusmasi-gerceklestirildi-1974921.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/ak-parti-bursa-da-68-il-danisma-meclisi-ve-kadin-kollari-bulusmasi-gerceklestirildi-1974921.html</guid><pubDate>Sat, 26 Dec 2026 15:35:27 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item><title>Bursada Bugün — 2026 Bursa'da Levrek Fiyatı: Levrek Pazarda Ne Kadar, K...</title><link>https://www.bursadabugun.com/haber/2026-bursa-da-levrek-fiyati-levrek-pazarda-ne-kadar-kilosu-kac-tl-1974913.html</link><guid isPermaLink="true">https://www.bursadabugun.com/haber/2026-bursa-da-levrek-fiyati-levrek-pazarda-ne-kadar-kilosu-kac-tl-1974913.html</guid><pubDate>Sat, 26 Dec 2026 15:12:33 +0300</pubDate><category>Bursada Bugün</category><description>Bursada Bugün · Bursa</description></item><item>
       <title>Bursada Bugün — Bursa'nın bu ilçesine gidecekler aman dikkat! Görüş mes...</title>
       <link>https://www.bursadabugun.com/haber/bursa-nin-bu-ilcesine-gidecekler-aman-dikkat-gorus-mesafesi-yarim-metreye-dustu-1974891.html</link>
       <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-nin-bu-ilcesine-gidecekler-aman-dikkat-gorus-mesafesi-yarim-metreye-dustu-1974891.html</guid>
@@ -765,45 +640,5 @@
       <category>Bursada Bugün</category>
       <description>Bursada Bugün · Bursa</description>
     </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da otobüs kullananlara yol çalışması uyarısı! 6 h...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-otobus-kullananlara-yol-calismasi-uyarisi-6-hat-etkilenecek-1974117.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-otobus-kullananlara-yol-calismasi-uyarisi-6-hat-etkilenecek-1974117.html</guid>
-      <pubDate>Thu, 24 Dec 2026 08:47:54 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da feci kaza! Simitler yola saçıldı, motosiklet s...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-feci-kaza-simitler-yola-sacildi-motosiklet-surucusu-agir-yaralandi-1974111.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-feci-kaza-simitler-yola-sacildi-motosiklet-surucusu-agir-yaralandi-1974111.html</guid>
-      <pubDate>Thu, 24 Dec 2026 08:27:51 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da "Zamansız Nağmeler" konseri düzenlendi</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-zamansiz-nagmeler-konseri-duzenlendi-1974095.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-zamansiz-nagmeler-konseri-duzenlendi-1974095.html</guid>
-      <pubDate>Thu, 24 Dec 2026 01:41:00 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da güneşli günlerin tadını çıkarın! Tahminler bir kez daha değişti...</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-gunesli-gunlerin-tadini-cikarin-tahminler-bir-kez-daha-degisti-1974079.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-gunesli-gunlerin-tadini-cikarin-tahminler-bir-kez-daha-degisti-1974079.html</guid>
-      <pubDate>Wed, 23 Dec 2026 23:22:21 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-    <item>
-      <title>Bursada Bugün — Bursa'da rekor zeytin hasadı fabrikaları kilitledi! Üreticiler saatlerce sıra bekliyor</title>
-      <link>https://www.bursadabugun.com/haber/bursa-da-rekor-zeytin-hasadi-fabrikalari-kilitledi-ureticiler-saatlerce-sira-bekliyor-1974069.html</link>
-      <guid isPermaLink="true">https://www.bursadabugun.com/haber/bursa-da-rekor-zeytin-hasadi-fabrikalari-kilitledi-ureticiler-saatlerce-sira-bekliyor-1974069.html</guid>
-      <pubDate>Wed, 23 Dec 2026 21:47:35 +0300</pubDate>
-      <category>Bursada Bugün</category>
-      <description>Bursada Bugün · Bursa</description>
-    </item>
-  </channel>
+    </channel>
 </rss>
