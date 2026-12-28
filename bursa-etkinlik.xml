@@ -336,17 +336,6 @@
       <description>23.01.2027 · Nilüfer, Bursa</description>
     </item>
     <item>
-      <title>Yıldırım Belediyesi — Bizim Sirk – Çocuk Tiyatrosu</title>
-      <link>https://www.yildirim.bel.tr/etkinlik/bizim-sirk-cocuk-tiyatrosu.html</link>
-      <guid isPermaLink="false">36e3bd1b9ba2a72d9db001780354c4a9eab595f930aaa00d1be893947039ced8</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Yıldırım Belediyesi</category>
-      <description>27.12.2026 14:00 · Adile Naşit Tiyatrosu</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Yıldırım Belediyesi — Bizim Sirk – Çocuk Tiyatrosu" link="https://www.yildirim.bel.tr/etkinlik/bizim-sirk-cocuk-tiyatrosu.html" guid="1ec508deb15a791f216a208bc2b1f7af863a5e2682d2e4a248b2f632617fb968" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Yıldırım Belediyesi">27.12.2026 14:00 · Adile Naşit Tiyatrosu</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Osmangazi Belediyesi — Lgs deneme kulubu (01 - 31 Aralık 2026)</title>
       <link>https://www.osmangazi.bel.tr/etkinlik/lgs-deneme-kulubu-2026-12-08-3</link>
       <guid isPermaLink="false">4137732bd48b6a9ec49754cb011d7f5f6f7d2eb4b3dda8c285631e706e9c7510</guid>
@@ -463,14 +452,14 @@
       </event:sources>
     </item>
     <item>
-      <title>Bilet Takvimi — Happy New Year</title>
+      <title>Bilet Takvimi — Yılbaşı Partisi</title>
       <link>https://bilettakvimi.com/bursa/happy-new-year-31-aralik-2026</link>
       <guid isPermaLink="false">98747341f4a223855ce2897b2bdaf0cc083f1f936cded16f13e92cf14d8ee332</guid>
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Bilet Takvimi</category>
       <description>31.12.2026 22:00 · DELİ SAHNE BURSA</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Happy New Year" link="https://bilettakvimi.com/bursa/happy-new-year-31-aralik-2026" guid="cc0603a832bf1fd265357039a31fc92681aa483339d8358b55f15aeaa546ea4c" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">31.12.2026 22:00 · DELİ SAHNE BURSA</event:listing>
+        <event:listing title="Bilet Takvimi — Yılbaşı Partisi" link="https://bilettakvimi.com/bursa/happy-new-year-31-aralik-2026" guid="cc0603a832bf1fd265357039a31fc92681aa483339d8358b55f15aeaa546ea4c" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">31.12.2026 22:00 · DELİ SAHNE BURSA</event:listing>
       </event:sources>
     </item>
     <item>
@@ -525,14 +514,6 @@
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Bursa Büyükşehir</category>
       <description>28.12.2026 – 03.01.2027 · Tayyare Kültür Merkezi</description>
-    </item>
-    <item>
-      <title>Nilüfer Belediyesi — Nilüfer Yeni Yıl Festivali</title>
-      <link>https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali8WGK2</link>
-      <guid isPermaLink="false">b1923c55ff62925e22a23e2c48534a78d729f27653855df0ef38cea0b30c4111</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Nilüfer Belediyesi</category>
-      <description>27.12.2026 15:00</description>
     </item>
     <item>
       <title>Bursa Büyükşehir — “Aile Medeniyeti Söyleşileri”</title>
@@ -650,14 +631,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Bursa Büyükşehir — “Kim Var” Video Mapping Gösterimi Tayyare Kültür Mekezi'nde!</title>
-      <link>https://www.bursa.bel.tr/etkinlik/kim-var-video-mapping-gosterimi-tayyare-kultur-mekezinde</link>
-      <guid isPermaLink="false">1690e3b4768252e38c0fcbd0f8394e20e51221d642d8e976d44a2be1e5c6276e</guid>
-      <pubDate>Thu, 24 Dec 2026 22:11:55 +0300</pubDate>
-      <category>Bursa Büyükşehir</category>
-      <description>24.12.2026 – 27.12.2026 · Tayyare Kültür Merkezi</description>
-    </item>
-    <item>
       <title>Biletinial — Harika Kanatlar: Macera Adası</title>
       <link>https://biletinial.com/tr-tr/sinema/harika-kanatlar-macera-adasi</link>
       <guid isPermaLink="false">3536ce61ea48ac7e8f793f749a293e743c680a843eb01591f35db3c7373dbb69</guid>
@@ -719,14 +692,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Bursa Büyükşehir — 29. Uluslararası Bursa Çocuk ve Gençlik Tiyatroları Festivali!</title>
-      <link>https://www.bursa.bel.tr/etkinlik/29-uluslararasi-bursa-cocuk-ve-genclik-tiyatrolari-festivali</link>
-      <guid isPermaLink="false">dc5f72a08868dfa661077f04c98237a50acd085a996830550b462bf7bcfe123d</guid>
-      <pubDate>Thu, 24 Dec 2026 22:11:55 +0300</pubDate>
-      <category>Bursa Büyükşehir</category>
-      <description>22.12.2026 – 27.12.2026 · Bursa</description>
-    </item>
-    <item>
       <title>Biletinial — Kredi</title>
       <link>https://biletinial.com/tr-tr/tiyatro/kredi</link>
       <guid isPermaLink="false">b2d3267289e626ee15e7e0b3f30501400c1a0f1a59764b2a3fd4334ef166da32</guid>
@@ -735,18 +700,6 @@
       <description>28 Şubat 2027 · Bursa BAOB Sahne · Tiyatro</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Biletinial — Kredi" link="https://biletinial.com/tr-tr/tiyatro/kredi" guid="3948ff00b421b23fae068b4f0a0533adab0da0e38a61e29c6961dab118676a36" pubDate="Thu, 24 Dec 2026 13:52:13 +0300" category="Biletinial">28 Şubat 2027 · Bursa BAOB Sahne · Tiyatro</event:listing>
-      </event:sources>
-    </item>
-    <item>
-      <title>Visit Bursa — Tayyare Pazar Sineması'nda bu hafta 'SAMIA'</title>
-      <link>https://www.bursa.bel.tr/etkinlik/tayyare-pazar-sinemasinda-bu-hafta-samia</link>
-      <guid isPermaLink="false">351ae877a3a83b7f9f6f2b65395711cebf4c92fec4f36805aaca11fd7c6337b4</guid>
-      <pubDate>Wed, 23 Dec 2026 22:15:53 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>27.12.2026 19:00 · Tayyare Kültür Merkezi</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Visit Bursa — Tayyare Pazar Sineması'nda bu hafta 'SAMIA'" link="https://www.bursa.bel.tr/etkinlik/tayyare-pazar-sinemasinda-bu-hafta-samia" guid="59d6e3f3fb264ac0e84784eba1c25b5fee2a8958e3f17cc1c1b5eafbd74101a2" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Visit Bursa">27.12.2026 19:00 · Tayyare Kültür Merkezi</event:listing>
-        <event:retired title="Biletinial — Samia - Tayyare Pazar Sineması" link="https://biletinial.com/tr-tr/sinema/samia-tayyare-pazar-sinemasi" guid="d649cbec9a81a1a11b3d71ad2b2592367578f870fb80277a10ff6b6979320757" pubDate="Wed, 23 Dec 2026 22:15:53 +0300" category="Biletinial">27 Aralık · Bursa Tayyare Kültür Merkezi · Sinema</event:retired>
       </event:sources>
     </item>
     <item>
@@ -872,14 +825,6 @@
       <description>09.01.2027 14:30, 30.01.2027 14:30 · Bursa Kent Müzesi</description>
     </item>
     <item>
-      <title>Visit Bursa — 16.Bursa Uluslararası Fotoğraf Festivali (BursaFotoFest)</title>
-      <link>https://www.bursa.bel.tr/etkinlik/16bursa-uluslararasi-fotograf-festivali-bursafotofest</link>
-      <guid isPermaLink="false">0196eb78fb8ffba144c75f1b64a058aceadf0ccd96853fea0f75e1062b493e0d</guid>
-      <pubDate>Fri, 18 Dec 2026 16:16:44 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>18.12.2026 – 27.12.2026 · Bursa</description>
-    </item>
-    <item>
       <title>Biletinial — Rafadan Tayfa: Gordion</title>
       <link>https://biletinial.com/tr-tr/sinema/rafadan-tayfa-gordion</link>
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
@@ -979,18 +924,6 @@
       <pubDate>Wed, 16 Dec 2026 14:54:40 +0300</pubDate>
       <category>Biletinial</category>
       <description>3 Şubat 2027 · Podyum Sanat Mahal · Tiyatro</description>
-    </item>
-    <item>
-      <title>Merinos AKKM — Kukla Kabare - Canlı Show</title>
-      <link>https://www.merinosakkm.com/etkinlik-detay/95/kukla-kabare-canli-show</link>
-      <guid isPermaLink="false">969d6c6e04afa1e0691e6062b4744f5023ac47e8c9b30a39f5bdf62d7091f766</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Merinos AKKM</category>
-      <description>KABARE · 27.12.2026</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Merinos AKKM — Kukla Kabare - Canlı Show" link="https://www.merinosakkm.com/etkinlik-detay/95/kukla-kabare-canli-show" guid="969d6c6e04afa1e0691e6062b4744f5023ac47e8c9b30a39f5bdf62d7091f766" pubDate="Wed, 16 Dec 2026 00:56:56 +0300" category="Merinos AKKM">KABARE · 27.12.2026</event:listing>
-        <event:retired title="Biletinial — Kukla Kabare - Canlı Show" link="https://biletinial.com/tr-tr/tiyatro/kukla-kabare-bilgi-deryasi-canli" guid="90f0831cbeabf807ad81204e28252a5930fbf315e78fcdd601fc06013b1feac9" pubDate="Thu, 24 Dec 2026 22:11:55 +0300" category="Biletinial">27 Aralık · Merinos AKKM - Orhangazi Salonu · Tiyatro</event:retired>
-      </event:sources>
     </item>
     <item>
       <title>Merinos AKKM — Baba - Haluk Bilginer</title>
