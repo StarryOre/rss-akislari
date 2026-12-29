@@ -149,7 +149,7 @@
       <guid isPermaLink="false">3b5041fa7b3c8d4d9bb2b1e9b3257c9fbb5f07b549508edcb966172fd82a4f68</guid>
       <pubDate>Mon, 28 Dec 2026 15:19:38 +0300</pubDate>
       <category>Visit Bursa</category>
-      <description>29.12.2026 11:00, 30.12.2026 11:00, 30.12.2026 11:01 · Mehmet Akif Ersoy Kültür Merkezi</description>
+      <description>30.12.2026 11:00, 30.12.2026 11:01 · Mehmet Akif Ersoy Kültür Merkezi</description>
     </item>
     <item>
       <title>Biletinial — Şirinler - Tayyare Aile Çocuk Sineması</title>
@@ -622,9 +622,10 @@
       <guid isPermaLink="false">a44805a0b2098b7730cbea8a3f53dd9b64352e1abe3d8fd9f03788f543cb9f01</guid>
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Bilet Takvimi</category>
-      <description>30.12.2026 20:30 · BURSA TAYYARE KÜLTÜR MERKEZİ</description>
+      <description>&lt;a href="https://bilettakvimi.com/bursa/ahmet-aslan-30-aralik-2026"&gt;Bilet Takvimi&lt;/a&gt; · 30.12.2026 20:30 · BURSA TAYYARE KÜLTÜR MERKEZİ&lt;br/&gt;&lt;a href="https://www.biletix.com/etkinlik/5DR02/TURKIYE/tr"&gt;Biletix&lt;/a&gt; · 30.12.2026 20:30 · Bursa Tayyare Kültür Merkezi</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Ahmet Aslan" link="https://bilettakvimi.com/bursa/ahmet-aslan-30-aralik-2026" guid="829e4e19e70b68bc7092d0a4240bced9694ee83de10578aceddff3f45bb40b11" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">30.12.2026 20:30 · BURSA TAYYARE KÜLTÜR MERKEZİ</event:listing>
+        <event:listing title="Biletix — Ahmet Aslan" link="https://www.biletix.com/etkinlik/5DR02/TURKIYE/tr" guid="3a37327efa70724bf01d77284076124373a9f690a75cf598fa0beb2f83e5b22e" pubDate="Wed, 30 Dec 2026 02:54:31 +0300" category="Biletix">30.12.2026 20:30 · Bursa Tayyare Kültür Merkezi</event:listing>
       </event:sources>
     </item>
     <item>
@@ -698,14 +699,6 @@
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Bursa Büyükşehir</category>
       <description>30.12.2026 08:00 · Merinos AKKM</description>
-    </item>
-    <item>
-      <title>Nilüfer Belediyesi — Nilüfer Yeni Yıl Festivali</title>
-      <link>https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivali78OQT</link>
-      <guid isPermaLink="false">ea8bc18a99b534932e42eae6c574cf4b3a928cdebcf0b460d49d1b345e450feb</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Nilüfer Belediyesi</category>
-      <description>29.12.2026 19:00</description>
     </item>
     <item>
       <title>Bilet Takvimi — Özge Arslan Trio</title>
@@ -906,7 +899,7 @@
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:06 +0300</pubDate>
       <category>Biletinial</category>
-      <description>29 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Bubilet — Fazıl Say: 2027 Beethoven Yılı Konserleri</title>
@@ -1082,20 +1075,12 @@
       <description>10.12.2026 – 30.12.2026 · Muradiye El Yazmaları Müzesi</description>
     </item>
     <item>
-      <title>Visit Bursa — Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması</title>
-      <link>https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi</link>
-      <guid isPermaLink="false">7ef892992a692a7260c04fa46cc86cce05211c3cd45b035b99324f3229f095ac</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>29.12.2026 10:30 · Tayyare Kültür Merkezi</description>
-    </item>
-    <item>
       <title>Biletinial — 2 Aile Arasında</title>
       <link>https://biletinial.com/tr-tr/sinema/2-aile-arasinda</link>
       <guid isPermaLink="false">6ae3b0130c5d0ebd2c803b98d6e25dba7d0e46e4eca0aff974032e15d99fb845</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>29 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Açlık Oyunları: Hasatta Gündoğumu</title>
@@ -1103,7 +1088,7 @@
       <guid isPermaLink="false">2f6fb7c495320ddeee22b9d7e32c69623860272810da6c23024ab8186f6d265b</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>29, 30, 31 Aralık · Cinetech Korupark Sinema · Sinema</description>
+      <description>30, 31 Aralık · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Dune: Çöl Gezegeni Bölüm Üç</title>
@@ -1111,7 +1096,7 @@
       <guid isPermaLink="false">ecf1857d966c7a973988fa4e8a5c02724cb0c6b0ca06da61ab25ad6e461db1e8</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>29 Aralık – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Ali Congun - Adliye Çayı Stand Up</title>
@@ -1287,7 +1272,7 @@
       <guid isPermaLink="false">0de372d993bbbcce3978fd0c700b0e5b45c4f05eeba80f5c983e2abf4224adec</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>29 Aralık – 7 Ocak 2027 arası · Bursa Kent Meydanı Avşar · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · Karacabey Cinekaraca · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Eser Yenenler ile İtiraf Et</title>
