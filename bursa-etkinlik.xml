@@ -6,6 +6,58 @@
     <language>tr-TR</language>
     <description>Bursa | Etkinlikler | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
     <item>
+      <title>Biletinial — Duvarların Ötesi</title>
+      <link>https://biletinial.com/tr-tr/tiyatro/duvarlarin-otesi</link>
+      <guid isPermaLink="false">4e91f6c69e6bb671f7af8933ac448e1a7bfe9ca445c69b2808df126f974fbd18</guid>
+      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
+      <category>Biletinial</category>
+      <description>9 Ocak 2027 · Kafa Sahne · Tiyatro</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Biletinial — Duvarların Ötesi" link="https://biletinial.com/tr-tr/tiyatro/duvarlarin-otesi" guid="725c183d50c30851171eeb6958bb075199043b8f9cca70753f6c1ff7a9789fd8" pubDate="Wed, 30 Dec 2026 20:38:32 +0300" category="Biletinial">9 Ocak 2027 · Kafa Sahne · Tiyatro</event:listing>
+      </event:sources>
+    </item>
+    <item>
+      <title>Biletinial — Çağrı - Tayyare Miraç Gecesi Özel Gösterimi</title>
+      <link>https://biletinial.com/tr-tr/sinema/cagri-tayyare-mirac-gecesi-ozel-gosterimi</link>
+      <guid isPermaLink="false">6b89e14051700713a0f42f99933c932b37b9ef0124c1b19fddfb55210d331eaf</guid>
+      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
+      <category>Biletinial</category>
+      <description>4 Ocak 2027 · Bursa Tayyare Kültür Merkezi · Sinema</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Biletinial — Çağrı - Tayyare Miraç Gecesi Özel Gösterimi" link="https://biletinial.com/tr-tr/sinema/cagri-tayyare-mirac-gecesi-ozel-gosterimi" guid="d0d018b6d8b69b5b46a900b4c630331f24db2e176d85d65127890ea65e4b71f2" pubDate="Wed, 30 Dec 2026 20:38:32 +0300" category="Biletinial">4 Ocak 2027 · Bursa Tayyare Kültür Merkezi · Sinema</event:listing>
+      </event:sources>
+    </item>
+    <item>
+      <title>Bursa Büyükşehir — 2.Kent Kültürü ve Kentlilik Bilinci Sempozyumu</title>
+      <link>https://www.bursa.bel.tr/etkinlik/2kent-kulturu-ve-kentlilik-bilinci-sempozyumu</link>
+      <guid isPermaLink="false">96a387bd53f472e4016e73b64f74a700815d461edccee65a2a9c58a6bfc54418</guid>
+      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
+      <category>Bursa Büyükşehir</category>
+      <description>08.02.2027 – 08.05.2027 · Mekân belirtilmedi</description>
+    </item>
+    <item>
+      <title>Bursa Büyükşehir — “Çağrı” filmi, Miraç Gecesi Özel Gösterimi!</title>
+      <link>https://www.bursa.bel.tr/etkinlik/cagri-filmi-mirac-gecesi-ozel-gosterimi</link>
+      <guid isPermaLink="false">b1ff32bf52bc76ed70a4e047e5d5356741ca031dd5b9ff48b62a0f3af9a79366</guid>
+      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
+      <category>Bursa Büyükşehir</category>
+      <description>04.01.2027 19:00 · Tayyare Kültür Merkezi</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Bursa Büyükşehir — “Çağrı” filmi, Miraç Gecesi Özel Gösterimi!" link="https://www.bursa.bel.tr/etkinlik/cagri-filmi-mirac-gecesi-ozel-gosterimi" guid="8bf655b2b1ebb3176d47aefcdd1d38fc63d26656e8134ac13e8728ae974dac94" pubDate="Wed, 30 Dec 2026 20:38:32 +0300" category="Bursa Büyükşehir">04.01.2027 19:00 · Tayyare Kültür Merkezi</event:listing>
+      </event:sources>
+    </item>
+    <item>
+      <title>Biletinial — Deniz Özturhan Tek Kişilik Stand Up</title>
+      <link>https://biletinial.com/tr-tr/tiyatro/deniz-ozturhan-stand-up</link>
+      <guid isPermaLink="false">dfe5437c17b1365fa8660d496acd2b011208e6f7c3ab9f10115c8c05a6b67364</guid>
+      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
+      <category>Biletinial</category>
+      <description>9 Ocak 2027 · Studyou Sahne · Tiyatro</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Biletinial — Deniz Özturhan Tek Kişilik Stand Up" link="https://biletinial.com/tr-tr/tiyatro/deniz-ozturhan-stand-up" guid="7fd95f119fc596abc49006faa231226c24153d650ed0afb5a29f12c668b19cd0" pubDate="Wed, 30 Dec 2026 20:38:32 +0300" category="Biletinial">9 Ocak 2027 · Studyou Sahne · Tiyatro</event:listing>
+      </event:sources>
+    </item>
+    <item>
       <title>Biletinial — Werwulf</title>
       <link>https://biletinial.com/tr-tr/sinema/werwulf</link>
       <guid isPermaLink="false">120590a582d936df52c21d3431035b6f585b5497dda056db5eccc8649e85bdd2</guid>
@@ -57,7 +109,7 @@
       <guid isPermaLink="false">824e4b571b52e035d2a8ce52b438714ac834bfb0079b7848c5863d646942352b</guid>
       <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak 2027 arası · Bursa Kent Meydanı Avşar · Sinema</description>
+      <description>1 – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Cerrahpaşalılar</title>
@@ -65,7 +117,7 @@
       <guid isPermaLink="false">9b7f6c1dec26af0cb87d433d3691813a4d08a0e07e9fccd25b2648406bd24f24</guid>
       <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
+      <description>1 – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
     </item>
     <item>
       <title>Osmangazi Belediyesi — Etkili iletisim ve beden dili atolyesi (05 - 29 Ocak 2027)</title>
@@ -106,17 +158,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Biletinial — Geleneksel Tiyatro Günleri – Meddahın Heybesindeki Bursa</title>
-      <link>https://biletinial.com/tr-tr/tiyatro/geleneksel-tiyatro-gunleri-meddahin-heybesindeki-bursa</link>
-      <guid isPermaLink="false">0e3acae299753bb79f8136232435a775765941e47e411f4b5a4d2ef7f08a4372</guid>
-      <pubDate>Tue, 29 Dec 2026 01:55:17 +0300</pubDate>
-      <category>Biletinial</category>
-      <description>11 Ocak 2027 · Tayyare Kültür Merkezi - Süleyman Çelebi Salonu · Tiyatro</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Geleneksel Tiyatro Günleri – Meddahın Heybesindeki Bursa" link="https://biletinial.com/tr-tr/tiyatro/geleneksel-tiyatro-gunleri-meddahin-heybesindeki-bursa" guid="e5d4e2fdaca3cc95e2c7128293e3ff8ab3447cfc2ab3aa2a18fb08cd8c28277d" pubDate="Tue, 29 Dec 2026 01:55:17 +0300" category="Biletinial">11 Ocak 2027 · Tayyare Kültür Merkezi - Süleyman Çelebi Salonu · Tiyatro</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Biletinial — Buddy</title>
       <link>https://biletinial.com/tr-tr/sinema/buddy</link>
       <guid isPermaLink="false">85d91b9b249361ba5aaec1f826e41e819a81b7d9513ea049f782894ccb023036</guid>
@@ -130,9 +171,9 @@
       <guid isPermaLink="false">116dc6a194595164466e278c7ad6f42d9c19796a65603e7c094488db46a9ec7a</guid>
       <pubDate>Mon, 28 Dec 2026 15:19:38 +0300</pubDate>
       <category>Bursa Büyükşehir</category>
-      <description>02.01.2027 11:00 · Tayyare Kültür Merkezi</description>
+      <description>02.01.2027 11:00, 02.01.2027 14:00 · Tayyare Kültür Merkezi</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bursa Büyükşehir — “Şirinler” Tayyare Aile-Çocuk Sineması’nda çocuklarla buluşuyor!" link="https://www.bursa.bel.tr/etkinlik/sirinler-tayyare-aile-cocuk-sinemasinda-cocuklarla-bulusuyor" guid="4e6838fdda4fec7e625b29a77983382f9c120ac398a5425830fc65e417fe7901" pubDate="Mon, 28 Dec 2026 15:19:38 +0300" category="Bursa Büyükşehir">02.01.2027 11:00 · Tayyare Kültür Merkezi</event:listing>
+        <event:listing title="Bursa Büyükşehir — “Şirinler” Tayyare Aile-Çocuk Sineması’nda çocuklarla buluşuyor!" link="https://www.bursa.bel.tr/etkinlik/sirinler-tayyare-aile-cocuk-sinemasinda-cocuklarla-bulusuyor" guid="4e6838fdda4fec7e625b29a77983382f9c120ac398a5425830fc65e417fe7901" pubDate="Mon, 28 Dec 2026 15:19:38 +0300" category="Bursa Büyükşehir">02.01.2027 11:00, 02.01.2027 14:00 · Tayyare Kültür Merkezi</event:listing>
       </event:sources>
     </item>
     <item>
@@ -247,17 +288,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Biletinial — Olgu Şahin Stand Up</title>
-      <link>https://biletinial.com/tr-tr/tiyatro/olgu-sahin-stand-up</link>
-      <guid isPermaLink="false">ae5bfef16341decd2490e32e8b12348ef55ee4c98207e36355da8ad94405a992</guid>
-      <pubDate>Sun, 27 Dec 2026 22:58:17 +0300</pubDate>
-      <category>Biletinial</category>
-      <description>10 Ocak 2027 · Studyou Sahne · Tiyatro</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Olgu Şahin Stand Up" link="https://biletinial.com/tr-tr/tiyatro/olgu-sahin-stand-up" guid="418cbf2c758a716529318a3fdd86e9ac3956ee3a6993c642baee6879bc78e8e9" pubDate="Sun, 27 Dec 2026 22:58:17 +0300" category="Biletinial">10 Ocak 2027 · Studyou Sahne · Tiyatro</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Biletinial — Eylül</title>
       <link>https://biletinial.com/tr-tr/tiyatro/eylul-sfrpztf</link>
       <guid isPermaLink="false">12c97bd5e9a5338ce2ceb5900a57577640c69e20d8d10bfd4ff3d89c36b3a164</guid>
@@ -282,9 +312,9 @@
       <guid isPermaLink="false">330f503d6ca1abb8cfc3100df46316ad09c73f5bf23d75f247c1c7ba8318403a</guid>
       <pubDate>Sun, 27 Dec 2026 16:53:47 +0300</pubDate>
       <category>Biletinial</category>
-      <description>9 Ocak 2027 · Bursa Nilüfer Sahnesi · Tiyatro</description>
+      <description>8, 9 Ocak 2027 · Gemlik Cemil Meriç Kültür Merkezi · Tiyatro</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Çocuk Sirki" link="https://biletinial.com/tr-tr/tiyatro/cocuk-sirki" guid="5a0f20dc8a8dcc4e5c257084ba2c55799cb3ef86192afc770387770d3057b737" pubDate="Sun, 27 Dec 2026 16:53:47 +0300" category="Biletinial">9 Ocak 2027 · Bursa Nilüfer Sahnesi · Tiyatro</event:listing>
+        <event:listing title="Biletinial — Çocuk Sirki" link="https://biletinial.com/tr-tr/tiyatro/cocuk-sirki" guid="5a0f20dc8a8dcc4e5c257084ba2c55799cb3ef86192afc770387770d3057b737" pubDate="Sun, 27 Dec 2026 16:53:47 +0300" category="Biletinial">8, 9 Ocak 2027 · Gemlik Cemil Meriç Kültür Merkezi · Tiyatro</event:listing>
       </event:sources>
     </item>
     <item>
@@ -334,9 +364,9 @@
       <guid isPermaLink="false">ef070cd73041cf04aef3c834a37aca100e0df8edbcfaa348c0e84b112cec2dc4</guid>
       <pubDate>Sun, 27 Dec 2026 16:53:47 +0300</pubDate>
       <category>Biletinial</category>
-      <description>9 Ocak 2027 · Studyou Sahne · Tiyatro</description>
+      <description>9 Ocak 2027, 21 Şubat 2027 · Studyou Sahne · Tiyatro</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Kısmet" link="https://biletinial.com/tr-tr/tiyatro/kismet-tiyatro-oyunu" guid="c9ef6cfcc0778a6e4e1803cf52b9adc735bf2cf6c45f44efb4c1c2b90c4ae8f8" pubDate="Sun, 27 Dec 2026 16:53:47 +0300" category="Biletinial">9 Ocak 2027 · Studyou Sahne · Tiyatro</event:listing>
+        <event:listing title="Biletinial — Kısmet" link="https://biletinial.com/tr-tr/tiyatro/kismet-tiyatro-oyunu" guid="c9ef6cfcc0778a6e4e1803cf52b9adc735bf2cf6c45f44efb4c1c2b90c4ae8f8" pubDate="Sun, 27 Dec 2026 16:53:47 +0300" category="Biletinial">9 Ocak 2027, 21 Şubat 2027 · Studyou Sahne · Tiyatro</event:listing>
       </event:sources>
     </item>
     <item>
@@ -400,14 +430,6 @@
       <description>31 Aralık – 21 Ocak 2027 arası · Studyou Cafe · Etkinlik</description>
     </item>
     <item>
-      <title>Biletinial — SethNight</title>
-      <link>https://biletinial.com/tr-tr/etkinlik/seth-night</link>
-      <guid isPermaLink="false">a4eaad34bf54b17f0f1df0ae5867d7d7b3009253b4823a7ebddcab5c2c30caf7</guid>
-      <pubDate>Sat, 26 Dec 2026 20:50:00 +0300</pubDate>
-      <category>Biletinial</category>
-      <description>2 – 25 Ocak 2027 arası · Studyou Cafe · Etkinlik</description>
-    </item>
-    <item>
       <title>Biletinial — Erkut Sarsar ile Marvel Sinematik Evreni Quiz Night (doomsday sonrası)</title>
       <link>https://biletinial.com/tr-tr/etkinlik/erkut-sarsar-ile-marvel-sinematik-evreni-quiz-night-doomsday-sonrasi</link>
       <guid isPermaLink="false">c4e36e8c335fe377c8763adbc74ca6c7276c0d0c9ab13a70f66e45eecb19b59d</guid>
@@ -443,9 +465,9 @@
       <guid isPermaLink="false">543bba9ff6d51b2c725eb150a148d15a4319b83d2cb3a17b58c0fec17cf27f52</guid>
       <pubDate>Fri, 25 Dec 2026 21:57:31 +0300</pubDate>
       <category>Biletinial</category>
-      <description>21 Ocak 2027 · Podyum Sanat Mahal · Tiyatro</description>
+      <description>21, 23 Ocak 2027 · Podyum Sanat Mahal · Tiyatro</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Davetli Misafir" link="https://biletinial.com/tr-tr/tiyatro/davetli-misafir" guid="1bd44863be73d55349a1e85de8be52660b507c5855798bf08266d198f35c9d91" pubDate="Fri, 25 Dec 2026 21:57:31 +0300" category="Biletinial">21 Ocak 2027 · Podyum Sanat Mahal · Tiyatro</event:listing>
+        <event:listing title="Biletinial — Davetli Misafir" link="https://biletinial.com/tr-tr/tiyatro/davetli-misafir" guid="1bd44863be73d55349a1e85de8be52660b507c5855798bf08266d198f35c9d91" pubDate="Fri, 25 Dec 2026 21:57:31 +0300" category="Biletinial">21, 23 Ocak 2027 · Podyum Sanat Mahal · Tiyatro</event:listing>
       </event:sources>
     </item>
     <item>
@@ -739,7 +761,7 @@
       <guid isPermaLink="false">3536ce61ea48ac7e8f793f749a293e743c680a843eb01591f35db3c7373dbb69</guid>
       <pubDate>Thu, 24 Dec 2026 22:11:55 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
+      <description>31 Aralık – 7 Ocak 2027 arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
     </item>
     <item>
       <title>Biletinial — BENCİL DEV</title>
@@ -761,14 +783,14 @@
       </event:sources>
     </item>
     <item>
-      <title>Biletinial — Musti Kusti - Stand Up (Yeni Gösteri)</title>
+      <title>Biletinial — Musti Kusti Stand Up - Yurdum İnsanı</title>
       <link>https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri</link>
       <guid isPermaLink="false">4ec5d057b842cb986389e8c1d94a391c856e7afc49bfb86de27e3fceb2357f29</guid>
       <pubDate>Wed, 23 Dec 2026 13:47:38 +0300</pubDate>
       <category>Biletinial</category>
       <description>26 Ocak 2027 · Gemlik Cemil Meriç Kültür Merkezi · Tiyatro</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Musti Kusti - Stand Up (Yeni Gösteri)" link="https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri" guid="40f4d7f603206229c11d89fc01e84255252b66d6d0ab4954f2285446b62cd252" pubDate="Wed, 23 Dec 2026 13:47:38 +0300" category="Biletinial">26 Ocak 2027 · Gemlik Cemil Meriç Kültür Merkezi · Tiyatro</event:listing>
+        <event:listing title="Biletinial — Musti Kusti Stand Up - Yurdum İnsanı" link="https://biletinial.com/tr-tr/tiyatro/musti-kusti-stand-up-yeni-gosteri" guid="40f4d7f603206229c11d89fc01e84255252b66d6d0ab4954f2285446b62cd252" pubDate="Wed, 23 Dec 2026 13:47:38 +0300" category="Biletinial">26 Ocak 2027 · Gemlik Cemil Meriç Kültür Merkezi · Tiyatro</event:listing>
       </event:sources>
     </item>
     <item>
@@ -888,7 +910,7 @@
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:06 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
     </item>
     <item>
       <title>Bubilet — Fazıl Say: 2027 Beethoven Yılı Konserleri</title>
@@ -1056,11 +1078,11 @@
       <description>Konser · 12.02.2027</description>
     </item>
     <item>
-      <title>Visit Bursa — MUKADDES EMANETLER SERGİSİ BURSA'DA</title>
+      <title>Bursa Büyükşehir — MUKADDES EMANETLER SERGİSİ BURSA'DA</title>
       <link>https://www.bursa.bel.tr/etkinlik/mukaddes-emanetler-sergisi-bursada</link>
       <guid isPermaLink="false">0768522a2f6f44cb0a2df7d9122bede5587f374a94a0d58064275cbb1387e477</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Visit Bursa</category>
+      <category>Bursa Büyükşehir</category>
       <description>10.12.2026 – 30.12.2026 · Muradiye El Yazmaları Müzesi</description>
     </item>
     <item>
@@ -1085,7 +1107,7 @@
       <guid isPermaLink="false">ecf1857d966c7a973988fa4e8a5c02724cb0c6b0ca06da61ab25ad6e461db1e8</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Korupark Sinema · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Ali Congun - Adliye Çayı Stand Up</title>
@@ -1117,7 +1139,7 @@
       <guid isPermaLink="false">fadf7c0f1d29b8dcf708c6119f07c226fa5f7ecadf4ce47b7b4ca5bff47ca6f2</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30, 31 Aralık · Cinetech Korupark Sinema · Sinema</description>
+      <description>31 Aralık · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — İclal Aydın Ama Değil, RAĞMEN</title>
@@ -1229,7 +1251,7 @@
       <guid isPermaLink="false">7d45e6840f86938dcdd39da3a02a299327077877ef2bad7c1f9095f3797eca4c</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>2 Ocak 2027 · Podyum Sanat Mahal · Tiyatro</description>
+      <description>2 Ocak 2027, 4 Nisan 2027 · Podyum Sanat Mahal · Tiyatro</description>
     </item>
     <item>
       <title>Biletinial — Ali Rıza Tanyeli Kendime Düşünceler Stand Up</title>
@@ -1261,7 +1283,7 @@
       <guid isPermaLink="false">0de372d993bbbcce3978fd0c700b0e5b45c4f05eeba80f5c983e2abf4224adec</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Karacabey Cinekaraca · Sinema</description>
+      <description>30 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Eser Yenenler ile İtiraf Et</title>
