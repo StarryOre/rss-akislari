@@ -6,6 +6,36 @@
     <language>tr-TR</language>
     <description>Bursa | Etkinlikler | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
     <item>
+      <title>Bursa Büyükşehir — Ocak Ayı Etkinlik Takvimi</title>
+      <link>https://www.bursa.bel.tr/etkinlik/ocak-ayi-etkinlik-takvimi-2</link>
+      <guid isPermaLink="false">018acf0dc81eb355c80a795699f64de27aa74bd93df093610abec36dae570a9c</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:16 +0300</pubDate>
+      <category>Bursa Büyükşehir</category>
+      <description>31.12.2026 – 31.01.2027 · Mekân belirtilmedi</description>
+    </item>
+    <item>
+      <title>Bilet Takvimi — Yılbaşı Partisi</title>
+      <link>https://bilettakvimi.com/bursa/yilbasi-partisi-31-aralik-2026-bursa</link>
+      <guid isPermaLink="false">6c0d907b3fb17a334c4be0fedd4ab3ffc3f0f7820bead089a72ffea240cca11a</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:16 +0300</pubDate>
+      <category>Bilet Takvimi</category>
+      <description>31.12.2026 20:00 · HOLLY STONE PERFORMANCE HALL BURSA</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Bilet Takvimi — Yılbaşı Partisi" link="https://bilettakvimi.com/bursa/yilbasi-partisi-31-aralik-2026-bursa" guid="5e9a1d0b9ac4bbd36d3bc5d7f712712065bd73b6ed268fa0c54221aa23133233" pubDate="Thu, 31 Dec 2026 10:12:16 +0300" category="Bilet Takvimi">31.12.2026 20:00 · HOLLY STONE PERFORMANCE HALL BURSA</event:listing>
+      </event:sources>
+    </item>
+    <item>
+      <title>Bilet Takvimi — Walkman</title>
+      <link>https://bilettakvimi.com/bursa/walkman-16-ocak-2027</link>
+      <guid isPermaLink="false">e2ec6026f71cfcbe3ba4a739fec4767203d657b28f782b55e1ca18ab3042beba</guid>
+      <pubDate>Thu, 31 Dec 2026 10:12:16 +0300</pubDate>
+      <category>Bilet Takvimi</category>
+      <description>16.01.2027 22:00 · BURSA HAYAL KAHVESİ</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Bilet Takvimi — Walkman" link="https://bilettakvimi.com/bursa/walkman-16-ocak-2027" guid="229c751a9d1b8ffc37271b34d543eba3afa04b2d523b91553dc42e74a3843936" pubDate="Thu, 31 Dec 2026 10:12:16 +0300" category="Bilet Takvimi">16.01.2027 22:00 · BURSA HAYAL KAHVESİ</event:listing>
+      </event:sources>
+    </item>
+    <item>
       <title>Biletinial — Duvarların Ötesi</title>
       <link>https://biletinial.com/tr-tr/tiyatro/duvarlarin-otesi</link>
       <guid isPermaLink="false">4e91f6c69e6bb671f7af8933ac448e1a7bfe9ca445c69b2808df126f974fbd18</guid>
@@ -545,17 +575,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Bilet Takvimi — Onur Özdemir - Sakin Tribute</title>
-      <link>https://bilettakvimi.com/bursa/onur-ozdemir-sakin-tribute-29-ocak-2027</link>
-      <guid isPermaLink="false">619479b58355b664627258c941d4402fc4f5372b9e856ccbb2cb8a89d01a4f60</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>29.01.2027 22:00 · HOLLY STONE PERFORMANCE HALL BURSA</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Onur Özdemir - Sakin Tribute" link="https://bilettakvimi.com/bursa/onur-ozdemir-sakin-tribute-29-ocak-2027" guid="e3e60d9fee8c3a75dae9f2b0ff996515aac52fa23018ad50d5995d2dfca2c131" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">29.01.2027 22:00 · HOLLY STONE PERFORMANCE HALL BURSA</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Bilet Takvimi — Şehinşah</title>
       <link>https://bilettakvimi.com/bursa/sehinsah-24-ocak-2027-bursa</link>
       <guid isPermaLink="false">71bf1bc3d407719e7884d33ef77f1a7a3e9e01cb5ec7b81f923f5cac774a0776</guid>
@@ -726,7 +745,7 @@
       <guid isPermaLink="false">3536ce61ea48ac7e8f793f749a293e743c680a843eb01591f35db3c7373dbb69</guid>
       <pubDate>Thu, 24 Dec 2026 22:11:55 +0300</pubDate>
       <category>Biletinial</category>
-      <description>31 Aralık – 7 Ocak 2027 arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
+      <description>1 – 7 Ocak 2027 arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
     </item>
     <item>
       <title>Biletinial — BENCİL DEV</title>
