@@ -1,35 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss version="2.0">
-  <channel>
-    <title>Nuka Knights | Fallout 76</title>
-    <link>https://nukaknights.com/en/</link>
-    <language>en</language>
-    <description>Nuka Knights | Fallout 76 | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
-    <item>
-      <title>Assaultron - All Spawn Locations with Map</title>
-      <link>https://nukaknights.com/articles/assaultron-all-spawn-locations-with-map.html</link>
-      <guid isPermaLink="false">1fa199257ac6a8c965310bf8cf8e27bb045e3de26f60bcb29302f32b1a371ae7</guid>
-      <pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>Antiseptics: Junk &amp; Tics Locations with Map</title>
-      <link>https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html</link>
-      <guid isPermaLink="false">7a906ada47f515a6c851ff4ec1b1556ccd18853401e0271ae650d09e1f4d3c13</guid>
-      <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>Atomic Shop Update 29th December 2026</title>
-      <link>https://nukaknights.com/articles/atomic-shop-update-29th-december-2026.html</link>
-      <guid isPermaLink="false">f61e92f9a8148ef32a92072ac6859a07ade4a86d0092ea300339438133c51bb7</guid>
-      <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+  <channel><title>Nuka Knights | Fallout 76</title><link>https://nukaknights.com/en/</link><language>en</language><description>Nuka Knights | Fallout 76 | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description><item><title>Assaultron - All Spawn Locations with Map</title><link>https://nukaknights.com/articles/assaultron-all-spawn-locations-with-map.html</link><guid isPermaLink="false">1fa199257ac6a8c965310bf8cf8e27bb045e3de26f60bcb29302f32b1a371ae7</guid><pubDate>Wed, 30 Dec 2026 20:38:32 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>Antiseptics: Junk &amp; Tics Locations with Map</title><link>https://nukaknights.com/articles/antiseptics-junk-and-tics-locations-with-map.html</link><guid isPermaLink="false">7a906ada47f515a6c851ff4ec1b1556ccd18853401e0271ae650d09e1f4d3c13</guid><pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>Atomic Shop Update 29th December 2026</title><link>https://nukaknights.com/articles/atomic-shop-update-29th-december-2026.html</link><guid isPermaLink="false">f61e92f9a8148ef32a92072ac6859a07ade4a86d0092ea300339438133c51bb7</guid><pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>Stingwing Locations incl Map in Burning Springs &amp; Appalachia</title>
       <link>https://nukaknights.com/articles/stingwing-locations-incl-map-in-burning-springs-and-appalachia.html</link>
       <guid isPermaLink="false">57e68df75a8334dd0d1e0fdf0f5005154d33a2e4713856890976b5d50dcf8212</guid>
@@ -53,15 +24,7 @@
       <category>Nuka Knights</category>
       <description>Nuka Knights</description>
     </item>
-    <item>
-      <title>Atomic Shop Update 25th December 2026</title>
-      <link>https://nukaknights.com/articles/atomic-shop-update-25th-december-2026.html</link>
-      <guid isPermaLink="false">9b446291fdc0ed9bf3259ee525fb287f59452c7e085fb08eee614cf37bec1286</guid>
-      <pubDate>Fri, 25 Dec 2026 21:57:31 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+    <item><title>Atomic Shop Update 25th December 2026</title><link>https://nukaknights.com/articles/atomic-shop-update-25th-december-2026.html</link><guid isPermaLink="false">9b446291fdc0ed9bf3259ee525fb287f59452c7e085fb08eee614cf37bec1286</guid><pubDate>Fri, 25 Dec 2026 21:57:31 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>Insects: All 100% Chance Spawn Locations incl Map</title>
       <link>https://nukaknights.com/articles/insects-all-100-chance-spawn-locations-incl-map.html</link>
       <guid isPermaLink="false">e8365cf2f8a4c9146ec220121ad9e8ace7f560bd6826276ca0cbd2b48f7caa82</guid>
@@ -85,23 +48,7 @@
       <category>Nuka Knights</category>
       <description>Nuka Knights</description>
     </item>
-    <item>
-      <title>Tip for all Scrap Junk Challenges</title>
-      <link>https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html</link>
-      <guid isPermaLink="false">e66cbcfef5f507dbfab29e761fa31307b152a73293723a0eba1e4ac5653feeb9</guid>
-      <pubDate>Tue, 22 Dec 2026 22:36:05 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>Atomic Shop Update 22nd December 2026</title>
-      <link>https://nukaknights.com/articles/atomic-shop-update-22nd-december-2026.html</link>
-      <guid isPermaLink="false">ce4df942ab7c3eb1434529ad0256621cf3122088387c9835cc82e5ef1acf7ca6</guid>
-      <pubDate>Tue, 22 Dec 2026 22:36:05 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+    <item><title>Tip for all Scrap Junk Challenges</title><link>https://nukaknights.com/articles/tip-for-all-scrap-junk-challenges.html</link><guid isPermaLink="false">e66cbcfef5f507dbfab29e761fa31307b152a73293723a0eba1e4ac5653feeb9</guid><pubDate>Tue, 22 Dec 2026 22:36:05 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>Atomic Shop Update 22nd December 2026</title><link>https://nukaknights.com/articles/atomic-shop-update-22nd-december-2026.html</link><guid isPermaLink="false">ce4df942ab7c3eb1434529ad0256621cf3122088387c9835cc82e5ef1acf7ca6</guid><pubDate>Tue, 22 Dec 2026 22:36:05 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>Teapot Locations: how to find teapots for challenges</title>
       <link>https://nukaknights.com/articles/teapot-this-is-how-to-find-teapots-for-the-challenges.html</link>
       <guid isPermaLink="false">a4e79a4c97fb5da34a0d89c297fa2ebc744f78136bb660b7d2ebf30ee5488951</guid>
@@ -133,39 +80,7 @@
       <category>Nuka Knights</category>
       <description>Nuka Knights</description>
     </item>
-    <item>
-      <title>Fishing: Guide &amp; Datamining of all fish and axolotl</title>
-      <link>https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html</link>
-      <guid isPermaLink="false">785b08f79bd0651a98fca40c9f3a17b4238a7ce6270319a7c5bdd19f8cf78cfb</guid>
-      <pubDate>Tue, 22 Dec 2026 00:16:48 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>PTS Patchnotes Hideouts (Patch 74) Available for PC, Playstation and Xbox Consoles</title>
-      <link>https://nukaknights.com/articles/pts-patchnotes-hideouts-patch-74-available-for-pc-playstation-and-xbox-consoles.html</link>
-      <guid isPermaLink="false">29d90e862964489bc696a417d14a8c32d5690f57c8a688c27edb991c91cc5f0b</guid>
-      <pubDate>Tue, 22 Dec 2026 00:16:48 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>Datamining: Season 28</title>
-      <link>https://nukaknights.com/articles/datamining-season-28-dead-or-alive-.html</link>
-      <guid isPermaLink="false">442d4bdd8190bec67b5409e0bf8f0ab844a4d8aa9f6b7e5342a44d801af5fac4</guid>
-      <pubDate>Mon, 21 Dec 2026 14:07:12 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
-      <title>Datamining: PTS Atomic Shop Items (Patch 73/74)</title>
-      <link>https://nukaknights.com/articles/datamining-pts-atomic-shop-items-patch-73-74.html</link>
-      <guid isPermaLink="false">252ed7a119ebfb2830418b8715ff283617963d144c05aa11e111377257bd129b</guid>
-      <pubDate>Mon, 21 Dec 2026 14:07:12 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+    <item><title>Fishing: Guide &amp; Datamining of all fish and axolotl</title><link>https://nukaknights.com/articles/fishing-guide-and-datamining-of-all-fish-and-axolotl.html</link><guid isPermaLink="false">785b08f79bd0651a98fca40c9f3a17b4238a7ce6270319a7c5bdd19f8cf78cfb</guid><pubDate>Tue, 22 Dec 2026 00:16:48 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>PTS Patchnotes Hideouts (Patch 74) Available for PC, Playstation and Xbox Consoles</title><link>https://nukaknights.com/articles/pts-patchnotes-hideouts-patch-74-available-for-pc-playstation-and-xbox-consoles.html</link><guid isPermaLink="false">29d90e862964489bc696a417d14a8c32d5690f57c8a688c27edb991c91cc5f0b</guid><pubDate>Tue, 22 Dec 2026 00:16:48 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>Datamining: Season 28</title><link>https://nukaknights.com/articles/datamining-season-28-dead-or-alive-.html</link><guid isPermaLink="false">442d4bdd8190bec67b5409e0bf8f0ab844a4d8aa9f6b7e5342a44d801af5fac4</guid><pubDate>Mon, 21 Dec 2026 14:07:12 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item><title>Datamining: PTS Atomic Shop Items (Patch 73/74)</title><link>https://nukaknights.com/articles/datamining-pts-atomic-shop-items-patch-73-74.html</link><guid isPermaLink="false">252ed7a119ebfb2830418b8715ff283617963d144c05aa11e111377257bd129b</guid><pubDate>Mon, 21 Dec 2026 14:07:12 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>All Cryptids in Fallout 76</title>
       <link>https://nukaknights.com/articles/all-cryptids-in-fallout-76.html</link>
       <guid isPermaLink="false">0846af039aecba8f10a0a5324d7aa06ae41c4e896c01b800c892a9f105cc269c</guid>
@@ -245,15 +160,7 @@
       <category>Nuka Knights</category>
       <description>Nuka Knights</description>
     </item>
-    <item>
-      <title>Burning Springs: Map with all locations, regions &amp; no-camp zones</title>
-      <link>https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html</link>
-      <guid isPermaLink="false">b568c151b14912dcf80cf2eb92d868084182bb035bfd80bb9bb269e52479342a</guid>
-      <pubDate>Thu, 17 Dec 2026 00:21:24 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+    <item><title>Burning Springs: Map with all locations, regions &amp; no-camp zones</title><link>https://nukaknights.com/articles/burning-springs-map-with-all-locations-regions-and-no-camp-zones.html</link><guid isPermaLink="false">b568c151b14912dcf80cf2eb92d868084182bb035bfd80bb9bb269e52479342a</guid><pubDate>Thu, 17 Dec 2026 00:21:24 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>Daily Ops: New &amp; seasonal Rewards 2026</title>
       <link>https://nukaknights.com/articles/all-about-the-daily-ops.html</link>
       <guid isPermaLink="false">2d149eb2b70fd4538d5858f94aaa14a8664da933aba7c1413af524c6641196f2</guid>
@@ -269,15 +176,7 @@
       <category>Nuka Knights</category>
       <description>Nuka Knights</description>
     </item>
-    <item>
-      <title>Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard</title>
-      <link>https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html</link>
-      <guid isPermaLink="false">79dd502856843794077dc028a4f0e53727008a7e046c9d629f3e6d77093a3141</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Nuka Knights</category>
-      <description>Nuka Knights</description>
-    </item>
-    <item>
+    <item><title>Faster level up, Max XP Buffs,Tips for Double XP Weekend or Scoreboard</title><link>https://nukaknights.com/articles/faster-and-better-leveling-solo-and-team-all-tips-for-a-successful-double-xp-weekend.html</link><guid isPermaLink="false">79dd502856843794077dc028a4f0e53727008a7e046c9d629f3e6d77093a3141</guid><pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate><category>Nuka Knights</category><description>Nuka Knights</description></item><item>
       <title>Catch Axolotl: All regions &amp; map (incl Gold Axolotl)</title>
       <link>https://nukaknights.com/articles/catch-axolotl-all-regions-and-months-incl-map.html</link>
       <guid isPermaLink="false">c0cff805493a318f6de68f030850b7cd8fccb768b3946ae3c972853492c367a2</guid>

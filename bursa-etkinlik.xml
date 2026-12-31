@@ -109,7 +109,7 @@
       <guid isPermaLink="false">824e4b571b52e035d2a8ce52b438714ac834bfb0079b7848c5863d646942352b</guid>
       <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>1 – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Cerrahpaşalılar</title>
@@ -137,14 +137,6 @@
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Barriscello, Echoes “An Acoustic Experience”" link="https://bilettakvimi.com/bursa/barriscello-echoes-an-acoustic-experience-21-ocak-2027" guid="a42ae663f5a70e14ee16e7d3f720966f24d495737a70016e51c30753c413b71e" pubDate="Tue, 29 Dec 2026 20:30:00 +0300" category="Bilet Takvimi">21.01.2027 20:00 · BURSA ASPERA SAHNE</event:listing>
       </event:sources>
-    </item>
-    <item>
-      <title>Nilüfer Belediyesi — Nilüfer Yeni Yıl Festivali</title>
-      <link>https://www.nilufer.bel.tr/etkinlik/nilufer-yeni-yil-festivaliFQOSL</link>
-      <guid isPermaLink="false">c774e0928111175617e9babea41bd9fea252d5f8c224eaa8568d495ccec6afd0</guid>
-      <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
-      <category>Nilüfer Belediyesi</category>
-      <description>30.12.2026 19:00</description>
     </item>
     <item>
       <title>Bursa Büyükşehir — Vaktin Seyrinde</title>
@@ -183,14 +175,6 @@
       <pubDate>Mon, 28 Dec 2026 15:19:38 +0300</pubDate>
       <category>Osmangazi Belediyesi</category>
       <description>15.01.2027</description>
-    </item>
-    <item>
-      <title>Visit Bursa — Mehmet Âkif Ersoy’u Anma Haftası etkinlikleri!</title>
-      <link>https://www.bursa.bel.tr/etkinlik/mehmet-akif-ersoyu-anma-haftasi-etkinlikleri</link>
-      <guid isPermaLink="false">3b5041fa7b3c8d4d9bb2b1e9b3257c9fbb5f07b549508edcb966172fd82a4f68</guid>
-      <pubDate>Mon, 28 Dec 2026 15:19:38 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>30.12.2026 11:00, 30.12.2026 11:01 · Mehmet Akif Ersoy Kültür Merkezi</description>
     </item>
     <item>
       <title>Biletinial — Şirinler - Tayyare Aile Çocuk Sineması</title>
@@ -628,18 +612,6 @@
       </event:sources>
     </item>
     <item>
-      <title>Bilet Takvimi — Ahmet Aslan</title>
-      <link>https://bilettakvimi.com/bursa/ahmet-aslan-30-aralik-2026</link>
-      <guid isPermaLink="false">a44805a0b2098b7730cbea8a3f53dd9b64352e1abe3d8fd9f03788f543cb9f01</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>&lt;a href="https://bilettakvimi.com/bursa/ahmet-aslan-30-aralik-2026"&gt;Bilet Takvimi&lt;/a&gt; · 30.12.2026 20:30 · BURSA TAYYARE KÜLTÜR MERKEZİ&lt;br/&gt;&lt;a href="https://www.biletix.com/etkinlik/5DR02/TURKIYE/tr"&gt;Biletix&lt;/a&gt; · 30.12.2026 20:30 · Bursa Tayyare Kültür Merkezi</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Ahmet Aslan" link="https://bilettakvimi.com/bursa/ahmet-aslan-30-aralik-2026" guid="829e4e19e70b68bc7092d0a4240bced9694ee83de10578aceddff3f45bb40b11" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">30.12.2026 20:30 · BURSA TAYYARE KÜLTÜR MERKEZİ</event:listing>
-        <event:listing title="Biletix — Ahmet Aslan" link="https://www.biletix.com/etkinlik/5DR02/TURKIYE/tr" guid="3a37327efa70724bf01d77284076124373a9f690a75cf598fa0beb2f83e5b22e" pubDate="Wed, 30 Dec 2026 02:54:31 +0300" category="Biletix">30.12.2026 20:30 · Bursa Tayyare Kültür Merkezi</event:listing>
-      </event:sources>
-    </item>
-    <item>
       <title>Biletino — Reckol - Bursa Konseri ( Yaş sınırsız konser )</title>
       <link>https://biletino.com/tr/e-1erf/reckol-bursa-konseri-yas-sinirsiz-konser/</link>
       <guid isPermaLink="false">a6a4c85a7560b7200abfdfbccec2b0386d6e426ceaca6c4a27a761341c22fee4</guid>
@@ -657,9 +629,10 @@
       <guid isPermaLink="false">abab691d5fa9cbb489135ccf2bdf2014e14b3401aff842d990246dc91477859d</guid>
       <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
       <category>Bilet Takvimi</category>
-      <description>31.12.2026 22:30 · OKSİJEN ZONE HOTELS ULUDAĞ</description>
+      <description>&lt;a href="https://bilettakvimi.com/bursa/oksijen-zone-uludag-yilbasi-partisi-fuat-sunay-31-aralik-2026"&gt;Bilet Takvimi&lt;/a&gt; · 31.12.2026 22:30 · OKSİJEN ZONE HOTELS ULUDAĞ&lt;br/&gt;&lt;a href="https://www.biletix.com/etkinlik/5DIT3/TURKIYE/tr"&gt;Biletix&lt;/a&gt; · 31.12.2026 22:30 · Oksijen Zone Hotels Uludağ</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Oksijen Zone Uludağ Yılbaşı Partisi | Fuat Sunay" link="https://bilettakvimi.com/bursa/oksijen-zone-uludag-yilbasi-partisi-fuat-sunay-31-aralik-2026" guid="e26f73788baf4346f339c855b5f38cc33a6b8f5131bab51d51fe9fb7bbb50d23" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">31.12.2026 22:30 · OKSİJEN ZONE HOTELS ULUDAĞ</event:listing>
+        <event:listing title="Biletix — Oksijen Zone Uludağ Yılbaşı Partisi - Fuat Sunay" link="https://www.biletix.com/etkinlik/5DIT3/TURKIYE/tr" guid="2d35015eab97bca4e93c1215ef7bf5c33ee0e70ca832fc836f05ccdcb62392fc" pubDate="Thu, 31 Dec 2026 02:57:17 +0300" category="Biletix">31.12.2026 22:30 · Oksijen Zone Hotels Uludağ</event:listing>
       </event:sources>
     </item>
     <item>
@@ -702,14 +675,6 @@
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Doksanlar Diskosu" link="https://bilettakvimi.com/bursa/doksanlar-diskosu-09-ocak-2027" guid="51b13eac968618fca345f819931b3a1e309148f7613f81d83ab62a8b4a0ac837" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">09.01.2027 22:00 · BURSA HAYAL KAHVESİ</event:listing>
       </event:sources>
-    </item>
-    <item>
-      <title>Bursa Büyükşehir — Zeka Oyunları Süper Ligi</title>
-      <link>https://www.bursa.bel.tr/etkinlik/zeka-oyunlari-super-ligi</link>
-      <guid isPermaLink="false">d96f3807d42348cbcbec5343545670cdb995917ed00c497e4f33599179d1353a</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bursa Büyükşehir</category>
-      <description>30.12.2026 08:00 · Merinos AKKM</description>
     </item>
     <item>
       <title>Bilet Takvimi — Özge Arslan Trio</title>
@@ -910,7 +875,7 @@
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:06 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>31 Aralık – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Bubilet — Fazıl Say: 2027 Beethoven Yılı Konserleri</title>
@@ -930,11 +895,12 @@
       <guid isPermaLink="false">72aa6ce1d5b57d8c30178c2d2fe74de584528f6c42508fa54ee376c9ac359dcc</guid>
       <pubDate>Wed, 16 Dec 2026 16:49:44 +0300</pubDate>
       <category>Bubilet</category>
-      <description>&lt;a href="https://www.bubilet.com.tr/bursa/etkinlik/burak-senoz-ile-yilbasi-gala-yemegi"&gt;Bubilet&lt;/a&gt; · 31 Aralık Per 20:00 · Swissotel Uludag Bursa&lt;br/&gt;&lt;a href="https://bilettakvimi.com/bursa/burak-senoz-ile-yilbasi-gala-yemegi-31-aralik-2026-bursa"&gt;Bilet Takvimi&lt;/a&gt; · 31.12.2026 20:00 · SWİSSOTEL ULUDAG&lt;br/&gt;&lt;a href="https://biletinial.com/tr-tr/muzik/burak-senoz-ile-yilbasi-gala-yemegi"&gt;Biletinial&lt;/a&gt; · 31 Aralık · Swissotel Uludağ Bursa · Müzik</description>
+      <description>&lt;a href="https://www.bubilet.com.tr/bursa/etkinlik/burak-senoz-ile-yilbasi-gala-yemegi"&gt;Bubilet&lt;/a&gt; · 31 Aralık Per 20:00 · Swissotel Uludag Bursa&lt;br/&gt;&lt;a href="https://bilettakvimi.com/bursa/burak-senoz-ile-yilbasi-gala-yemegi-31-aralik-2026-bursa"&gt;Bilet Takvimi&lt;/a&gt; · 31.12.2026 20:00 · SWİSSOTEL ULUDAG&lt;br/&gt;&lt;a href="https://biletinial.com/tr-tr/muzik/burak-senoz-ile-yilbasi-gala-yemegi"&gt;Biletinial&lt;/a&gt; · 31 Aralık · Swissotel Uludağ Bursa · Müzik&lt;br/&gt;&lt;a href="https://www.biletix.com/etkinlik/5BUZZ/TURKIYE/tr"&gt;Biletix&lt;/a&gt; · 31.12.2026 20:00 · Swissotel Uludağ</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bubilet — Burak Şenöz ile Yılbaşı Gala Yemeği" link="https://www.bubilet.com.tr/bursa/etkinlik/burak-senoz-ile-yilbasi-gala-yemegi" guid="72aa6ce1d5b57d8c30178c2d2fe74de584528f6c42508fa54ee376c9ac359dcc" pubDate="Wed, 16 Dec 2026 16:49:44 +0300" category="Bubilet">31 Aralık Per 20:00 · Swissotel Uludag Bursa</event:listing>
         <event:listing title="Bilet Takvimi — Burak Şenöz ile Yılbaşı Gala Yemeği" link="https://bilettakvimi.com/bursa/burak-senoz-ile-yilbasi-gala-yemegi-31-aralik-2026-bursa" guid="26307427c44ab9cb21a9abbe0def4d0c26cce71ba391647ea2bba6f1656ad3e4" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">31.12.2026 20:00 · SWİSSOTEL ULUDAG</event:listing>
         <event:listing title="Biletinial — Burak Şenöz ile Yılbaşı Gala Yemeği" link="https://biletinial.com/tr-tr/muzik/burak-senoz-ile-yilbasi-gala-yemegi" guid="5d3699f7b29d299f395fdeb0508c6ed4dfb9ff307afe07c807b1b80e1e63b746" pubDate="Sat, 26 Dec 2026 20:50:00 +0300" category="Biletinial">31 Aralık · Swissotel Uludağ Bursa · Müzik</event:listing>
+        <event:listing title="Biletix — Burak Şenöz ile Yılbaşı Gala Yemeği" link="https://www.biletix.com/etkinlik/5BUZZ/TURKIYE/tr" guid="1c40c031c6428e2ce9fbdcc62ae705df69cbeadfde68f4b1b2fb44ba4c050c4d" pubDate="Thu, 31 Dec 2026 02:57:17 +0300" category="Biletix">31.12.2026 20:00 · Swissotel Uludağ</event:listing>
       </event:sources>
     </item>
     <item>
@@ -950,27 +916,11 @@
       </event:sources>
     </item>
     <item>
-      <title>Visit Bursa — Storytime: Kütüphanede İngilizce Masal Saati!</title>
-      <link>https://www.bursa.bel.tr/etkinlik/storytime-kutuphanede-ingilizce-masal-saati</link>
-      <guid isPermaLink="false">9f04ad63fdefe14accce69012cb7e9dde23579a45444c1fe3636d09978a0a60d</guid>
-      <pubDate>Wed, 16 Dec 2026 14:54:40 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>30.12.2026 10:30 · Lala Şahin Paşa Çocuk Kütüphanesi</description>
-    </item>
-    <item>
-      <title>Visit Bursa — Bursa'nın Fethi'nin 700. Yılı Etkinlik Programı</title>
-      <link>https://www.bursa.bel.tr/etkinlik/bursanin-fethinin-700-yili-etkinlik-programi</link>
-      <guid isPermaLink="false">cfe569b1c68cafb27d97bbe6f4de62f6f137cc9b946eadb33558fbed3b649485</guid>
-      <pubDate>Wed, 16 Dec 2026 14:54:40 +0300</pubDate>
-      <category>Visit Bursa</category>
-      <description>27.01.2026 – 30.12.2026 · Mekân belirtilmedi</description>
-    </item>
-    <item>
-      <title>Visit Bursa — Bakarsan Cumhuriyeti Görürsün</title>
+      <title>Bursa Büyükşehir — Bakarsan Cumhuriyeti Görürsün</title>
       <link>https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun</link>
       <guid isPermaLink="false">1d79e8dbc2f7c06b25ac322e9f2f638b30cb4ace1a6035afd3de482a5ec6504a</guid>
       <pubDate>Wed, 16 Dec 2026 14:54:40 +0300</pubDate>
-      <category>Visit Bursa</category>
+      <category>Bursa Büyükşehir</category>
       <description>29.10.2026 – 31.12.2026 · BURSA KENT MÜZESİ</description>
     </item>
     <item>
@@ -1078,20 +1028,12 @@
       <description>Konser · 12.02.2027</description>
     </item>
     <item>
-      <title>Bursa Büyükşehir — MUKADDES EMANETLER SERGİSİ BURSA'DA</title>
-      <link>https://www.bursa.bel.tr/etkinlik/mukaddes-emanetler-sergisi-bursada</link>
-      <guid isPermaLink="false">0768522a2f6f44cb0a2df7d9122bede5587f374a94a0d58064275cbb1387e477</guid>
-      <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
-      <category>Bursa Büyükşehir</category>
-      <description>10.12.2026 – 30.12.2026 · Muradiye El Yazmaları Müzesi</description>
-    </item>
-    <item>
       <title>Biletinial — 2 Aile Arasında</title>
       <link>https://biletinial.com/tr-tr/sinema/2-aile-arasinda</link>
       <guid isPermaLink="false">6ae3b0130c5d0ebd2c803b98d6e25dba7d0e46e4eca0aff974032e15d99fb845</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>31 Aralık – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Açlık Oyunları: Hasatta Gündoğumu</title>
@@ -1099,7 +1041,7 @@
       <guid isPermaLink="false">2f6fb7c495320ddeee22b9d7e32c69623860272810da6c23024ab8186f6d265b</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30, 31 Aralık · Cinetech Korupark Sinema · Sinema</description>
+      <description>31 Aralık · Cinetech Korupark Sinema · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Dune: Çöl Gezegeni Bölüm Üç</title>
@@ -1107,7 +1049,7 @@
       <guid isPermaLink="false">ecf1857d966c7a973988fa4e8a5c02724cb0c6b0ca06da61ab25ad6e461db1e8</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>31 Aralık – 7 Ocak 2027 arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Ali Congun - Adliye Çayı Stand Up</title>
@@ -1283,7 +1225,7 @@
       <guid isPermaLink="false">0de372d993bbbcce3978fd0c700b0e5b45c4f05eeba80f5c983e2abf4224adec</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>30 Aralık – 7 Ocak 2027 arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>31 Aralık – 7 Ocak 2027 arası · Karacabey Cinekaraca · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Eser Yenenler ile İtiraf Et</title>
