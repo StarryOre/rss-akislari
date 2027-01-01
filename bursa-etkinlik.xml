@@ -6,6 +6,14 @@
     <language>tr-TR</language>
     <description>Bursa | Etkinlikler | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
     <item>
+      <title>Biletinial — Werwulf</title>
+      <link>https://biletinial.com/tr-tr/sinema/werwulf</link>
+      <guid isPermaLink="false">120590a582d936df52c21d3431035b6f585b5497dda056db5eccc8649e85bdd2</guid>
+      <pubDate>Fri, 01 Jan 2027 20:40:34 +0300</pubDate>
+      <category>Biletinial</category>
+      <description>1 – 7 Ocak arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
+    </item>
+    <item>
       <title>Bilet Takvimi — Candles and Echoes: Sevgililer Günü Özel 'Sezen Aksu Şarkıları'</title>
       <link>https://bilettakvimi.com/bursa/candles-and-echoes-sevgililer-gunu-ozel-sezen-aksu-sarkilari-14-subat-2027-bursa</link>
       <guid isPermaLink="false">32ec055ccb4dc33b0ac1d22e3073bc8a79f3fa2bd25a235745f91e6c375894ed</guid>
@@ -309,7 +317,7 @@
       <guid isPermaLink="false">824e4b571b52e035d2a8ce52b438714ac834bfb0079b7848c5863d646942352b</guid>
       <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · As Outlet Venüs Sinemaları · Sinema</description>
+      <description>1 – 7 Ocak arası · Bursa Kent Meydanı Avşar · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Cerrahpaşalılar</title>
@@ -317,7 +325,7 @@
       <guid isPermaLink="false">9b7f6c1dec26af0cb87d433d3691813a4d08a0e07e9fccd25b2648406bd24f24</guid>
       <pubDate>Tue, 29 Dec 2026 20:30:00 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>1 – 7 Ocak arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Osmangazi Belediyesi — Etkili iletisim ve beden dili atolyesi (05 - 29 Ocak 2027)</title>
@@ -355,7 +363,7 @@
       <guid isPermaLink="false">85d91b9b249361ba5aaec1f826e41e819a81b7d9513ea049f782894ccb023036</guid>
       <pubDate>Tue, 29 Dec 2026 01:55:17 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
+      <description>2 – 7 Ocak arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
     </item>
     <item>
       <title>Bursa Büyükşehir — “Şirinler” Tayyare Aile-Çocuk Sineması’nda çocuklarla buluşuyor!</title>
@@ -571,17 +579,6 @@
       <pubDate>Sun, 27 Dec 2026 01:21:05 +0300</pubDate>
       <category>Biletinial</category>
       <description>5 – 9 Ocak arası · Ahmet Vefik Paşa Bursa Devlet Tiyatrosu · Tiyatro</description>
-    </item>
-    <item>
-      <title>Biletinial — Hassan Oj Stand Up</title>
-      <link>https://biletinial.com/tr-tr/tiyatro/hassan-oj-stand-up</link>
-      <guid isPermaLink="false">2fd77e112f1045bf577d4ee6e590de76df19ba9c44759303c5a09df7e784f1db</guid>
-      <pubDate>Sat, 26 Dec 2026 20:50:00 +0300</pubDate>
-      <category>Biletinial</category>
-      <description>2 Ocak · Studyou Sahne · Tiyatro</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Biletinial — Hassan Oj Stand Up" link="https://biletinial.com/tr-tr/tiyatro/hassan-oj-stand-up" guid="f6c91f97a49bd72e905f4fdd09fac4ae0d16eac96c3bad6d1a9efeb63545e5a5" pubDate="Sat, 26 Dec 2026 20:50:00 +0300" category="Biletinial">2 Ocak · Studyou Sahne · Tiyatro</event:listing>
-      </event:sources>
     </item>
     <item>
       <title>Biletinial — Makarna Workshop</title>
@@ -840,7 +837,7 @@
       <guid isPermaLink="false">3536ce61ea48ac7e8f793f749a293e743c680a843eb01591f35db3c7373dbb69</guid>
       <pubDate>Thu, 24 Dec 2026 22:11:55 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
+      <description>2 – 7 Ocak arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
     </item>
     <item>
       <title>Biletinial — BENCİL DEV</title>
@@ -993,7 +990,7 @@
       <guid isPermaLink="false">2e11642348163d8d6aa12c83d305e9148b9bf76029430f67c6e313241ac4482c</guid>
       <pubDate>Thu, 17 Dec 2026 20:22:06 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Mustafa Kemal Paşa Cine My Sineması · Sinema</description>
+      <description>1 – 7 Ocak arası · Orhangazi Venüs Sineması · Sinema</description>
     </item>
     <item>
       <title>Bubilet — Fazıl Say: 2027 Beethoven Yılı Konserleri</title>
@@ -1125,7 +1122,7 @@
       <guid isPermaLink="false">6ae3b0130c5d0ebd2c803b98d6e25dba7d0e46e4eca0aff974032e15d99fb845</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Cinetech Zafer Plaza · Sinema</description>
+      <description>1 – 7 Ocak arası · As Outlet Venüs Sinemaları · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Dune: Çöl Gezegeni Bölüm Üç</title>
@@ -1133,7 +1130,7 @@
       <guid isPermaLink="false">ecf1857d966c7a973988fa4e8a5c02724cb0c6b0ca06da61ab25ad6e461db1e8</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Cinetech Korupark Sinema · Sinema</description>
+      <description>1 – 7 Ocak arası · Cinetime ÖzdilekPark Bursa Nilüfer · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Ali Congun - Adliye Çayı Stand Up</title>
@@ -1301,7 +1298,7 @@
       <guid isPermaLink="false">0de372d993bbbcce3978fd0c700b0e5b45c4f05eeba80f5c983e2abf4224adec</guid>
       <pubDate>Wed, 16 Dec 2026 00:56:56 +0300</pubDate>
       <category>Biletinial</category>
-      <description>1 – 7 Ocak arası · Cinetech Korupark Sinema · Sinema</description>
+      <description>1 – 7 Ocak arası · Orhangazi Venüs Sineması · Sinema</description>
     </item>
     <item>
       <title>Biletinial — Eser Yenenler ile İtiraf Et</title>
