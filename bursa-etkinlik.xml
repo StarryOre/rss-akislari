@@ -6,6 +6,17 @@
     <language>tr-TR</language>
     <description>Bursa | Etkinlikler | Bağımsız RSS. Tarih, ilk tespit zamanıdır.</description>
     <item>
+      <title>Bilet Takvimi — Snow Way Uludağ - Simge Sağın</title>
+      <link>https://bilettakvimi.com/bursa/snow-way-uludag-simge-sagin-16-ocak-2027</link>
+      <guid isPermaLink="false">d0cd60a25eab094a5ec2153d831d68d2330515469fa0c4c26cda7a8755e375a2</guid>
+      <pubDate>Sat, 02 Jan 2027 09:59:22 +0300</pubDate>
+      <category>Bilet Takvimi</category>
+      <description>16.01.2027 23:00 · KARİNNA HOTEL</description>
+      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
+        <event:listing title="Bilet Takvimi — Snow Way Uludağ - Simge Sağın" link="https://bilettakvimi.com/bursa/snow-way-uludag-simge-sagin-16-ocak-2027" guid="52d1c1fd4135b05c83d19297f0648a1a4228a29f9ba99ffb8a6e0e4c0572091b" pubDate="Sat, 02 Jan 2027 09:59:22 +0300" category="Bilet Takvimi">16.01.2027 23:00 · KARİNNA HOTEL</event:listing>
+      </event:sources>
+    </item>
+    <item>
       <title>Biletinial — Werwulf</title>
       <link>https://biletinial.com/tr-tr/sinema/werwulf</link>
       <guid isPermaLink="false">120590a582d936df52c21d3431035b6f585b5497dda056db5eccc8649e85bdd2</guid>
@@ -777,17 +788,6 @@
       <description>09.01.2027 22:00 · BURSA HAYAL KAHVESİ</description>
       <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
         <event:listing title="Bilet Takvimi — Doksanlar Diskosu" link="https://bilettakvimi.com/bursa/doksanlar-diskosu-09-ocak-2027" guid="51b13eac968618fca345f819931b3a1e309148f7613f81d83ab62a8b4a0ac837" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">09.01.2027 22:00 · BURSA HAYAL KAHVESİ</event:listing>
-      </event:sources>
-    </item>
-    <item>
-      <title>Bilet Takvimi — Özge Arslan Trio</title>
-      <link>https://bilettakvimi.com/bursa/ozge-arslan-trio-29-ocak-2027</link>
-      <guid isPermaLink="false">f4b93f91f3fe859bd04dcce9f2b84b79d80a9942073acc360c002246c9883af3</guid>
-      <pubDate>Fri, 25 Dec 2026 17:04:40 +0300</pubDate>
-      <category>Bilet Takvimi</category>
-      <description>29.01.2027 20:30 · BURSA PODYUM SANAT MAHAL</description>
-      <event:sources xmlns:event="urn:starryore:rss:event-sources:1">
-        <event:listing title="Bilet Takvimi — Özge Arslan Trio" link="https://bilettakvimi.com/bursa/ozge-arslan-trio-29-ocak-2027" guid="f06166a6ddece71a6bab91203f3bacf34a0e6178feee9a1b8f0dddf90544d5e2" pubDate="Fri, 25 Dec 2026 17:04:40 +0300" category="Bilet Takvimi">29.01.2027 20:30 · BURSA PODYUM SANAT MAHAL</event:listing>
       </event:sources>
     </item>
     <item>
